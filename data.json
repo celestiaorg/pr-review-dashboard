@@ -103,16 +103,6 @@
     ],
     "vgonkivs": [
       {
-        "number": 5190,
-        "title": "fix(rpc/client): [medium] close namespace connections",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
-        "repo": "celestia-node",
-        "author": "neyy91",
-        "authorCategory": "external",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-08-21T15:05:41Z"
-      },
-      {
         "number": 453,
         "title": "fix(p2p): [high] reject responses with more headers than requested",
         "url": "https://github.com/celestiaorg/go-header/pull/453",
@@ -252,5 +242,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-29T13:07:32.953Z"
+  "fetchedAt": "2026-11-29T13:12:33.080Z"
 }
