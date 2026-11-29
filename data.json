@@ -43,6 +43,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-28T01:15:44Z"
+      },
+      {
+        "number": 3848,
+        "title": "feat(store): [high] db_wal_fsync auto mode and catch-up-only commit verify",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3848",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-29T16:39:35Z"
       }
     ],
     "rach-id": [
@@ -99,6 +109,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-27T13:26:37Z"
+      },
+      {
+        "number": 3848,
+        "title": "feat(store): [high] db_wal_fsync auto mode and catch-up-only commit verify",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3848",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-29T16:39:34Z"
       }
     ],
     "vgonkivs": [
@@ -194,15 +214,6 @@
       "author": "damiannolan",
       "authorCategory": "coworker",
       "waitingSince": "2026-05-07T13:09:16Z"
-    },
-    {
-      "number": 3848,
-      "title": "feat(store): [high] db_wal_fsync auto mode and catch-up-only commit verify",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3848",
-      "repo": "celestia-core",
-      "author": "rach-id",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-11-29T16:36:58Z"
     }
   ],
   "teamMembers": [
@@ -261,5 +272,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-29T16:37:47.810Z"
+  "fetchedAt": "2026-11-29T16:42:47.371Z"
 }
