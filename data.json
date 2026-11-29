@@ -25,16 +25,6 @@
         "requestedAt": "2026-11-28T00:17:30Z"
       },
       {
-        "number": 3846,
-        "title": "feat(p2p): [low] advertise the ABCI app release on v0.42.x",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3846",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-28T00:39:11Z"
-      },
-      {
         "number": 3847,
         "title": "feat(statesync): [high] restore verified snapshots through RPC when peer slots are full",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3847",
@@ -65,46 +55,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-11-27T13:26:37Z"
-      },
-      {
-        "number": 8826,
-        "title": "chore(deps): [high] adopt Core app release advertisement",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8826",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-28T00:17:29Z"
-      },
-      {
-        "number": 3846,
-        "title": "feat(p2p): [low] advertise the ABCI app release on v0.42.x",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3846",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-28T00:39:10Z"
-      },
-      {
-        "number": 3847,
-        "title": "feat(statesync): [high] restore verified snapshots through RPC when peer slots are full",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3847",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-28T01:14:13Z"
-      },
-      {
-        "number": 8827,
-        "title": "build(deps): [high] enable verified snapshot restore over RPC",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8827",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-28T01:15:43Z"
       }
     ],
     "renaynay": [
@@ -302,5 +252,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-29T09:01:58.710Z"
+  "fetchedAt": "2026-11-29T09:06:58.972Z"
 }
