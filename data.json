@@ -5,6 +5,26 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
+        "number": 8825,
+        "title": "feat: [medium] report active validator binary versions over OTLP",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8825",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-27T14:14:51Z"
+      },
+      {
+        "number": 8826,
+        "title": "chore(deps): [high] adopt Core app release advertisement",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8826",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-28T00:17:30Z"
+      },
+      {
         "number": 3847,
         "title": "feat(statesync): [high] restore verified snapshots through RPC when peer slots are full",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3847",
@@ -13,6 +33,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-28T01:14:15Z"
+      },
+      {
+        "number": 8827,
+        "title": "build(deps): [high] enable verified snapshot restore over RPC",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8827",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-28T01:15:44Z"
       }
     ],
     "rach-id": [
@@ -105,6 +135,16 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
+      {
+        "number": 8651,
+        "title": "fix(fibre): [high] keep upload rows alive until gRPC frees them (backport #8560)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8651",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-16T22:29:11Z"
+      },
       {
         "number": 453,
         "title": "fix(p2p): [high] reject responses with more headers than requested",
@@ -212,5 +252,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-29T12:42:32.721Z"
+  "fetchedAt": "2026-11-29T12:47:23.021Z"
 }
