@@ -43,6 +43,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-28T01:15:44Z"
+      },
+      {
+        "number": 8780,
+        "title": "docs: [low] add fast genesis sync operator guide",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8780",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-29T21:02:55Z"
       }
     ],
     "rach-id": [
@@ -99,6 +109,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-27T13:26:37Z"
+      },
+      {
+        "number": 8780,
+        "title": "docs: [low] add fast genesis sync operator guide",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8780",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-29T21:02:54Z"
       }
     ],
     "vgonkivs": [
@@ -252,5 +272,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-29T20:58:12.033Z"
+  "fetchedAt": "2026-11-29T21:03:11.935Z"
 }
