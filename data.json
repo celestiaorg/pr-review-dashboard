@@ -213,6 +213,16 @@
         "requestedAt": "2026-11-30T11:07:16Z"
       },
       {
+        "number": 50,
+        "title": "feat(load): [medium] replace JSONL output with OTel metrics",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/50",
+        "repo": "fibre-gateway-client",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T12:24:28Z"
+      },
+      {
         "number": 5438,
         "title": "chore(deps): [medium] bump the libp2p group across 1 directory with 2 updates",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5438",
@@ -314,6 +324,16 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-11-30T11:07:15Z"
+      },
+      {
+        "number": 50,
+        "title": "feat(load): [medium] replace JSONL output with OTel metrics",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/50",
+        "repo": "fibre-gateway-client",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T12:24:26Z"
       },
       {
         "number": 8651,
@@ -510,5 +530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T12:24:08.482Z"
+  "fetchedAt": "2026-11-30T12:29:09.063Z"
 }
