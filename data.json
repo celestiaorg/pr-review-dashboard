@@ -15,6 +15,16 @@
         "requestedAt": "2026-11-28T00:17:30Z"
       },
       {
+        "number": 3859,
+        "title": "fix(mempool): [high] keep each peer's SeenTx claim separate (backport #3708, #3709, #3710, #3711)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3859",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T21:34:26Z"
+      },
+      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -26,6 +36,16 @@
       }
     ],
     "rach-id": [
+      {
+        "number": 3859,
+        "title": "fix(mempool): [high] keep each peer's SeenTx claim separate (backport #3708, #3709, #3710, #3711)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3859",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T21:34:25Z"
+      },
       {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
@@ -399,5 +419,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T21:30:03.539Z"
+  "fetchedAt": "2026-11-30T21:35:02.790Z"
 }
