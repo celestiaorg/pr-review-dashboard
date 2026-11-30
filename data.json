@@ -85,26 +85,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-11-27T13:26:37Z"
-      },
-      {
-        "number": 8849,
-        "title": "chore(deps): [medium] bump the github-actions group with 6 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8849",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T09:49:51Z"
-      },
-      {
-        "number": 8850,
-        "title": "chore(deps): [high] bump the go-deps group with 9 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T09:53:18Z"
       }
     ],
     "renaynay": [
@@ -380,5 +360,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T09:54:06.402Z"
+  "fetchedAt": "2026-11-30T09:59:06.735Z"
 }
