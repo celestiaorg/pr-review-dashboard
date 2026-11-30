@@ -77,6 +77,16 @@
         "requestedAt": "2026-11-30T12:04:00Z"
       },
       {
+        "number": 3843,
+        "title": "fix(consensus/propagation): [high] request original parts after a failed decode",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3843",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T13:05:36Z"
+      },
+      {
         "number": 8851,
         "title": "feat(fibre): [high] add offline shard marker cleanup",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
@@ -189,6 +199,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-30T12:55:44Z"
+      },
+      {
+        "number": 3843,
+        "title": "fix(consensus/propagation): [high] request original parts after a failed decode",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3843",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T13:07:45Z"
       },
       {
         "number": 8850,
@@ -540,5 +560,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T13:04:09.201Z"
+  "fetchedAt": "2026-11-30T13:09:09.129Z"
 }
