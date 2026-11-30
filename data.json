@@ -99,14 +99,14 @@
     ],
     "renaynay": [
       {
-        "number": 5442,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5442",
+        "number": 5443,
+        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
         "repo": "celestia-node",
         "author": "dependabot",
         "authorCategory": "bot",
         "reviewer": "renaynay",
-        "requestedAt": "2026-11-30T11:11:22Z"
+        "requestedAt": "2026-11-30T13:30:22Z"
       },
       {
         "number": 444,
@@ -213,14 +213,14 @@
         "requestedAt": "2026-11-30T12:24:28Z"
       },
       {
-        "number": 5442,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5442",
+        "number": 5443,
+        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
         "repo": "celestia-node",
         "author": "dependabot",
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T11:11:20Z"
+        "requestedAt": "2026-11-30T13:30:19Z"
       },
       {
         "number": 5190,
@@ -296,14 +296,14 @@
         "requestedAt": "2026-11-16T22:29:11Z"
       },
       {
-        "number": 5442,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5442",
+        "number": 5443,
+        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
         "repo": "celestia-node",
         "author": "dependabot",
         "authorCategory": "bot",
         "reviewer": "walldiss",
-        "requestedAt": "2026-11-30T11:11:21Z"
+        "requestedAt": "2026-11-30T13:30:21Z"
       },
       {
         "number": 453,
@@ -440,5 +440,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T13:29:33.556Z"
+  "fetchedAt": "2026-11-30T13:34:33.339Z"
 }
