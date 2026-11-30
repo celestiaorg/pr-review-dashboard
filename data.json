@@ -55,16 +55,6 @@
         "requestedAt": "2026-11-30T14:37:54Z"
       },
       {
-        "number": 8850,
-        "title": "chore(deps): [high] bump the go-deps group with 9 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T09:53:19Z"
-      },
-      {
         "number": 8851,
         "title": "feat(fibre): [high] add offline shard marker cleanup",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
@@ -450,5 +440,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T14:39:33.992Z"
+  "fetchedAt": "2026-11-30T14:44:34.154Z"
 }
