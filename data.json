@@ -45,6 +45,16 @@
         "requestedAt": "2026-11-30T14:37:54Z"
       },
       {
+        "number": 8855,
+        "title": "refactor(forwarding)!: [medium] quote transfer fees through Warp",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8855",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T15:22:00Z"
+      },
+      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -52,7 +62,7 @@
         "author": "dependabot",
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T14:59:58Z"
+        "requestedAt": "2026-11-30T15:19:43Z"
       },
       {
         "number": 8851,
@@ -87,6 +97,16 @@
         "requestedAt": "2026-11-30T13:05:36Z"
       },
       {
+        "number": 8855,
+        "title": "refactor(forwarding)!: [medium] quote transfer fees through Warp",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8855",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T15:21:58Z"
+      },
+      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -94,7 +114,7 @@
         "author": "dependabot",
         "authorCategory": "bot",
         "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T14:59:58Z"
+        "requestedAt": "2026-11-30T15:19:43Z"
       },
       {
         "number": 8851,
@@ -108,6 +128,16 @@
       }
     ],
     "renaynay": [
+      {
+        "number": 5444,
+        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-11-30T15:20:15Z"
+      },
       {
         "number": 5443,
         "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
@@ -161,6 +191,16 @@
     ],
     "rootulp": [
       {
+        "number": 8855,
+        "title": "refactor(forwarding)!: [medium] quote transfer fees through Warp",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8855",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T15:21:57Z"
+      },
+      {
         "number": 8851,
         "title": "feat(fibre): [high] add offline shard marker cleanup",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
@@ -191,6 +231,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-30T12:24:28Z"
+      },
+      {
+        "number": 5444,
+        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T15:20:13Z"
       },
       {
         "number": 5443,
@@ -264,6 +314,16 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-11-30T12:24:26Z"
+      },
+      {
+        "number": 5444,
+        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T15:20:14Z"
       },
       {
         "number": 8651,
@@ -420,5 +480,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T15:19:34.334Z"
+  "fetchedAt": "2026-11-30T15:24:35.256Z"
 }
