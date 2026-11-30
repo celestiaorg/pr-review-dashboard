@@ -224,6 +224,24 @@
       "author": "damiannolan",
       "authorCategory": "coworker",
       "waitingSince": "2026-05-07T13:09:16Z"
+    },
+    {
+      "number": 611,
+      "title": "chore(peers): [medium] refresh mocha-5 peers",
+      "url": "https://github.com/celestiaorg/networks/pull/611",
+      "repo": "networks",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-11-30T05:26:05Z"
+    },
+    {
+      "number": 612,
+      "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+      "url": "https://github.com/celestiaorg/networks/pull/612",
+      "repo": "networks",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-11-30T05:26:30Z"
     }
   ],
   "teamMembers": [
@@ -282,5 +300,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T05:23:39.869Z"
+  "fetchedAt": "2026-11-30T05:28:40.150Z"
 }
