@@ -1,17 +1,6 @@
 {
   "reviews": {
-    "chatton": [
-      {
-        "number": 1179,
-        "title": "fix(rpc)!: [high] open a new HTTP connection after a request timeout",
-        "url": "https://github.com/celestiaorg/lumina/pull/1179",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-11-30T22:24:19Z"
-      }
-    ],
+    "chatton": [],
     "pippokr": [],
     "damiannolan": [],
     "ninabarbakadze": [
@@ -252,16 +241,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-30T15:20:13Z"
-      },
-      {
-        "number": 1179,
-        "title": "fix(rpc)!: [high] open a new HTTP connection after a request timeout",
-        "url": "https://github.com/celestiaorg/lumina/pull/1179",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T22:24:18Z"
       },
       {
         "number": 5443,
@@ -581,5 +560,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T22:25:03.720Z"
+  "fetchedAt": "2026-11-30T22:30:03.879Z"
 }
