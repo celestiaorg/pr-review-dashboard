@@ -19,9 +19,9 @@
     },
     "pippokr": {
       "week": {
-        "n": 6,
-        "medianHours": 187.93666666666667,
-        "p90Hours": 206.83
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 17,
@@ -53,9 +53,9 @@
     },
     "ninabarbakadze": {
       "week": {
-        "n": 31,
-        "medianHours": 5.433333333333334,
-        "p90Hours": 16.489444444444445
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 71,
@@ -70,26 +70,26 @@
     },
     "rach-id": {
       "week": {
-        "n": 45,
-        "medianHours": 3.1825,
-        "p90Hours": 69.88638888888889
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
-        "n": 168,
-        "medianHours": 2.3558333333333334,
-        "p90Hours": 59.14805555555556
+        "n": 172,
+        "medianHours": 2.4558333333333335,
+        "p90Hours": 58.961666666666666
       },
       "year": {
-        "n": 918,
-        "medianHours": 2.267777777777778,
-        "p90Hours": 21.213333333333335
+        "n": 919,
+        "medianHours": 2.3033333333333332,
+        "p90Hours": 22.715833333333332
       }
     },
     "renaynay": {
       "week": {
-        "n": 10,
-        "medianHours": 38.77972222222222,
-        "p90Hours": 92.72222222222223
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 10,
@@ -104,9 +104,9 @@
     },
     "rootulp": {
       "week": {
-        "n": 63,
-        "medianHours": 3.0005555555555556,
-        "p90Hours": 6.0425
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 190,
@@ -155,9 +155,9 @@
     },
     "walldiss": {
       "week": {
-        "n": 3,
-        "medianHours": 21.508055555555554,
-        "p90Hours": 38.39194444444445
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 18,
@@ -223,9 +223,9 @@
       "defaultHidden": false
     }
   ],
-  "computedAt": "2026-11-29T04:26:03.613Z",
+  "computedAt": "2026-11-30T04:58:07.001Z",
   "windows": {
-    "weekStart": "2026-11-23T00:00:00.000Z",
+    "weekStart": "2026-11-30T00:00:00.000Z",
     "monthStart": "2026-11-01T00:00:00.000Z",
     "yearStart": "2026-01-01T00:00:00.000Z"
   }
