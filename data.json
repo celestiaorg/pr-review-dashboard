@@ -45,6 +45,16 @@
         "requestedAt": "2026-11-30T15:22:00Z"
       },
       {
+        "number": 8857,
+        "title": "chore(deps)!: [high] update hyperlane-cosmos to v1.4.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8857",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T15:43:59Z"
+      },
+      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -95,6 +105,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-11-30T15:21:58Z"
+      },
+      {
+        "number": 8857,
+        "title": "chore(deps)!: [high] update hyperlane-cosmos to v1.4.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8857",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T15:43:58Z"
       },
       {
         "number": 8850,
@@ -180,6 +200,16 @@
       }
     ],
     "rootulp": [
+      {
+        "number": 8857,
+        "title": "chore(deps)!: [high] update hyperlane-cosmos to v1.4.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8857",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T15:43:57Z"
+      },
       {
         "number": 8851,
         "title": "feat(fibre): [high] add offline shard marker cleanup",
@@ -307,7 +337,7 @@
       },
       {
         "number": 8651,
-        "title": "fix(fibre): [high] keep upload rows alive until gRPC frees them (backport #8560)",
+        "title": "fix(fibre): [medium] keep upload rows alive until gRPC frees them (backport #8560)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8651",
         "repo": "celestia-app",
         "author": "mergify",
@@ -460,5 +490,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T15:39:34.572Z"
+  "fetchedAt": "2026-11-30T15:44:34.746Z"
 }
