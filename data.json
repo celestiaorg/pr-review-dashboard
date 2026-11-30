@@ -85,6 +85,16 @@
         "requestedAt": "2026-11-30T15:53:13Z"
       },
       {
+        "number": 8858,
+        "title": "fix(fibre): [medium] close stalled connections with a write deadline (backport #8608)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8858",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T15:55:29Z"
+      },
+      {
         "number": 8851,
         "title": "feat(fibre): [high] add offline shard marker cleanup",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
@@ -165,6 +175,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-11-30T15:53:12Z"
+      },
+      {
+        "number": 8858,
+        "title": "fix(fibre): [medium] close stalled connections with a write deadline (backport #8608)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8858",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T15:55:28Z"
       },
       {
         "number": 8851,
@@ -269,6 +289,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-30T15:53:14Z"
+      },
+      {
+        "number": 8858,
+        "title": "fix(fibre): [medium] close stalled connections with a write deadline (backport #8608)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8858",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T15:55:27Z"
       },
       {
         "number": 8851,
@@ -540,5 +570,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T15:54:34.718Z"
+  "fetchedAt": "2026-11-30T15:59:34.895Z"
 }
