@@ -181,6 +181,16 @@
     ],
     "rootulp": [
       {
+        "number": 8825,
+        "title": "feat: [medium] report active validator binary versions over OTLP",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8825",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T12:55:44Z"
+      },
+      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -530,5 +540,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T12:54:08.997Z"
+  "fetchedAt": "2026-11-30T12:59:09.125Z"
 }
