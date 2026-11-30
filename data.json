@@ -53,9 +53,30 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-30T09:53:19Z"
+      },
+      {
+        "number": 8851,
+        "title": "feat(fibre): [high] add offline shard marker cleanup",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
+        "repo": "celestia-app",
+        "author": "pmensik",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T10:47:39Z"
       }
     ],
-    "rach-id": [],
+    "rach-id": [
+      {
+        "number": 8851,
+        "title": "feat(fibre): [high] add offline shard marker cleanup",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
+        "repo": "celestia-app",
+        "author": "pmensik",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T10:47:38Z"
+      }
+    ],
     "renaynay": [
       {
         "number": 444,
@@ -108,6 +129,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-30T09:53:16Z"
+      },
+      {
+        "number": 8851,
+        "title": "feat(fibre): [high] add offline shard marker cleanup",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
+        "repo": "celestia-app",
+        "author": "pmensik",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-11-30T10:47:36Z"
       }
     ],
     "vgonkivs": [
@@ -299,5 +330,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T10:44:07.195Z"
+  "fetchedAt": "2026-11-30T10:49:08.333Z"
 }
