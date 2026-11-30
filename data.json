@@ -87,6 +87,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-11-29T01:24:08Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-11-30T05:20:49Z"
       }
     ],
     "rootulp": [
@@ -131,6 +141,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-29T01:24:07Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T05:20:47Z"
       }
     ],
     "theodorebugnet": [],
@@ -164,6 +184,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-11-29T01:24:06Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T05:20:48Z"
       }
     ]
   },
@@ -252,5 +282,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T05:18:40.447Z"
+  "fetchedAt": "2026-11-30T05:23:39.869Z"
 }
