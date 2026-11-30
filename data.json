@@ -55,18 +55,7 @@
         "requestedAt": "2026-11-30T09:53:19Z"
       }
     ],
-    "rach-id": [
-      {
-        "number": 3836,
-        "title": "feat(p2p): [high] limit the propagation data channel send queue by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3836",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T10:36:43Z"
-      }
-    ],
+    "rach-id": [],
     "renaynay": [
       {
         "number": 444,
@@ -110,16 +99,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 3836,
-        "title": "feat(p2p): [high] limit the propagation data channel send queue by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3836",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-11-30T10:36:43Z"
-      },
       {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
@@ -320,5 +299,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T10:39:07.186Z"
+  "fetchedAt": "2026-11-30T10:44:07.195Z"
 }
