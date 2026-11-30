@@ -63,16 +63,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-30T15:55:29Z"
-      },
-      {
-        "number": 8851,
-        "title": "feat(fibre): [high] add offline shard marker cleanup",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
-        "repo": "celestia-app",
-        "author": "pmensik",
-        "authorCategory": "external",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T10:47:39Z"
       }
     ],
     "rach-id": [
@@ -87,16 +77,6 @@
         "requestedAt": "2026-11-30T12:04:00Z"
       },
       {
-        "number": 8857,
-        "title": "chore(deps)!: [high] update hyperlane-cosmos to v1.4.0",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8857",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T15:43:58Z"
-      },
-      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -105,26 +85,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-11-30T15:19:43Z"
-      },
-      {
-        "number": 8858,
-        "title": "fix(fibre): [medium] close stalled connections with a write deadline (backport #8608)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8858",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T15:55:28Z"
-      },
-      {
-        "number": 8851,
-        "title": "feat(fibre): [high] add offline shard marker cleanup",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
-        "repo": "celestia-app",
-        "author": "pmensik",
-        "authorCategory": "external",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T10:47:38Z"
       }
     ],
     "renaynay": [
@@ -209,16 +169,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-30T15:55:27Z"
-      },
-      {
-        "number": 8851,
-        "title": "feat(fibre): [high] add offline shard marker cleanup",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8851",
-        "repo": "celestia-app",
-        "author": "pmensik",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-11-30T10:47:36Z"
       }
     ],
     "vgonkivs": [
@@ -261,6 +211,26 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-30T13:30:19Z"
+      },
+      {
+        "number": 52,
+        "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T17:15:59Z"
+      },
+      {
+        "number": 53,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/53",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T17:16:43Z"
       },
       {
         "number": 5190,
@@ -344,6 +314,26 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-11-30T13:30:21Z"
+      },
+      {
+        "number": 52,
+        "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T17:15:58Z"
+      },
+      {
+        "number": 53,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/53",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T17:16:42Z"
       },
       {
         "number": 453,
@@ -480,5 +470,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T17:14:36.566Z"
+  "fetchedAt": "2026-11-30T17:19:36.022Z"
 }
