@@ -56,7 +56,7 @@
       },
       {
         "number": 1179,
-        "title": "fix(rpc)!: [high] open a new HTTP connection after a request timeout",
+        "title": "fix(rpc): [high] open a new HTTP connection after a request timeout",
         "url": "https://github.com/celestiaorg/lumina/pull/1179",
         "repo": "lumina",
         "author": "rootulp",
@@ -609,5 +609,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T22:50:04.476Z"
+  "fetchedAt": "2026-11-30T22:55:03.803Z"
 }
