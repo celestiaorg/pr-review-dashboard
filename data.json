@@ -45,16 +45,6 @@
         "requestedAt": "2026-11-28T01:15:44Z"
       },
       {
-        "number": 8849,
-        "title": "chore(deps): [medium] bump the github-actions group with 6 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8849",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T09:49:52Z"
-      },
-      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -63,16 +53,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-30T09:53:19Z"
-      },
-      {
-        "number": 8848,
-        "title": "fix(tools): [low] handle insufficient block samples in blocktime",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8848",
-        "repo": "celestia-app",
-        "author": "guagucai",
-        "authorCategory": "external",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T05:34:25Z"
       }
     ],
     "rach-id": [
@@ -141,16 +121,6 @@
         "requestedAt": "2026-11-27T13:26:37Z"
       },
       {
-        "number": 8849,
-        "title": "chore(deps): [medium] bump the github-actions group with 6 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8849",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-11-30T09:49:50Z"
-      },
-      {
         "number": 8850,
         "title": "chore(deps): [high] bump the go-deps group with 9 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
@@ -159,16 +129,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-30T09:53:16Z"
-      },
-      {
-        "number": 8848,
-        "title": "fix(tools): [low] handle insufficient block samples in blocktime",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8848",
-        "repo": "celestia-app",
-        "author": "guagucai",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-11-30T05:34:23Z"
       }
     ],
     "vgonkivs": [
@@ -360,5 +320,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T10:04:07.694Z"
+  "fetchedAt": "2026-11-30T10:09:06.748Z"
 }
