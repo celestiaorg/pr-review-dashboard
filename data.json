@@ -15,6 +15,16 @@
         "requestedAt": "2026-11-28T00:17:30Z"
       },
       {
+        "number": 8827,
+        "title": "build(deps): [high] bump celestia-core to v0.43.0-rc3",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8827",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-28T01:15:44Z"
+      },
+      {
         "number": 3859,
         "title": "fix(mempool): [high] keep each peer's SeenTx claim separate (backport #3708, #3709, #3710, #3711)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3859",
@@ -25,14 +35,24 @@
         "requestedAt": "2026-11-30T21:34:26Z"
       },
       {
-        "number": 8850,
-        "title": "chore(deps): [high] bump the go-deps group with 9 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 3860,
+        "title": "fix(consensus/propagation): [high] cap how often a part is served to a peer (backport #3817)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3860",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-30T15:19:43Z"
+        "requestedAt": "2026-11-30T21:36:01Z"
+      },
+      {
+        "number": 3861,
+        "title": "fix(consensus/propagation): [high] request original parts after a failed decode (backport #3843)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3861",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-11-30T21:36:04Z"
       }
     ],
     "rach-id": [
@@ -47,14 +67,34 @@
         "requestedAt": "2026-11-30T21:34:25Z"
       },
       {
-        "number": 8850,
-        "title": "chore(deps): [high] bump the go-deps group with 9 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8850",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 3860,
+        "title": "fix(consensus/propagation): [high] cap how often a part is served to a peer (backport #3817)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3860",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T15:19:43Z"
+        "requestedAt": "2026-11-30T21:35:59Z"
+      },
+      {
+        "number": 3861,
+        "title": "fix(consensus/propagation): [high] request original parts after a failed decode (backport #3843)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3861",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T21:36:03Z"
+      },
+      {
+        "number": 8827,
+        "title": "build(deps): [high] bump celestia-core to v0.43.0-rc3",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8827",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-11-30T21:38:26Z"
       }
     ],
     "renaynay": [
@@ -419,5 +459,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T21:35:02.790Z"
+  "fetchedAt": "2026-11-30T21:40:03.555Z"
 }
