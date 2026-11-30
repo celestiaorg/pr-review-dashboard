@@ -6,32 +6,32 @@
       "year": 376
     },
     "pippokr": {
-      "week": 19,
+      "week": 0,
       "month": 96,
       "year": 447
     },
     "damiannolan": {
-      "week": 5,
+      "week": 0,
       "month": 10,
       "year": 45
     },
     "ninabarbakadze": {
-      "week": 36,
+      "week": 0,
       "month": 108,
       "year": 743
     },
     "rach-id": {
-      "week": 64,
-      "month": 227,
-      "year": 1392
+      "week": 0,
+      "month": 233,
+      "year": 1398
     },
     "renaynay": {
-      "week": 16,
+      "week": 0,
       "month": 16,
       "year": 146
     },
     "rootulp": {
-      "week": 84,
+      "week": 0,
       "month": 409,
       "year": 1279
     },
@@ -46,14 +46,14 @@
       "year": 7
     },
     "walldiss": {
-      "week": 3,
+      "week": 0,
       "month": 46,
       "year": 253
     }
   },
-  "computedAt": "2026-11-29T04:23:21.856Z",
+  "computedAt": "2026-11-30T04:55:09.971Z",
   "windows": {
-    "weekStart": "2026-11-23T00:00:00.000Z",
+    "weekStart": "2026-11-30T00:00:00.000Z",
     "monthStart": "2026-11-01T00:00:00.000Z",
     "yearStart": "2026-01-01T00:00:00.000Z"
   }
