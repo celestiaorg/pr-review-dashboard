@@ -87,16 +87,6 @@
         "requestedAt": "2026-11-30T12:04:00Z"
       },
       {
-        "number": 3843,
-        "title": "fix(consensus/propagation): [high] request original parts after a failed decode",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3843",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-11-30T13:05:36Z"
-      },
-      {
         "number": 8857,
         "title": "chore(deps)!: [high] update hyperlane-cosmos to v1.4.0",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8857",
@@ -490,5 +480,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-11-30T17:09:37.144Z"
+  "fetchedAt": "2026-11-30T17:14:36.566Z"
 }
