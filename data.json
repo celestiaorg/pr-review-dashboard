@@ -33,6 +33,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-01T14:26:55Z"
+      },
+      {
+        "number": 3863,
+        "title": "fix(libs/timer): [high] drop stale ThrottleTimer fires with no pending Set",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3863",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-01T14:32:03Z"
       }
     ],
     "rach-id": [
@@ -45,6 +55,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-01T14:26:54Z"
+      },
+      {
+        "number": 3863,
+        "title": "fix(libs/timer): [high] drop stale ThrottleTimer fires with no pending Set",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3863",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-01T14:32:02Z"
       }
     ],
     "renaynay": [
@@ -369,5 +389,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T14:31:30.041Z"
+  "fetchedAt": "2026-12-01T14:36:30.946Z"
 }
