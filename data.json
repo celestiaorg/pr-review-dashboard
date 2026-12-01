@@ -129,26 +129,6 @@
     ],
     "renaynay": [
       {
-        "number": 5444,
-        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-11-30T15:20:15Z"
-      },
-      {
-        "number": 5443,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-11-30T13:30:22Z"
-      },
-      {
         "number": 455,
         "title": "chore(deps): [high] bump github.com/pion/dtls/v3 from 3.1.4 to 3.1.13",
         "url": "https://github.com/celestiaorg/go-header/pull/455",
@@ -177,6 +157,16 @@
         "authorCategory": "bot",
         "reviewer": "renaynay",
         "requestedAt": "2026-11-30T21:59:06Z"
+      },
+      {
+        "number": 5446,
+        "title": "chore(deps): [medium] bump github.com/celestiaorg/tastora from 0.21.3 to 0.21.4 in /nodebuilder/tests/tastora in the go-deps group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5446",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-01T03:58:57Z"
       },
       {
         "number": 444,
@@ -242,26 +232,6 @@
         "requestedAt": "2026-11-30T12:24:28Z"
       },
       {
-        "number": 5444,
-        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T15:20:13Z"
-      },
-      {
-        "number": 5443,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T13:30:19Z"
-      },
-      {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
@@ -310,6 +280,16 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-30T21:59:04Z"
+      },
+      {
+        "number": 5446,
+        "title": "chore(deps): [medium] bump github.com/celestiaorg/tastora from 0.21.3 to 0.21.4 in /nodebuilder/tests/tastora in the go-deps group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5446",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-01T03:58:55Z"
       },
       {
         "number": 5190,
@@ -375,26 +355,6 @@
         "requestedAt": "2026-11-30T12:24:26Z"
       },
       {
-        "number": 5444,
-        "title": "chore(deps): [medium] update rsmt2d to v0.15.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5444",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-11-30T15:20:14Z"
-      },
-      {
-        "number": 5443,
-        "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 2 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5443",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-11-30T13:30:21Z"
-      },
-      {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
@@ -433,6 +393,16 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-11-30T21:58:52Z"
+      },
+      {
+        "number": 5446,
+        "title": "chore(deps): [medium] bump github.com/celestiaorg/tastora from 0.21.3 to 0.21.4 in /nodebuilder/tests/tastora in the go-deps group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5446",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-01T03:58:56Z"
       },
       {
         "number": 453,
@@ -569,5 +539,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T03:55:30.742Z"
+  "fetchedAt": "2026-12-01T04:00:30.998Z"
 }
