@@ -46,16 +46,6 @@
         "requestedAt": "2026-12-01T15:30:47Z"
       },
       {
-        "number": 1180,
-        "title": "fix(grpc): [high] open a new HTTP/2 connection after a request timeout",
-        "url": "https://github.com/celestiaorg/lumina/pull/1180",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T16:56:01Z"
-      },
-      {
         "number": 3864,
         "title": "fix(consensus): [high] wait two block intervals before copying the locked block",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3864",
@@ -129,16 +119,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-27T19:09:59Z"
-      },
-      {
-        "number": 8865,
-        "title": "perf(rsema1d): [high] share encode workers across concurrent encodes",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8865",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-01T15:30:34Z"
       }
     ],
     "vgonkivs": [
@@ -151,16 +131,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-01T15:22:06Z"
-      },
-      {
-        "number": 1180,
-        "title": "fix(grpc): [high] open a new HTTP/2 connection after a request timeout",
-        "url": "https://github.com/celestiaorg/lumina/pull/1180",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-01T16:55:58Z"
       },
       {
         "number": 52,
@@ -380,5 +350,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T19:52:01.014Z"
+  "fetchedAt": "2026-12-01T19:57:01.160Z"
 }
