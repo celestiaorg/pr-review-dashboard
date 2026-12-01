@@ -246,16 +246,6 @@
     "theodorebugnet": [],
     "walldiss": [
       {
-        "number": 54,
-        "title": "feat(rust): [medium] expose optional E2E verification helper",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/54",
-        "repo": "fibre-gateway-client",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-01T15:22:05Z"
-      },
-      {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
@@ -400,5 +390,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T17:12:00.864Z"
+  "fetchedAt": "2026-12-01T17:16:58.673Z"
 }
