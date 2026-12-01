@@ -25,16 +25,6 @@
         "requestedAt": "2026-11-30T22:24:20Z"
       },
       {
-        "number": 8864,
-        "title": "test: [low] wait for app commit in TestClaimRewardsAfterFullUndelegation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8864",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T14:26:55Z"
-      },
-      {
         "number": 3863,
         "title": "fix(libs/timer): [high] drop stale ThrottleTimer fires with no pending Set",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3863",
@@ -46,16 +36,6 @@
       }
     ],
     "rach-id": [
-      {
-        "number": 8864,
-        "title": "test: [low] wait for app commit in TestClaimRewardsAfterFullUndelegation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8864",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-01T14:26:54Z"
-      },
       {
         "number": 3863,
         "title": "fix(libs/timer): [high] drop stale ThrottleTimer fires with no pending Set",
@@ -389,5 +369,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T14:41:37.179Z"
+  "fetchedAt": "2026-12-01T14:46:30.702Z"
 }
