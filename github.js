@@ -39,6 +39,9 @@ const PENDING_REVIEWS_QUERY = `
           commits(last: 1) {
             nodes { commit { oid committedDate pushedDate } }
           }
+          history: commits(last: 100) {
+            nodes { commit { oid } }
+          }
           reviewRequests(first: 20) {
             nodes {
               requestedReviewer {
@@ -156,12 +159,17 @@ function mostRecentRequestedAt(timelineNodes, reviewer) {
 }
 
 // Compare commit identities as well as dates: a commit can be pushed after an
-// approval even if it was authored/committed earlier. A later submitted review
-// satisfies the re-review; pending drafts do not.
+// approval even if it was authored/committed earlier. Identity only counts when
+// the reviewed commit is in the PR's history: GitHub can point a review at a
+// commit the PR never had (e.g. one made when auto-merge is enabled), so for
+// those only the dates decide. A later submitted review satisfies the
+// re-review; pending drafts do not.
 function updatedApprovalRequests(pr, timelineNodes) {
   const requests = new Map();
   const head = pr.commits?.nodes?.[0]?.commit;
   if (!head) return requests;
+  const historyOids = new Set((pr.history?.nodes || [])
+    .map((n) => n.commit?.oid).filter(Boolean));
   const latestReviews = new Map();
   const latestDecisions = new Map();
   for (const review of timelineNodes) {
@@ -183,7 +191,8 @@ function updatedApprovalRequests(pr, timelineNodes) {
     if (review.state !== "APPROVED") continue;
     const headOid = pr.headRefOid || head.oid;
     const reviewedOid = review.commit?.oid;
-    const changedHead = headOid && reviewedOid && headOid !== reviewedOid;
+    const changedHead = headOid && reviewedOid && headOid !== reviewedOid &&
+      historyOids.has(reviewedOid);
     const changedAt = head.pushedDate || head.committedDate;
     if (headOid && reviewedOid && headOid === reviewedOid) continue;
     const latest = latestReviews.get(login);
