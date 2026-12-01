@@ -88,16 +88,6 @@
         "requestedAt": "2026-11-30T21:59:06Z"
       },
       {
-        "number": 5446,
-        "title": "chore(deps): [medium] bump github.com/celestiaorg/tastora from 0.21.3 to 0.21.4 in /nodebuilder/tests/tastora in the go-deps group across 1 directory",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5446",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-01T03:58:57Z"
-      },
-      {
         "number": 444,
         "title": "feat(sync): [high] trace Head stages and pruning",
         "url": "https://github.com/celestiaorg/go-header/pull/444",
@@ -468,5 +458,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T08:16:00.285Z"
+  "fetchedAt": "2026-12-01T08:20:59.718Z"
 }
