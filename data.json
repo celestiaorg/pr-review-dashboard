@@ -54,6 +54,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-01T16:56:01Z"
+      },
+      {
+        "number": 3864,
+        "title": "fix(consensus): [high] wait two block intervals before copying the locked block",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3864",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-01T17:11:02Z"
       }
     ],
     "rach-id": [],
@@ -129,6 +139,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-01T16:44:34Z"
+      },
+      {
+        "number": 3864,
+        "title": "fix(consensus): [high] wait two block intervals before copying the locked block",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3864",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-01T17:11:01Z"
       }
     ],
     "vgonkivs": [
@@ -380,5 +400,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T17:06:58.568Z"
+  "fetchedAt": "2026-12-01T17:12:00.864Z"
 }
