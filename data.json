@@ -23,10 +23,30 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-30T22:24:20Z"
+      },
+      {
+        "number": 65,
+        "title": "chore(deps): [medium] bump go-libp2p to v0.49.0 for patched quic-go",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/65",
+        "repo": "go-libp2p-messenger",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-01T14:16:05Z"
       }
     ],
     "rach-id": [],
     "renaynay": [
+      {
+        "number": 65,
+        "title": "chore(deps): [medium] bump go-libp2p to v0.49.0 for patched quic-go",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/65",
+        "repo": "go-libp2p-messenger",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-01T14:16:06Z"
+      },
       {
         "number": 444,
         "title": "feat(sync): [high] trace Head stages and pruning",
@@ -89,6 +109,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-11-30T12:24:28Z"
+      },
+      {
+        "number": 65,
+        "title": "chore(deps): [medium] bump go-libp2p to v0.49.0 for patched quic-go",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/65",
+        "repo": "go-libp2p-messenger",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-01T14:16:04Z"
       },
       {
         "number": 52,
@@ -348,5 +378,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T14:11:30.520Z"
+  "fetchedAt": "2026-12-01T14:16:29.948Z"
 }
