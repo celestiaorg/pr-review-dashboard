@@ -60,7 +60,7 @@
       },
       {
         "number": 453,
-        "title": "fix(p2p): [high] reject responses with more headers than requested",
+        "title": "fix(p2p): [medium] reject responses with more headers than requested",
         "url": "https://github.com/celestiaorg/go-header/pull/453",
         "repo": "go-header",
         "author": "yash251",
@@ -154,7 +154,7 @@
       },
       {
         "number": 453,
-        "title": "fix(p2p): [high] reject responses with more headers than requested",
+        "title": "fix(p2p): [medium] reject responses with more headers than requested",
         "url": "https://github.com/celestiaorg/go-header/pull/453",
         "repo": "go-header",
         "author": "yash251",
@@ -330,5 +330,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T20:47:01.607Z"
+  "fetchedAt": "2026-12-01T20:52:03.183Z"
 }
