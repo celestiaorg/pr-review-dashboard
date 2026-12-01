@@ -432,6 +432,7 @@ describe("commits after approval", () => {
       number: 10, title: "Updated PR", url: "https://example.com/10", isDraft: false,
       author: { login: "cmwaters" }, headRefOid: "new-head",
       commits: { nodes: [{ commit: { oid: "new-head", committedDate: pushedAt, pushedDate: pushedAt } }] },
+      history: { nodes: [{ commit: { oid: "original" } }, { commit: { oid: "new-head" } }] },
       reviewRequests: { nodes: [] }, timelineItems: { nodes: reviews }, ...extra,
     };
   }
@@ -444,6 +445,7 @@ describe("commits after approval", () => {
     const query = JSON.parse(fetch.mock.calls[0][1].body).query;
     expect(query).toContain("headRefOid");
     expect(query).toContain("commit { oid }");
+    expect(query).toContain("history: commits(last: 100)");
   });
 
   test.each(["APPROVED", "CHANGES_REQUESTED", "COMMENTED"])(
@@ -472,6 +474,20 @@ describe("commits after approval", () => {
       commits: { nodes: [{ commit: { oid: "new-head", committedDate: "2026-04-12T10:00:00Z", pushedDate: null } }] },
     })]));
     expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(approvedAt);
+  });
+
+  test("ignores an approval of a commit outside the PR when the head predates the approval", async () => {
+    // GitHub can point a review at a commit the PR never contained, e.g. one it
+    // made when auto-merge was enabled. The head did not change after approval.
+    fetch.mockResolvedValueOnce(graphqlOk([pr([{ ...approval, commit: { oid: "not-in-pr" } }], {
+      commits: { nodes: [{ commit: { oid: "new-head", committedDate: "2026-04-12T10:00:00Z", pushedDate: null } }] },
+    })]));
+    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
+  });
+
+  test("restores an approval of a commit outside the PR when the head is newer than the approval", async () => {
+    fetch.mockResolvedValueOnce(graphqlOk([pr([{ ...approval, commit: { oid: "force-pushed-away" } }])]));
+    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(pushedAt);
   });
 
   test("ignores unsubmitted drafts, other reviewers, non-approvals and draft PRs", async () => {
