@@ -44,26 +44,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-01T15:30:47Z"
-      },
-      {
-        "number": 3864,
-        "title": "fix(consensus): [high] wait two block intervals before copying the locked block",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3864",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T17:11:02Z"
-      },
-      {
-        "number": 3865,
-        "title": "fix(mempool/cat): [high] stop timed-out tx requests from holding a peer's request slots",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3865",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T17:53:25Z"
       }
     ],
     "rach-id": [],
@@ -350,5 +330,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T20:17:01.291Z"
+  "fetchedAt": "2026-12-01T20:22:01.412Z"
 }
