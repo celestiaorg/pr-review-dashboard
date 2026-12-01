@@ -77,16 +77,6 @@
         "requestedAt": "2026-12-01T14:32:02Z"
       },
       {
-        "number": 3851,
-        "title": "fix(p2p): [high] limit message size per peer on blocksync and statesync channels",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3851",
-        "repo": "celestia-core",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-01T15:30:17Z"
-      },
-      {
         "number": 8865,
         "title": "perf(rsema1d): [high] share encode workers across concurrent encodes",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8865",
@@ -430,5 +420,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T16:06:31.936Z"
+  "fetchedAt": "2026-12-01T16:11:32.104Z"
 }
