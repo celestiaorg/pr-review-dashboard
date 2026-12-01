@@ -44,50 +44,9 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-01T15:30:47Z"
-      },
-      {
-        "number": 374,
-        "title": "chore(deps): [medium] bump actions/setup-node from 6 to 7",
-        "url": "https://github.com/celestiaorg/nmt/pull/374",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T21:20:36Z"
-      },
-      {
-        "number": 375,
-        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.3 to 6.1.4",
-        "url": "https://github.com/celestiaorg/nmt/pull/375",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T21:20:40Z"
       }
     ],
-    "rach-id": [
-      {
-        "number": 374,
-        "title": "chore(deps): [medium] bump actions/setup-node from 6 to 7",
-        "url": "https://github.com/celestiaorg/nmt/pull/374",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-01T21:20:34Z"
-      },
-      {
-        "number": 375,
-        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.3 to 6.1.4",
-        "url": "https://github.com/celestiaorg/nmt/pull/375",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-01T21:20:37Z"
-      }
-    ],
+    "rach-id": [],
     "renaynay": [
       {
         "number": 444,
@@ -140,26 +99,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-11-27T19:09:59Z"
-      },
-      {
-        "number": 374,
-        "title": "chore(deps): [medium] bump actions/setup-node from 6 to 7",
-        "url": "https://github.com/celestiaorg/nmt/pull/374",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-01T21:20:35Z"
-      },
-      {
-        "number": 375,
-        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.3 to 6.1.4",
-        "url": "https://github.com/celestiaorg/nmt/pull/375",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-01T21:20:38Z"
       }
     ],
     "vgonkivs": [
@@ -391,5 +330,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T22:27:25.706Z"
+  "fetchedAt": "2026-12-01T22:32:28.748Z"
 }
