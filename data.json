@@ -23,9 +23,30 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-11-30T22:24:20Z"
+      },
+      {
+        "number": 8864,
+        "title": "test: [low] wait for app commit in TestClaimRewardsAfterFullUndelegation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8864",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-01T14:26:55Z"
       }
     ],
-    "rach-id": [],
+    "rach-id": [
+      {
+        "number": 8864,
+        "title": "test: [low] wait for app commit in TestClaimRewardsAfterFullUndelegation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8864",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-01T14:26:54Z"
+      }
+    ],
     "renaynay": [
       {
         "number": 444,
@@ -348,5 +369,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T14:26:30.229Z"
+  "fetchedAt": "2026-12-01T14:31:30.041Z"
 }
