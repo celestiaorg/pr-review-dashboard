@@ -2,42 +2,42 @@
   "counts": {
     "chatton": {
       "week": 0,
-      "month": 40,
+      "month": 0,
       "year": 376
     },
     "pippokr": {
-      "week": 0,
-      "month": 96,
-      "year": 447
+      "week": 2,
+      "month": 2,
+      "year": 452
     },
     "damiannolan": {
-      "week": 0,
-      "month": 10,
-      "year": 45
+      "week": 1,
+      "month": 1,
+      "year": 48
     },
     "ninabarbakadze": {
-      "week": 0,
-      "month": 108,
-      "year": 743
+      "week": 3,
+      "month": 3,
+      "year": 748
     },
     "rach-id": {
-      "week": 0,
-      "month": 233,
-      "year": 1398
+      "week": 3,
+      "month": 3,
+      "year": 1412
     },
     "renaynay": {
-      "week": 0,
-      "month": 16,
-      "year": 146
+      "week": 1,
+      "month": 1,
+      "year": 149
     },
     "rootulp": {
       "week": 0,
-      "month": 409,
-      "year": 1279
+      "month": 0,
+      "year": 1295
     },
     "vgonkivs": {
       "week": 0,
-      "month": 54,
+      "month": 0,
       "year": 445
     },
     "theodorebugnet": {
@@ -47,14 +47,14 @@
     },
     "walldiss": {
       "week": 0,
-      "month": 46,
-      "year": 253
+      "month": 0,
+      "year": 254
     }
   },
-  "computedAt": "2026-11-30T04:55:09.971Z",
+  "computedAt": "2026-12-01T12:48:03.437Z",
   "windows": {
     "weekStart": "2026-11-30T00:00:00.000Z",
-    "monthStart": "2026-11-01T00:00:00.000Z",
+    "monthStart": "2026-12-01T00:00:00.000Z",
     "yearStart": "2026-01-01T00:00:00.000Z"
   }
 }
