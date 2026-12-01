@@ -286,16 +286,6 @@
         "requestedAt": "2026-12-01T03:58:56Z"
       },
       {
-        "number": 453,
-        "title": "fix(p2p): [high] reject responses with more headers than requested",
-        "url": "https://github.com/celestiaorg/go-header/pull/453",
-        "repo": "go-header",
-        "author": "yash251",
-        "authorCategory": "external",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-11-29T01:24:02Z"
-      },
-      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -420,5 +410,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-01T15:46:31.381Z"
+  "fetchedAt": "2026-12-01T15:51:31.604Z"
 }
