@@ -86,6 +86,16 @@
         "requestedAt": "2026-12-02T10:19:31Z"
       },
       {
+        "number": 8662,
+        "title": "fix: [low] pin the SDK checkState restart fix and add restart tests",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8662",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T10:32:42Z"
+      },
+      {
         "number": 3871,
         "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3871",
@@ -310,6 +320,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T10:19:30Z"
+      },
+      {
+        "number": 8662,
+        "title": "fix: [low] pin the SDK checkState restart fix and add restart tests",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8662",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T10:32:41Z"
       },
       {
         "number": 3871,
@@ -641,5 +661,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T10:32:10.283Z"
+  "fetchedAt": "2026-12-02T10:37:09.765Z"
 }
