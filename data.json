@@ -76,6 +76,16 @@
         "requestedAt": "2026-12-02T09:33:43Z"
       },
       {
+        "number": 8648,
+        "title": "test: [low] handle broadcast-time expiry in rejection test",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T10:19:31Z"
+      },
+      {
         "number": 3871,
         "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3871",
@@ -290,6 +300,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T09:33:41Z"
+      },
+      {
+        "number": 8648,
+        "title": "test: [low] handle broadcast-time expiry in rejection test",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T10:19:30Z"
       },
       {
         "number": 3871,
@@ -621,5 +641,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T10:17:09.881Z"
+  "fetchedAt": "2026-12-02T10:22:10.220Z"
 }
