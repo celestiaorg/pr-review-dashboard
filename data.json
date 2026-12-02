@@ -158,16 +158,6 @@
     ],
     "rach-id": [
       {
-        "number": 3770,
-        "title": "fix(propagation)!: [high] sign a fixed-size compact block digest from app version 12",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3770",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T14:16:39Z"
-      },
-      {
         "number": 3886,
         "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3886",
@@ -581,5 +571,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T14:27:13.184Z"
+  "fetchedAt": "2026-12-02T14:32:14.296Z"
 }
