@@ -96,6 +96,46 @@
         "requestedAt": "2026-12-02T12:34:05Z"
       },
       {
+        "number": 3867,
+        "title": "fix(propagation): [high] claim catch-up parts per peer instead of re-asking every peer",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3867",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T12:38:42Z"
+      },
+      {
+        "number": 3880,
+        "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T12:38:50Z"
+      },
+      {
+        "number": 3868,
+        "title": "fix(propagation): [high] size catch-up windows to each peer's rate and take over slow claimants",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3868",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T12:40:13Z"
+      },
+      {
+        "number": 3881,
+        "title": "test(propagation): [medium] cover rate-sized windows, take-over and the tip fan-out",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3881",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T12:40:23Z"
+      },
+      {
         "number": 3877,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.115.0 to 1.116.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3877",
@@ -220,6 +260,46 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:34:04Z"
+      },
+      {
+        "number": 3867,
+        "title": "fix(propagation): [high] claim catch-up parts per peer instead of re-asking every peer",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3867",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T12:38:41Z"
+      },
+      {
+        "number": 3880,
+        "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T12:38:48Z"
+      },
+      {
+        "number": 3868,
+        "title": "fix(propagation): [high] size catch-up windows to each peer's rate and take over slow claimants",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3868",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T12:40:12Z"
+      },
+      {
+        "number": 3881,
+        "title": "test(propagation): [medium] cover rate-sized windows, take-over and the tip fan-out",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3881",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T12:40:22Z"
       },
       {
         "number": 3877,
@@ -501,5 +581,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T12:37:12.514Z"
+  "fetchedAt": "2026-12-02T12:42:11.688Z"
 }
