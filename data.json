@@ -66,16 +66,6 @@
         "requestedAt": "2026-12-01T22:39:37Z"
       },
       {
-        "number": 8868,
-        "title": "feat(version): [medium] support authenticated OTLP reporting",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8868",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:33:43Z"
-      },
-      {
         "number": 8648,
         "title": "test: [low] handle broadcast-time expiry in rejection test",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
@@ -157,16 +147,6 @@
       }
     ],
     "rach-id": [
-      {
-        "number": 8868,
-        "title": "feat(version): [medium] support authenticated OTLP reporting",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8868",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:33:42Z"
-      },
       {
         "number": 3871,
         "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
@@ -291,16 +271,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 8868,
-        "title": "feat(version): [medium] support authenticated OTLP reporting",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8868",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:33:41Z"
-      },
       {
         "number": 8648,
         "title": "test: [low] handle broadcast-time expiry in rejection test",
@@ -641,5 +611,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T12:02:11.558Z"
+  "fetchedAt": "2026-12-02T12:07:11.408Z"
 }
