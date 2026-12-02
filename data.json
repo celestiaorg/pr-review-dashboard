@@ -456,6 +456,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 8876,
+      "title": "chore(multiplexer): [medium] embed v11.0.1-corto and v10.6.0",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8876",
+      "repo": "celestia-app",
+      "author": "rach-id",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-02T17:21:28Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -530,5 +539,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T17:19:50.252Z"
+  "fetchedAt": "2026-12-02T17:24:50.799Z"
 }
