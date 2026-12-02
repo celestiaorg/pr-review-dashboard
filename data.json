@@ -22,16 +22,6 @@
         "requestedAt": "2026-12-02T18:07:35Z"
       },
       {
-        "number": 1184,
-        "title": "ci: [high] add citizen-stig and mcrakhman as code owners of policy files",
-        "url": "https://github.com/celestiaorg/lumina/pull/1184",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T18:23:16Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -154,16 +144,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T18:07:36Z"
-      },
-      {
-        "number": 1184,
-        "title": "ci: [high] add citizen-stig and mcrakhman as code owners of policy files",
-        "url": "https://github.com/celestiaorg/lumina/pull/1184",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T18:23:17Z"
       }
     ],
     "rach-id": [],
@@ -331,16 +311,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-02T18:07:34Z"
-      },
-      {
-        "number": 1184,
-        "title": "ci: [high] add citizen-stig and mcrakhman as code owners of policy files",
-        "url": "https://github.com/celestiaorg/lumina/pull/1184",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-02T18:23:14Z"
       },
       {
         "number": 52,
@@ -589,5 +559,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T18:44:51.976Z"
+  "fetchedAt": "2026-12-02T18:49:52.186Z"
 }
