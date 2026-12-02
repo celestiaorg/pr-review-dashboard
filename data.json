@@ -20,6 +20,16 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-01T22:39:36Z"
+      },
+      {
+        "number": 222,
+        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
+        "url": "https://github.com/celestiaorg/tastora/pull/222",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T01:56:04Z"
       }
     ],
     "pippokr": [],
@@ -349,5 +359,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T01:51:17.863Z"
+  "fetchedAt": "2026-12-02T01:56:18.429Z"
 }
