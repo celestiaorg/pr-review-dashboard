@@ -154,29 +154,9 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T13:32:43Z"
-      },
-      {
-        "number": 3885,
-        "title": "test(e2e): [low] start the load timeout once a node serves RPC",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3885",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T14:14:18Z"
       }
     ],
     "rach-id": [
-      {
-        "number": 3885,
-        "title": "test(e2e): [low] start the load timeout once a node serves RPC",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3885",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T14:14:17Z"
-      },
       {
         "number": 3770,
         "title": "fix(propagation)!: [high] sign a fixed-size compact block digest from app version 12",
@@ -186,6 +166,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-02T14:16:39Z"
+      },
+      {
+        "number": 3886,
+        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3886",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-02T14:25:52Z"
       }
     ],
     "renaynay": [
@@ -320,6 +310,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T14:16:38Z"
+      },
+      {
+        "number": 3886,
+        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3886",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T14:25:51Z"
       }
     ],
     "vgonkivs": [
@@ -581,5 +581,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T14:22:14.303Z"
+  "fetchedAt": "2026-12-02T14:27:13.184Z"
 }
