@@ -456,6 +456,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 1182,
+      "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
+      "url": "https://github.com/celestiaorg/lumina/pull/1182",
+      "repo": "lumina",
+      "author": "citizen-stig",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-02T13:32:01Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -530,5 +539,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T13:27:12.466Z"
+  "fetchedAt": "2026-12-02T13:32:12.435Z"
 }
