@@ -156,16 +156,6 @@
         "requestedAt": "2026-12-02T15:30:18Z"
       },
       {
-        "number": 8872,
-        "title": "chore(deps): [high] bump celestia-core to v0.43.0",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8872",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T16:18:24Z"
-      },
-      {
         "number": 8873,
         "title": "chore(deps): [medium] bump cosmos-sdk to v0.53.9 and store to v1.1.3-celestia.8",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8873",
@@ -332,7 +322,7 @@
       },
       {
         "number": 8872,
-        "title": "chore(deps): [high] bump celestia-core to v0.43.0",
+        "title": "chore(deps): [medium] bump celestia-core to v0.43.0",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8872",
         "repo": "celestia-app",
         "author": "rach-id",
@@ -600,5 +590,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T16:24:50.504Z"
+  "fetchedAt": "2026-12-02T16:29:50.451Z"
 }
