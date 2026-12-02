@@ -66,18 +66,7 @@
         "requestedAt": "2026-12-01T22:39:37Z"
       }
     ],
-    "rach-id": [
-      {
-        "number": 3869,
-        "title": "fix(p2p): [high] limit message size per peer on blocksync and statesync channels (backport #3851)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3869",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T08:32:51Z"
-      }
-    ],
+    "rach-id": [],
     "renaynay": [
       {
         "number": 444,
@@ -401,5 +390,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T08:51:45.501Z"
+  "fetchedAt": "2026-12-02T08:56:45.303Z"
 }
