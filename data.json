@@ -293,16 +293,6 @@
         "requestedAt": "2026-12-01T22:39:35Z"
       },
       {
-        "number": 5450,
-        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-corto",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5450",
-        "repo": "celestia-node",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-02T13:08:06Z"
-      },
-      {
         "number": 1182,
         "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
         "url": "https://github.com/celestiaorg/lumina/pull/1182",
@@ -395,16 +385,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 5450,
-        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-corto",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5450",
-        "repo": "celestia-node",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-02T13:08:08Z"
-      },
       {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
@@ -560,5 +540,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T13:57:13.593Z"
+  "fetchedAt": "2026-12-02T14:02:12.655Z"
 }
