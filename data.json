@@ -76,56 +76,6 @@
         "requestedAt": "2026-12-02T10:19:31Z"
       },
       {
-        "number": 3871,
-        "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3871",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:23:20Z"
-      },
-      {
-        "number": 3872,
-        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.2 to 0.18.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3872",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:23:24Z"
-      },
-      {
-        "number": 3873,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.3.0 to 3.4.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3873",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:23:27Z"
-      },
-      {
-        "number": 3874,
-        "title": "build(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3874",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:23:40Z"
-      },
-      {
-        "number": 3876,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.1 to 1.21.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3876",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T09:24:53Z"
-      },
-      {
         "number": 3877,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.115.0 to 1.116.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3877",
@@ -146,78 +96,7 @@
         "requestedAt": "2026-12-02T09:27:34Z"
       }
     ],
-    "rach-id": [
-      {
-        "number": 3871,
-        "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3871",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:23:19Z"
-      },
-      {
-        "number": 3872,
-        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.2 to 0.18.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3872",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:23:22Z"
-      },
-      {
-        "number": 3873,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.3.0 to 3.4.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3873",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:23:26Z"
-      },
-      {
-        "number": 3874,
-        "title": "build(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3874",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:23:39Z"
-      },
-      {
-        "number": 3876,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.1 to 1.21.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3876",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:24:52Z"
-      },
-      {
-        "number": 3877,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.115.0 to 1.116.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3877",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:26:01Z"
-      },
-      {
-        "number": 3878,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.19 to 1.33.21",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3878",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T09:27:33Z"
-      }
-    ],
+    "rach-id": [],
     "renaynay": [
       {
         "number": 444,
@@ -280,56 +159,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T10:19:30Z"
-      },
-      {
-        "number": 3871,
-        "title": "build(deps): [medium] bump slackapi/slack-github-action from 4.0.0 to 4.1.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3871",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:23:17Z"
-      },
-      {
-        "number": 3872,
-        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.2 to 0.18.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3872",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:23:21Z"
-      },
-      {
-        "number": 3873,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.3.0 to 3.4.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3873",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:23:25Z"
-      },
-      {
-        "number": 3874,
-        "title": "build(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3874",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:23:38Z"
-      },
-      {
-        "number": 3876,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.1 to 1.21.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3876",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T09:24:51Z"
       },
       {
         "number": 3877,
@@ -611,5 +440,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T12:27:11.348Z"
+  "fetchedAt": "2026-12-02T12:32:12.773Z"
 }
