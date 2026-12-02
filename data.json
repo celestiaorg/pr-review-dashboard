@@ -22,6 +22,16 @@
         "requestedAt": "2026-12-01T22:39:36Z"
       },
       {
+        "number": 1182,
+        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
+        "url": "https://github.com/celestiaorg/lumina/pull/1182",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T13:32:42Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -134,6 +144,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T12:40:23Z"
+      },
+      {
+        "number": 1182,
+        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
+        "url": "https://github.com/celestiaorg/lumina/pull/1182",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T13:32:43Z"
       }
     ],
     "rach-id": [],
@@ -281,6 +301,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-02T13:08:06Z"
+      },
+      {
+        "number": 1182,
+        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
+        "url": "https://github.com/celestiaorg/lumina/pull/1182",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-02T13:32:41Z"
       },
       {
         "number": 52,
@@ -456,15 +486,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 1182,
-      "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
-      "url": "https://github.com/celestiaorg/lumina/pull/1182",
-      "repo": "lumina",
-      "author": "citizen-stig",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-02T13:32:01Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -539,5 +560,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T13:32:12.435Z"
+  "fetchedAt": "2026-12-02T13:37:13.717Z"
 }
