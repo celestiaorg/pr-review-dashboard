@@ -154,10 +154,30 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T15:30:18Z"
+      },
+      {
+        "number": 3888,
+        "title": "chore(deps): [low] bump go-square/v4 to v4.3.2",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3888",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T15:59:23Z"
       }
     ],
     "rach-id": [],
     "renaynay": [
+      {
+        "number": 5451,
+        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-mocha",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5451",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-02T15:56:14Z"
+      },
       {
         "number": 444,
         "title": "feat(sync): [high] trace Head stages and pruning",
@@ -309,6 +329,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
+      },
+      {
+        "number": 3888,
+        "title": "chore(deps): [low] bump go-square/v4 to v4.3.2",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3888",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T15:59:21Z"
       }
     ],
     "vgonkivs": [
@@ -321,6 +351,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-02T13:32:41Z"
+      },
+      {
+        "number": 5451,
+        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-mocha",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5451",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-02T15:56:31Z"
       },
       {
         "number": 52,
@@ -405,6 +445,16 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
+      {
+        "number": 5451,
+        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-mocha",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5451",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-02T15:56:32Z"
+      },
       {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
@@ -560,5 +610,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T15:54:50.483Z"
+  "fetchedAt": "2026-12-02T15:59:49.273Z"
 }
