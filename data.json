@@ -124,9 +124,30 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T18:07:36Z"
+      },
+      {
+        "number": 3889,
+        "title": "fix(crypto/merkle): [medium] prevent URL-encoded key paths from colliding with the hex marker",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3889",
+        "repo": "celestia-core",
+        "author": "amalsaidov",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T20:21:06Z"
       }
     ],
-    "rach-id": [],
+    "rach-id": [
+      {
+        "number": 3889,
+        "title": "fix(crypto/merkle): [medium] prevent URL-encoded key paths from colliding with the hex marker",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3889",
+        "repo": "celestia-core",
+        "author": "amalsaidov",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-02T20:21:05Z"
+      }
+    ],
     "renaynay": [
       {
         "number": 444,
@@ -269,6 +290,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
+      },
+      {
+        "number": 3889,
+        "title": "fix(crypto/merkle): [medium] prevent URL-encoded key paths from colliding with the hex marker",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3889",
+        "repo": "celestia-core",
+        "author": "amalsaidov",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T20:21:03Z"
       }
     ],
     "vgonkivs": [
@@ -520,5 +551,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T20:19:52.815Z"
+  "fetchedAt": "2026-12-02T20:24:52.908Z"
 }
