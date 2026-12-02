@@ -12,16 +12,6 @@
         "requestedAt": "2026-12-01T16:56:00Z"
       },
       {
-        "number": 1181,
-        "title": "fix(grpc): [high] fail over when tonic's grpc-timeout layer fires",
-        "url": "https://github.com/celestiaorg/lumina/pull/1181",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-01T22:39:36Z"
-      },
-      {
         "number": 1182,
         "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
         "url": "https://github.com/celestiaorg/lumina/pull/1182",
@@ -64,16 +54,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-01T15:30:47Z"
-      },
-      {
-        "number": 1181,
-        "title": "fix(grpc): [high] fail over when tonic's grpc-timeout layer fires",
-        "url": "https://github.com/celestiaorg/lumina/pull/1181",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T22:39:37Z"
       },
       {
         "number": 3866,
@@ -272,16 +252,6 @@
       }
     ],
     "vgonkivs": [
-      {
-        "number": 1181,
-        "title": "fix(grpc): [high] fail over when tonic's grpc-timeout layer fires",
-        "url": "https://github.com/celestiaorg/lumina/pull/1181",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-01T22:39:35Z"
-      },
       {
         "number": 1182,
         "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
@@ -530,5 +500,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T14:57:13.887Z"
+  "fetchedAt": "2026-12-02T15:02:14.478Z"
 }
