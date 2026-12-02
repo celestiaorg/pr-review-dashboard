@@ -154,6 +154,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T15:30:18Z"
+      },
+      {
+        "number": 8872,
+        "title": "chore(deps): [high] bump celestia-core to v0.43.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8872",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T16:18:24Z"
       }
     ],
     "rach-id": [],
@@ -309,6 +319,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
+      },
+      {
+        "number": 8872,
+        "title": "chore(deps): [high] bump celestia-core to v0.43.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8872",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T16:18:23Z"
       }
     ],
     "vgonkivs": [
@@ -486,6 +506,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 8873,
+      "title": "chore(deps): [medium] bump cosmos-sdk to v0.53.9 and store to v1.1.3-celestia.8",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8873",
+      "repo": "celestia-app",
+      "author": "rach-id",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-02T16:15:35Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -560,5 +589,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T16:14:50.997Z"
+  "fetchedAt": "2026-12-02T16:19:50.367Z"
 }
