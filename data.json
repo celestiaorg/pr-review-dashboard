@@ -2,16 +2,6 @@
   "reviews": {
     "chatton": [
       {
-        "number": 1182,
-        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
-        "url": "https://github.com/celestiaorg/lumina/pull/1182",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T13:32:42Z"
-      },
-      {
         "number": 1183,
         "title": "ci: [high] publish crates via trusted publishing",
         "url": "https://github.com/celestiaorg/lumina/pull/1183",
@@ -104,16 +94,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T12:40:23Z"
-      },
-      {
-        "number": 1182,
-        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
-        "url": "https://github.com/celestiaorg/lumina/pull/1182",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T13:32:43Z"
       },
       {
         "number": 3883,
@@ -292,16 +272,6 @@
       }
     ],
     "vgonkivs": [
-      {
-        "number": 1182,
-        "title": "fix(node): [high] bound shrex responses by the DAH before decoding",
-        "url": "https://github.com/celestiaorg/lumina/pull/1182",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-02T13:32:41Z"
-      },
       {
         "number": 1183,
         "title": "ci: [high] publish crates via trusted publishing",
@@ -559,5 +529,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T19:09:51.880Z"
+  "fetchedAt": "2026-12-02T19:14:52.473Z"
 }
