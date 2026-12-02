@@ -164,6 +164,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T15:29:38Z"
+      },
+      {
+        "number": 3884,
+        "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T15:30:18Z"
       }
     ],
     "rach-id": [],
@@ -329,6 +339,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:29:36Z"
+      },
+      {
+        "number": 3884,
+        "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T15:30:17Z"
       }
     ],
     "vgonkivs": [
@@ -580,5 +600,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T15:29:49.569Z"
+  "fetchedAt": "2026-12-02T15:34:49.296Z"
 }
