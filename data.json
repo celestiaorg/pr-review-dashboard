@@ -465,6 +465,15 @@
       "waitingSince": "2026-12-02T17:21:28Z"
     },
     {
+      "number": 1183,
+      "title": "ci: [high] publish crates via trusted publishing",
+      "url": "https://github.com/celestiaorg/lumina/pull/1183",
+      "repo": "lumina",
+      "author": "sysrex",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-02T17:38:39Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -539,5 +548,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T17:34:50.782Z"
+  "fetchedAt": "2026-12-02T17:39:50.724Z"
 }
