@@ -273,6 +273,16 @@
         "requestedAt": "2026-12-01T22:39:35Z"
       },
       {
+        "number": 5450,
+        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-corto",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5450",
+        "repo": "celestia-node",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-02T13:08:06Z"
+      },
+      {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
@@ -355,6 +365,16 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
+      {
+        "number": 5450,
+        "title": "chore(deps): [medium] bump celestia-app to v11.0.1-corto",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5450",
+        "repo": "celestia-node",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-02T13:08:08Z"
+      },
       {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
@@ -510,5 +530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T13:07:11.833Z"
+  "fetchedAt": "2026-12-02T13:12:12.337Z"
 }
