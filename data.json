@@ -76,16 +76,6 @@
         "requestedAt": "2026-12-01T22:39:37Z"
       },
       {
-        "number": 8648,
-        "title": "test: [low] handle broadcast-time expiry in rejection test",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T10:19:31Z"
-      },
-      {
         "number": 3866,
         "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3866",
@@ -156,18 +146,7 @@
         "requestedAt": "2026-12-02T13:32:43Z"
       }
     ],
-    "rach-id": [
-      {
-        "number": 3886,
-        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3886",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-02T14:25:52Z"
-      }
-    ],
+    "rach-id": [],
     "renaynay": [
       {
         "number": 444,
@@ -221,16 +200,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 8648,
-        "title": "test: [low] handle broadcast-time expiry in rejection test",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T10:19:30Z"
-      },
       {
         "number": 3866,
         "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
@@ -561,5 +530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T14:37:13.302Z"
+  "fetchedAt": "2026-12-02T14:42:13.765Z"
 }
