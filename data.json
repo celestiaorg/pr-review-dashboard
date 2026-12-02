@@ -36,16 +36,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 8835,
-        "title": "docs(adr): [high] ADR-034 fast genesis sync",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8835",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-11-29T21:00:24Z"
-      },
-      {
         "number": 8865,
         "title": "perf(rsema1d): [high] share encode workers across concurrent encodes",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8865",
@@ -590,5 +580,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T16:49:51.908Z"
+  "fetchedAt": "2026-12-02T16:54:50.547Z"
 }
