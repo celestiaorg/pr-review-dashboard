@@ -124,6 +124,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T09:26:02Z"
+      },
+      {
+        "number": 3878,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.19 to 1.33.21",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3878",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T09:27:34Z"
       }
     ],
     "rach-id": [
@@ -186,6 +196,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-02T09:26:01Z"
+      },
+      {
+        "number": 3878,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.19 to 1.33.21",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3878",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-02T09:27:33Z"
       }
     ],
     "renaynay": [
@@ -300,6 +320,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T09:26:00Z"
+      },
+      {
+        "number": 3878,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.19 to 1.33.21",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3878",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T09:27:32Z"
       }
     ],
     "vgonkivs": [
@@ -561,5 +591,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-02T09:26:48.148Z"
+  "fetchedAt": "2026-12-02T09:31:45.869Z"
 }
