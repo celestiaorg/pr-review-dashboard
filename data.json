@@ -239,16 +239,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
-      },
-      {
-        "number": 8879,
-        "title": "fix!: [high] drop the cancelled Corto v12 upgrade",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8879",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-03T16:22:54Z"
       }
     ],
     "vgonkivs": [
@@ -517,5 +507,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T16:27:01.703Z"
+  "fetchedAt": "2026-12-03T16:32:01.058Z"
 }
