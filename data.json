@@ -26,6 +26,16 @@
         "requestedAt": "2026-12-01T15:30:47Z"
       },
       {
+        "number": 8648,
+        "title": "test: [low] handle broadcast-time expiry in rejection test",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-02T10:19:31Z"
+      },
+      {
         "number": 3866,
         "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3866",
@@ -170,6 +180,16 @@
       }
     ],
     "rootulp": [
+      {
+        "number": 8648,
+        "title": "test: [low] handle broadcast-time expiry in rejection test",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8648",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-02T10:19:30Z"
+      },
       {
         "number": 3866,
         "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
@@ -528,5 +548,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T11:46:23.362Z"
+  "fetchedAt": "2026-12-03T11:51:23.710Z"
 }
