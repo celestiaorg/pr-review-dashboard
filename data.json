@@ -249,16 +249,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
-      },
-      {
-        "number": 8878,
-        "title": "fix(x/fibre)!: [high] settle payment promise timeouts against the remaining escrow balance",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8878",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-03T13:03:03Z"
       }
     ],
     "vgonkivs": [
@@ -547,5 +537,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T15:17:00.828Z"
+  "fetchedAt": "2026-12-03T15:22:00.724Z"
 }
