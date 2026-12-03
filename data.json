@@ -466,15 +466,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 5454,
-      "title": "fix(shwap): [medium] return GetRange errors for multi-namespace ranges at once",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5454",
-      "repo": "celestia-node",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-03T00:41:36Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -558,5 +549,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T08:21:19.396Z"
+  "fetchedAt": "2026-12-03T08:26:19.728Z"
 }
