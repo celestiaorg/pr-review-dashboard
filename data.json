@@ -2,16 +2,6 @@
   "reviews": {
     "chatton": [
       {
-        "number": 1183,
-        "title": "ci: [high] publish crates via trusted publishing",
-        "url": "https://github.com/celestiaorg/lumina/pull/1183",
-        "repo": "lumina",
-        "author": "sysrex",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T18:07:35Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -114,16 +104,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T15:30:18Z"
-      },
-      {
-        "number": 1183,
-        "title": "ci: [high] publish crates via trusted publishing",
-        "url": "https://github.com/celestiaorg/lumina/pull/1183",
-        "repo": "lumina",
-        "author": "sysrex",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T18:07:36Z"
       }
     ],
     "rach-id": [],
@@ -272,16 +252,6 @@
       }
     ],
     "vgonkivs": [
-      {
-        "number": 1183,
-        "title": "ci: [high] publish crates via trusted publishing",
-        "url": "https://github.com/celestiaorg/lumina/pull/1183",
-        "repo": "lumina",
-        "author": "sysrex",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-02T18:07:34Z"
-      },
       {
         "number": 5452,
         "title": "chore(deps): [high] support celestia-app v12",
@@ -549,5 +519,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T09:41:20.441Z"
+  "fetchedAt": "2026-12-03T09:46:22.266Z"
 }
