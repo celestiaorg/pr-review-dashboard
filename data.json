@@ -436,6 +436,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 1188,
+      "title": "chore(deps): [low] upgrade leopard-codec",
+      "url": "https://github.com/celestiaorg/lumina/pull/1188",
+      "repo": "lumina",
+      "author": "citizen-stig",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-03T10:17:30Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -519,5 +528,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T10:16:21.797Z"
+  "fetchedAt": "2026-12-03T10:21:21.221Z"
 }
