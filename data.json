@@ -486,6 +486,15 @@
       "waitingSince": "2026-12-03T10:17:30Z"
     },
     {
+      "number": 3890,
+      "title": "test(rpc/core): [low] set ProxyAppSnapshot in the fuzz environment",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3890",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-03T14:16:41Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -569,5 +578,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T14:11:59.601Z"
+  "fetchedAt": "2026-12-03T14:16:59.264Z"
 }
