@@ -116,7 +116,18 @@
         "requestedAt": "2026-12-02T15:30:18Z"
       }
     ],
-    "rach-id": [],
+    "rach-id": [
+      {
+        "number": 8878,
+        "title": "fix(x/fibre)!: [high] settle payment promise timeouts against the remaining escrow balance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8878",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-03T13:03:10Z"
+      }
+    ],
     "renaynay": [
       {
         "number": 5452,
@@ -269,6 +280,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
+      },
+      {
+        "number": 8878,
+        "title": "fix(x/fibre)!: [high] settle payment promise timeouts against the remaining escrow balance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8878",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-03T13:03:03Z"
       }
     ],
     "vgonkivs": [
@@ -548,5 +569,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T13:01:59.326Z"
+  "fetchedAt": "2026-12-03T13:06:59.805Z"
 }
