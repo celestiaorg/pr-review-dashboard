@@ -501,6 +501,15 @@
       "author": "github-actions",
       "authorCategory": "bot",
       "waitingSince": "2026-11-30T05:26:30Z"
+    },
+    {
+      "number": 376,
+      "title": "chore(deps): [high] bump github.com/tidwall/gjson from 1.20.6 to 1.20.7",
+      "url": "https://github.com/celestiaorg/nmt/pull/376",
+      "repo": "nmt",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-03T02:53:37Z"
     }
   ],
   "teamMembers": [
@@ -559,5 +568,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T02:50:51.088Z"
+  "fetchedAt": "2026-12-03T02:55:51.083Z"
 }
