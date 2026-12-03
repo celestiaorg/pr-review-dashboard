@@ -239,6 +239,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
+      },
+      {
+        "number": 8881,
+        "title": "chore(multiplexer): [medium] embed v11.0.2-corto",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8881",
+        "repo": "celestia-app",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-03T17:55:20Z"
       }
     ],
     "vgonkivs": [
@@ -424,15 +434,6 @@
       "waitingSince": "2026-12-03T14:16:41Z"
     },
     {
-      "number": 8881,
-      "title": "chore(multiplexer): [medium] embed v11.0.2-corto",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/8881",
-      "repo": "celestia-app",
-      "author": "rach-id",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-03T17:03:12Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -516,5 +517,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T17:52:03.157Z"
+  "fetchedAt": "2026-12-03T17:57:03.035Z"
 }
