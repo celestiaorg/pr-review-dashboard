@@ -109,16 +109,6 @@
     "rach-id": [],
     "renaynay": [
       {
-        "number": 5452,
-        "title": "chore(deps): [high] support celestia-app v12",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5452",
-        "repo": "celestia-node",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-02T20:42:23Z"
-      },
-      {
         "number": 444,
         "title": "feat(sync): [high] trace Head stages and pruning",
         "url": "https://github.com/celestiaorg/go-header/pull/444",
@@ -253,16 +243,6 @@
     ],
     "vgonkivs": [
       {
-        "number": 5452,
-        "title": "chore(deps): [high] support celestia-app v12",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5452",
-        "repo": "celestia-node",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-02T20:42:37Z"
-      },
-      {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
@@ -345,16 +325,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 5452,
-        "title": "chore(deps): [high] support celestia-app v12",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5452",
-        "repo": "celestia-node",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-02T20:42:38Z"
-      },
       {
         "number": 52,
         "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
@@ -454,6 +424,15 @@
       "waitingSince": "2026-12-03T14:16:41Z"
     },
     {
+      "number": 8879,
+      "title": "fix!: [high] drop the cancelled Corto v12 upgrade",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8879",
+      "repo": "celestia-app",
+      "author": "rach-id",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-03T16:16:40Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -537,5 +516,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T16:12:01.059Z"
+  "fetchedAt": "2026-12-03T16:17:00.899Z"
 }
