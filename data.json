@@ -16,16 +16,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 3879,
-        "title": "test(propagation): [medium] cover counted part serving and committed tip wants served from the store",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3879",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T12:34:05Z"
-      },
-      {
         "number": 3867,
         "title": "fix(propagation): [high] claim catch-up parts per peer instead of re-asking every peer",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3867",
@@ -364,6 +354,15 @@
       "waitingSince": "2026-12-04T14:08:36Z"
     },
     {
+      "number": 1189,
+      "title": "chore(deps): [low] bump minimatch and cross-spawn in JS tooling",
+      "url": "https://github.com/celestiaorg/lumina/pull/1189",
+      "repo": "lumina",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-04T14:09:22Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -510,5 +509,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T14:08:44.192Z"
+  "fetchedAt": "2026-12-04T14:13:44.133Z"
 }
