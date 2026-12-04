@@ -219,16 +219,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:40:22Z"
-      },
-      {
-        "number": 3884,
-        "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T15:30:17Z"
       }
     ],
     "vgonkivs": [
@@ -497,5 +487,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T00:02:53.830Z"
+  "fetchedAt": "2026-12-04T00:07:53.734Z"
 }
