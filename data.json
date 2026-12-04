@@ -16,16 +16,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 3868,
-        "title": "fix(propagation): [high] size catch-up windows to each peer's rate and take over slow claimants",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3868",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T12:40:13Z"
-      },
-      {
         "number": 3881,
         "title": "test(propagation): [medium] cover rate-sized windows, take-over and the tip fan-out",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3881",
@@ -489,5 +479,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T14:48:44.560Z"
+  "fetchedAt": "2026-12-04T14:53:45.158Z"
 }
