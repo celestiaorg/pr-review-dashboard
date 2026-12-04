@@ -313,15 +313,6 @@
       "waitingSince": "2026-12-04T14:08:36Z"
     },
     {
-      "number": 1189,
-      "title": "chore(deps): [low] bump minimatch and cross-spawn in JS tooling",
-      "url": "https://github.com/celestiaorg/lumina/pull/1189",
-      "repo": "lumina",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-04T14:09:22Z"
-    },
-    {
       "number": 3892,
       "title": "fix(privval): [high] support ML-DSA transport and Celestia signing budgets",
       "url": "https://github.com/celestiaorg/celestia-core/pull/3892",
@@ -495,5 +486,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T17:19:11.185Z"
+  "fetchedAt": "2026-12-04T17:24:11.424Z"
 }
