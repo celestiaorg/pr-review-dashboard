@@ -221,16 +221,6 @@
         "requestedAt": "2026-12-02T12:40:22Z"
       },
       {
-        "number": 3883,
-        "title": "perf(blocksync): [high] poll peer status every second",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3883",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-02T15:29:36Z"
-      },
-      {
         "number": 3884,
         "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
@@ -239,16 +229,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T15:30:17Z"
-      },
-      {
-        "number": 8881,
-        "title": "chore(multiplexer): [medium] embed v11.0.2-corto",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8881",
-        "repo": "celestia-app",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-03T17:55:20Z"
       }
     ],
     "vgonkivs": [
@@ -425,15 +405,6 @@
       "waitingSince": "2026-12-03T10:17:30Z"
     },
     {
-      "number": 3890,
-      "title": "test(rpc/core): [low] set ProxyAppSnapshot in the fuzz environment",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3890",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-03T14:16:41Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -526,5 +497,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-03T23:57:54.816Z"
+  "fetchedAt": "2026-12-04T00:02:53.830Z"
 }
