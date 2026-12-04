@@ -322,6 +322,24 @@
       "waitingSince": "2026-12-04T14:09:22Z"
     },
     {
+      "number": 3892,
+      "title": "fix(privval): [high] support ML-DSA transport and Celestia signing budgets",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3892",
+      "repo": "celestia-core",
+      "author": "damiannolan",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-04T15:01:56Z"
+    },
+    {
+      "number": 3891,
+      "title": "feat(crypto): [high] backport ML-DSA-65 and commit sizing",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3891",
+      "repo": "celestia-core",
+      "author": "damiannolan",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-04T15:02:09Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -468,5 +486,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T14:58:45.026Z"
+  "fetchedAt": "2026-12-04T15:03:45.147Z"
 }
