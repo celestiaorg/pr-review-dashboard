@@ -292,24 +292,6 @@
       "waitingSince": "2026-12-04T15:02:09Z"
     },
     {
-      "number": 3894,
-      "title": "test(mempool/cat): [low] wait for open requests in sequential txs test",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3894",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-04T15:06:06Z"
-    },
-    {
-      "number": 3895,
-      "title": "test(propagation): [low] fix nil peer panic in TestHandleCompactBlockForwarding",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3895",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-04T19:40:03Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -465,5 +447,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T21:49:35.421Z"
+  "fetchedAt": "2026-12-04T21:54:35.676Z"
 }
