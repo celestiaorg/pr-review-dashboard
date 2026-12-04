@@ -18,16 +18,6 @@
     "rach-id": [],
     "renaynay": [
       {
-        "number": 444,
-        "title": "feat(sync): [high] trace Head stages and pruning",
-        "url": "https://github.com/celestiaorg/go-header/pull/444",
-        "repo": "go-header",
-        "author": "loglapa",
-        "authorCategory": "external",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-11-26T19:01:09Z"
-      },
-      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -118,6 +108,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:40:22Z"
+      },
+      {
+        "number": 444,
+        "title": "feat(sync): [high] trace Head stages and pruning",
+        "url": "https://github.com/celestiaorg/go-header/pull/444",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-04T17:41:41Z"
       }
     ],
     "vgonkivs": [
@@ -466,5 +466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T17:39:11.201Z"
+  "fetchedAt": "2026-12-04T17:44:11.078Z"
 }
