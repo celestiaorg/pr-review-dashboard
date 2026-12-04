@@ -447,6 +447,15 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-04T09:29:45Z"
+    },
+    {
+      "number": 457,
+      "title": "chore(deps): [high] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+      "url": "https://github.com/celestiaorg/go-header/pull/457",
+      "repo": "go-header",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-04T09:54:51Z"
     }
   ],
   "teamMembers": [
@@ -505,5 +514,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T09:53:20.764Z"
+  "fetchedAt": "2026-12-04T09:58:20.833Z"
 }
