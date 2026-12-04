@@ -434,6 +434,15 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-04T11:27:33Z"
+    },
+    {
+      "number": 223,
+      "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
+      "url": "https://github.com/celestiaorg/tastora/pull/223",
+      "repo": "tastora",
+      "author": "yash251",
+      "authorCategory": "external",
+      "waitingSince": "2026-12-04T12:13:36Z"
     }
   ],
   "teamMembers": [
@@ -492,5 +501,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T12:08:43.514Z"
+  "fetchedAt": "2026-12-04T12:13:42.669Z"
 }
