@@ -14,18 +14,7 @@
     ],
     "pippokr": [],
     "damiannolan": [],
-    "ninabarbakadze": [
-      {
-        "number": 3881,
-        "title": "test(propagation): [medium] cover rate-sized windows, take-over and the tip fan-out",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3881",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T12:40:23Z"
-      }
-    ],
+    "ninabarbakadze": [],
     "rach-id": [],
     "renaynay": [
       {
@@ -479,5 +468,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T14:53:45.158Z"
+  "fetchedAt": "2026-12-04T14:58:45.026Z"
 }
