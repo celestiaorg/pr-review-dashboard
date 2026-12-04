@@ -16,26 +16,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 8865,
-        "title": "perf(rsema1d): [high] share encode workers across concurrent encodes",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8865",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-01T15:30:47Z"
-      },
-      {
-        "number": 3866,
-        "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3866",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T12:33:57Z"
-      },
-      {
         "number": 3879,
         "title": "test(propagation): [medium] cover counted part serving and committed tip wants served from the store",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3879",
@@ -84,16 +64,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-02T12:40:23Z"
-      },
-      {
-        "number": 3884,
-        "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T15:30:18Z"
       }
     ],
     "rach-id": [],
@@ -522,5 +492,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T11:48:41.538Z"
+  "fetchedAt": "2026-12-04T11:53:42.436Z"
 }
