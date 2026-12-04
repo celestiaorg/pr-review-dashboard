@@ -438,6 +438,15 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-04T04:08:33Z"
+    },
+    {
+      "number": 66,
+      "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+      "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+      "repo": "go-libp2p-messenger",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-04T09:29:45Z"
     }
   ],
   "teamMembers": [
@@ -496,5 +505,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T09:28:20.000Z"
+  "fetchedAt": "2026-12-04T09:33:19.518Z"
 }
