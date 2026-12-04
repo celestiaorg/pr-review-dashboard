@@ -340,6 +340,15 @@
       "waitingSince": "2026-12-04T15:02:09Z"
     },
     {
+      "number": 3894,
+      "title": "test(mempool/cat): [low] wait for open requests in sequential txs test",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3894",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-04T15:06:06Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -486,5 +495,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T15:03:45.147Z"
+  "fetchedAt": "2026-12-04T15:08:45.063Z"
 }
