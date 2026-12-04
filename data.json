@@ -304,15 +304,6 @@
       "waitingSince": "2026-12-03T10:17:30Z"
     },
     {
-      "number": 458,
-      "title": "ci(dependabot): [low] ignore legacy go-libp2p v6.0.23+incompatible tag",
-      "url": "https://github.com/celestiaorg/go-header/pull/458",
-      "repo": "go-header",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-04T14:08:36Z"
-    },
-    {
       "number": 3892,
       "title": "fix(privval): [high] support ML-DSA transport and Celestia signing budgets",
       "url": "https://github.com/celestiaorg/celestia-core/pull/3892",
@@ -421,6 +412,15 @@
       "waitingSince": "2026-12-04T11:27:33Z"
     },
     {
+      "number": 459,
+      "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p from 0.51.0 to 0.52.0",
+      "url": "https://github.com/celestiaorg/go-header/pull/459",
+      "repo": "go-header",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-04T17:28:48Z"
+    },
+    {
       "number": 223,
       "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
       "url": "https://github.com/celestiaorg/tastora/pull/223",
@@ -486,5 +486,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T17:24:11.424Z"
+  "fetchedAt": "2026-12-04T17:29:12.573Z"
 }
