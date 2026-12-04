@@ -355,6 +355,15 @@
       "waitingSince": "2026-12-03T10:17:30Z"
     },
     {
+      "number": 458,
+      "title": "ci(dependabot): [low] ignore legacy go-libp2p v6.0.23+incompatible tag",
+      "url": "https://github.com/celestiaorg/go-header/pull/458",
+      "repo": "go-header",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-04T14:08:36Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -501,5 +510,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T14:03:44.109Z"
+  "fetchedAt": "2026-12-04T14:08:44.192Z"
 }
