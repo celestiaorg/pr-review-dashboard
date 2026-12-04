@@ -108,16 +108,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:40:22Z"
-      },
-      {
-        "number": 444,
-        "title": "feat(sync): [high] trace Head stages and pruning",
-        "url": "https://github.com/celestiaorg/go-header/pull/444",
-        "repo": "go-header",
-        "author": "loglapa",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-04T17:41:41Z"
       }
     ],
     "vgonkivs": [
@@ -466,5 +456,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T17:54:11.579Z"
+  "fetchedAt": "2026-12-04T17:59:11.480Z"
 }
