@@ -86,16 +86,6 @@
         "requestedAt": "2026-12-02T12:40:23Z"
       },
       {
-        "number": 3883,
-        "title": "perf(blocksync): [high] poll peer status every second",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3883",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-02T15:29:38Z"
-      },
-      {
         "number": 3884,
         "title": "perf(blocksync): [high] size the retry timeout from observed request latency",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3884",
@@ -532,5 +522,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-04T11:43:41.929Z"
+  "fetchedAt": "2026-12-04T11:48:41.538Z"
 }
