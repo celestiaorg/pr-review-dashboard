@@ -1,6 +1,17 @@
 {
   "reviews": {
-    "chatton": [],
+    "chatton": [
+      {
+        "number": 222,
+        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
+        "url": "https://github.com/celestiaorg/tastora/pull/222",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T01:56:04Z"
+      }
+    ],
     "pippokr": [],
     "damiannolan": [],
     "ninabarbakadze": [],
@@ -369,6 +380,15 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-04T17:28:48Z"
+    },
+    {
+      "number": 223,
+      "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
+      "url": "https://github.com/celestiaorg/tastora/pull/223",
+      "repo": "tastora",
+      "author": "yash251",
+      "authorCategory": "external",
+      "waitingSince": "2026-12-04T12:13:36Z"
     }
   ],
   "teamMembers": [
@@ -427,5 +447,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-06T12:07:46.328Z"
+  "fetchedAt": "2026-12-06T12:12:46.439Z"
 }
