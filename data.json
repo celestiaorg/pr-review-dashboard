@@ -466,15 +466,6 @@
       "waitingSince": "2026-12-04T09:29:45Z"
     },
     {
-      "number": 5456,
-      "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14 in /nodebuilder/tests/tastora",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5456",
-      "repo": "celestia-node",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-04T11:24:34Z"
-    },
-    {
       "number": 8886,
       "title": "chore(deps): [medium] bump the github-actions group with 4 updates",
       "url": "https://github.com/celestiaorg/celestia-app/pull/8886",
@@ -558,5 +549,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T13:34:41.331Z"
+  "fetchedAt": "2026-12-07T13:39:41.286Z"
 }
