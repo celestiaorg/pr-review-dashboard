@@ -332,6 +332,15 @@
       "waitingSince": "2026-12-07T10:34:13Z"
     },
     {
+      "number": 8867,
+      "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
+      "repo": "celestia-app",
+      "author": "ninabarbakadze",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-07T10:36:42Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -505,5 +514,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T10:34:38.199Z"
+  "fetchedAt": "2026-12-07T10:39:38.947Z"
 }
