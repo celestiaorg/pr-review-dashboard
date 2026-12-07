@@ -235,16 +235,6 @@
     ],
     "vgonkivs": [
       {
-        "number": 53,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/53",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T17:16:43Z"
-      },
-      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -287,16 +277,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 53,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/53",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-11-30T17:16:42Z"
-      },
       {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
@@ -474,6 +454,15 @@
       "waitingSince": "2026-12-07T17:14:45Z"
     },
     {
+      "number": 56,
+      "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+      "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
+      "repo": "fibre-gateway-client",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-07T17:15:19Z"
+    },
+    {
       "number": 223,
       "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
       "url": "https://github.com/celestiaorg/tastora/pull/223",
@@ -539,5 +528,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T17:15:10.932Z"
+  "fetchedAt": "2026-12-07T17:20:10.135Z"
 }
