@@ -19,9 +19,9 @@
     },
     "pippokr": {
       "week": {
-        "n": 5,
-        "medianHours": 0.4025,
-        "p90Hours": 6.847222222222222
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 5,
@@ -36,9 +36,9 @@
     },
     "damiannolan": {
       "week": {
-        "n": 1,
-        "medianHours": 0.09638888888888889,
-        "p90Hours": 0.09638888888888889
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 1,
@@ -53,9 +53,9 @@
     },
     "ninabarbakadze": {
       "week": {
-        "n": 14,
-        "medianHours": 49.60055555555556,
-        "p90Hours": 68.30888888888889
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 14,
@@ -70,9 +70,9 @@
     },
     "rach-id": {
       "week": {
-        "n": 17,
-        "medianHours": 3.093888888888889,
-        "p90Hours": 9.645555555555555
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 17,
@@ -87,9 +87,9 @@
     },
     "renaynay": {
       "week": {
-        "n": 6,
-        "medianHours": 15.928055555555556,
-        "p90Hours": 190.69027777777777
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 6,
@@ -104,9 +104,9 @@
     },
     "rootulp": {
       "week": {
-        "n": 16,
-        "medianHours": 4.355277777777777,
-        "p90Hours": 32.55388888888889
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 16,
@@ -155,9 +155,9 @@
     },
     "walldiss": {
       "week": {
-        "n": 4,
-        "medianHours": 62.433055555555555,
-        "p90Hours": 62.63666666666666
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
       },
       "month": {
         "n": 4,
@@ -223,9 +223,9 @@
       "defaultHidden": false
     }
   ],
-  "computedAt": "2026-12-06T04:44:26.300Z",
+  "computedAt": "2026-12-07T05:02:15.246Z",
   "windows": {
-    "weekStart": "2026-11-30T00:00:00.000Z",
+    "weekStart": "2026-12-07T00:00:00.000Z",
     "monthStart": "2026-12-01T00:00:00.000Z",
     "yearStart": "2026-01-01T00:00:00.000Z"
   }
