@@ -37,7 +37,18 @@
         "requestedAt": "2026-12-07T03:50:03Z"
       }
     ],
-    "rach-id": [],
+    "rach-id": [
+      {
+        "number": 3870,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-07T10:48:32Z"
+      }
+    ],
     "renaynay": [
       {
         "number": 454,
@@ -130,6 +141,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:40:22Z"
+      },
+      {
+        "number": 3870,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-07T10:48:39Z"
       }
     ],
     "vgonkivs": [
@@ -514,5 +535,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T10:44:39.561Z"
+  "fetchedAt": "2026-12-07T10:49:38.890Z"
 }
