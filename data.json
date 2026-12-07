@@ -81,16 +81,6 @@
     ],
     "renaynay": [
       {
-        "number": 5458,
-        "title": "chore(deps): [medium] bump the go-deps group across 1 directory with 2 updates",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5458",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-07T13:31:18Z"
-      },
-      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -412,15 +402,6 @@
       "waitingSince": "2026-12-07T10:36:42Z"
     },
     {
-      "number": 5460,
-      "title": "chore(deps): [medium] bump go-header to v0.8.12",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5460",
-      "repo": "celestia-node",
-      "author": "renaynay",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-07T13:29:11Z"
-    },
-    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -549,5 +530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T14:09:43.370Z"
+  "fetchedAt": "2026-12-07T14:14:41.960Z"
 }
