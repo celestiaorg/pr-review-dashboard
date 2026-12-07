@@ -27,16 +27,6 @@
     ],
     "ninabarbakadze": [
       {
-        "number": 8885,
-        "title": "docs(adr): [low] ADR-035 post-quantum user accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8885",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-07T03:50:03Z"
-      },
-      {
         "number": 8888,
         "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
@@ -528,5 +518,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T20:40:40.759Z"
+  "fetchedAt": "2026-12-07T20:45:40.040Z"
 }
