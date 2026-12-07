@@ -362,6 +362,24 @@
       "waitingSince": "2026-12-07T10:36:42Z"
     },
     {
+      "number": 8487,
+      "title": "docs: [high] add ADR 033 Fibre delegated server",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8487",
+      "repo": "celestia-app",
+      "author": "walldiss",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-07T13:28:52Z"
+    },
+    {
+      "number": 5460,
+      "title": "chore(deps): [high] bump go-header to v0.8.12",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5460",
+      "repo": "celestia-node",
+      "author": "renaynay",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-07T13:29:11Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -443,24 +461,6 @@
       "waitingSince": "2026-12-07T09:52:44Z"
     },
     {
-      "number": 5458,
-      "title": "chore(deps): [medium] bump the go-deps group across 1 directory with 2 updates",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5458",
-      "repo": "celestia-node",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-07T11:08:17Z"
-    },
-    {
-      "number": 5459,
-      "title": "chore(deps): [medium] bump the patch-updates group with 2 updates",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5459",
-      "repo": "celestia-node",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-07T11:08:26Z"
-    },
-    {
       "number": 223,
       "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
       "url": "https://github.com/celestiaorg/tastora/pull/223",
@@ -526,5 +526,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T13:24:41.085Z"
+  "fetchedAt": "2026-12-07T13:29:41.639Z"
 }
