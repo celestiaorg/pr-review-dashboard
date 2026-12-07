@@ -323,6 +323,15 @@
       "waitingSince": "2026-12-07T10:15:37Z"
     },
     {
+      "number": 8852,
+      "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8852",
+      "repo": "celestia-app",
+      "author": "ninabarbakadze",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-07T10:34:13Z"
+    },
+    {
       "number": 611,
       "title": "chore(peers): [medium] refresh mocha-5 peers",
       "url": "https://github.com/celestiaorg/networks/pull/611",
@@ -496,5 +505,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T10:29:38.082Z"
+  "fetchedAt": "2026-12-07T10:34:38.199Z"
 }
