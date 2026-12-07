@@ -404,6 +404,15 @@
       "waitingSince": "2026-12-04T17:28:48Z"
     },
     {
+      "number": 8886,
+      "title": "chore(deps): [medium] bump the github-actions group with 4 updates",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8886",
+      "repo": "celestia-app",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-07T09:49:04Z"
+    },
+    {
       "number": 223,
       "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
       "url": "https://github.com/celestiaorg/tastora/pull/223",
@@ -469,5 +478,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T09:44:37.635Z"
+  "fetchedAt": "2026-12-07T09:49:37.338Z"
 }
