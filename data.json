@@ -47,6 +47,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-07T10:48:32Z"
+      },
+      {
+        "number": 3856,
+        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3856",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-07T10:55:35Z"
       }
     ],
     "renaynay": [
@@ -151,6 +161,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-07T10:48:39Z"
+      },
+      {
+        "number": 3856,
+        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3856",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-07T10:55:35Z"
       }
     ],
     "vgonkivs": [
@@ -535,5 +555,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T10:54:38.791Z"
+  "fetchedAt": "2026-12-07T10:59:39.088Z"
 }
