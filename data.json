@@ -231,29 +231,9 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-07T13:31:59Z"
-      },
-      {
-        "number": 8888,
-        "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T15:28:33Z"
       }
     ],
     "vgonkivs": [
-      {
-        "number": 52,
-        "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-11-30T17:15:59Z"
-      },
       {
         "number": 53,
         "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
@@ -307,16 +287,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 52,
-        "title": "chore(deps): [medium] bump hyper from 1.12.0 to 1.13.0 in /clients/rust in the cargo-deps group",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/52",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-11-30T17:15:58Z"
-      },
       {
         "number": 53,
         "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
@@ -495,6 +465,15 @@
       "waitingSince": "2026-12-07T09:52:44Z"
     },
     {
+      "number": 55,
+      "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
+      "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
+      "repo": "fibre-gateway-client",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-07T17:14:45Z"
+    },
+    {
       "number": 223,
       "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
       "url": "https://github.com/celestiaorg/tastora/pull/223",
@@ -560,5 +539,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-07T17:10:09.697Z"
+  "fetchedAt": "2026-12-07T17:15:10.932Z"
 }
