@@ -96,6 +96,26 @@
         "requestedAt": "2026-12-08T13:19:52Z"
       },
       {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:40:16Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:41:45Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -156,6 +176,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T13:19:50Z"
+      },
+      {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:40:14Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:41:42Z"
       },
       {
         "number": 8890,
@@ -320,6 +360,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T13:18:40Z"
+      },
+      {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T13:40:15Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T13:41:44Z"
       },
       {
         "number": 8890,
@@ -630,5 +690,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T13:37:05.795Z"
+  "fetchedAt": "2026-12-08T13:42:05.772Z"
 }
