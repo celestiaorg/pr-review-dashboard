@@ -86,6 +86,16 @@
         "requestedAt": "2026-12-08T11:43:00Z"
       },
       {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:19:52Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -136,6 +146,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-07T15:28:34Z"
+      },
+      {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:19:50Z"
       },
       {
         "number": 8890,
@@ -290,6 +310,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T09:19:17Z"
+      },
+      {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T13:18:40Z"
       },
       {
         "number": 8890,
@@ -600,5 +630,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T13:17:05.831Z"
+  "fetchedAt": "2026-12-08T13:22:05.346Z"
 }
