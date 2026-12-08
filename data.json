@@ -106,16 +106,6 @@
         "requestedAt": "2026-12-08T13:41:45Z"
       },
       {
-        "number": 8889,
-        "title": "test(e2e): [low] log commit round and proposer for slowest Corto blocks",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8889",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T15:29:32Z"
-      },
-      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -196,16 +186,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T13:41:42Z"
-      },
-      {
-        "number": 8889,
-        "title": "test(e2e): [low] log commit round and proposer for slowest Corto blocks",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8889",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T15:29:31Z"
       },
       {
         "number": 8890,
@@ -691,5 +671,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T15:47:07.763Z"
+  "fetchedAt": "2026-12-08T15:52:07.697Z"
 }
