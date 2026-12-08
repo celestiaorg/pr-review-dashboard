@@ -2,6 +2,16 @@
   "reviews": {
     "chatton": [
       {
+        "number": 1191,
+        "title": "feat(types): [medium] expose blob share count, padding check and namespace rows",
+        "url": "https://github.com/celestiaorg/lumina/pull/1191",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-08T10:33:48Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -24,6 +34,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-07T15:28:35Z"
+      },
+      {
+        "number": 1191,
+        "title": "feat(types): [medium] expose blob share count, padding check and namespace rows",
+        "url": "https://github.com/celestiaorg/lumina/pull/1191",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T10:33:50Z"
       },
       {
         "number": 8890,
@@ -263,6 +283,16 @@
       }
     ],
     "vgonkivs": [
+      {
+        "number": 1191,
+        "title": "feat(types): [medium] expose blob share count, padding check and namespace rows",
+        "url": "https://github.com/celestiaorg/lumina/pull/1191",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-08T10:33:47Z"
+      },
       {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
@@ -530,5 +560,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T10:31:40.510Z"
+  "fetchedAt": "2026-12-08T10:36:42.179Z"
 }
