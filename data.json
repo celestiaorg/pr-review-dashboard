@@ -84,18 +84,7 @@
         "requestedAt": "2026-12-08T19:52:37Z"
       }
     ],
-    "damiannolan": [
-      {
-        "number": 8885,
-        "title": "docs(adr): [low] ADR-035 post-quantum user accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8885",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-08T19:41:27Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 1193,
@@ -146,16 +135,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-08T13:41:45Z"
-      },
-      {
-        "number": 8885,
-        "title": "docs(adr): [low] ADR-035 post-quantum user accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8885",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T19:41:27Z"
       },
       {
         "number": 8887,
@@ -821,5 +800,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T20:18:09.490Z"
+  "fetchedAt": "2026-12-08T20:23:09.364Z"
 }
