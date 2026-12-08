@@ -116,16 +116,6 @@
         "requestedAt": "2026-12-08T22:54:07Z"
       },
       {
-        "number": 8887,
-        "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T19:52:25Z"
-      },
-      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -246,16 +236,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
-      },
-      {
-        "number": 8887,
-        "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T19:52:24Z"
       },
       {
         "number": 8890,
@@ -709,5 +689,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T23:03:34.741Z"
+  "fetchedAt": "2026-12-08T23:08:34.034Z"
 }
