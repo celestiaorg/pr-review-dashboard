@@ -118,6 +118,16 @@
     ],
     "rach-id": [
       {
+        "number": 3870,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-07T10:48:32Z"
+      },
+      {
         "number": 3856,
         "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3856",
@@ -290,6 +300,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-02T12:40:22Z"
+      },
+      {
+        "number": 3870,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-07T10:48:39Z"
       },
       {
         "number": 8485,
@@ -671,5 +691,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T15:52:07.697Z"
+  "fetchedAt": "2026-12-08T16:43:06.098Z"
 }
