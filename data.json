@@ -193,16 +193,6 @@
         "requestedAt": "2026-12-07T10:48:39Z"
       },
       {
-        "number": 3856,
-        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3856",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T10:55:35Z"
-      },
-      {
         "number": 8485,
         "title": "docs: [high] add ADR 032 Fibre capacity incentives",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8485",
@@ -518,5 +508,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T05:36:12.875Z"
+  "fetchedAt": "2026-12-08T05:41:12.259Z"
 }
