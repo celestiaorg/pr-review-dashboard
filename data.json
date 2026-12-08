@@ -106,6 +106,16 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
+        "number": 3879,
+        "title": "test(propagation): [medium] cover counted part serving and committed tip wants served from the store",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3879",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T22:54:07Z"
+      },
+      {
         "number": 8887,
         "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
@@ -412,6 +422,66 @@
         "requestedAt": "2026-12-08T20:46:31Z"
       },
       {
+        "number": 3866,
+        "title": "fix(propagation): [high] count every part served to a peer and re-send only once its queue drains",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3866",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:05Z"
+      },
+      {
+        "number": 3879,
+        "title": "test(propagation): [medium] cover counted part serving and committed tip wants served from the store",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3879",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:07Z"
+      },
+      {
+        "number": 3867,
+        "title": "fix(propagation): [high] claim catch-up parts per peer instead of re-asking every peer",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3867",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:08Z"
+      },
+      {
+        "number": 3868,
+        "title": "fix(propagation): [high] size catch-up windows to each peer's rate and take over slow claimants",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3868",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:09Z"
+      },
+      {
+        "number": 3880,
+        "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:09Z"
+      },
+      {
+        "number": 3881,
+        "title": "test(propagation): [medium] cover rate-sized windows, take-over and the tip fan-out",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3881",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T22:54:11Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -639,5 +709,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T22:53:34.884Z"
+  "fetchedAt": "2026-12-08T22:58:34.006Z"
 }
