@@ -46,16 +46,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 8888,
-        "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-07T15:28:35Z"
-      },
-      {
         "number": 1193,
         "title": "feat(types): [high] add iterator over share sequences",
         "url": "https://github.com/celestiaorg/lumina/pull/1193",
@@ -156,16 +146,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-07T13:31:59Z"
-      },
-      {
-        "number": 8888,
-        "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-07T15:28:34Z"
       },
       {
         "number": 321,
@@ -330,16 +310,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-07T13:31:59Z"
-      },
-      {
-        "number": 8888,
-        "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T09:01:54Z"
       },
       {
         "number": 3892,
@@ -691,5 +661,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T16:48:06.844Z"
+  "fetchedAt": "2026-12-08T16:53:06.059Z"
 }
