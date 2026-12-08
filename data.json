@@ -15,16 +15,6 @@
     "pippokr": [],
     "damiannolan": [
       {
-        "number": 8885,
-        "title": "docs(adr): [low] ADR-035 post-quantum user accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8885",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-07T03:50:03Z"
-      },
-      {
         "number": 319,
         "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx (v0.52.x backport)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/319",
@@ -628,5 +618,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T08:36:40.278Z"
+  "fetchedAt": "2026-12-08T08:41:39.468Z"
 }
