@@ -579,15 +579,6 @@
       "waitingSince": "2026-12-04T09:29:45Z"
     },
     {
-      "number": 8886,
-      "title": "chore(deps): [medium] bump the github-actions group with 4 updates",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/8886",
-      "repo": "celestia-app",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-07T09:49:04Z"
-    },
-    {
       "number": 8887,
       "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
       "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
@@ -680,5 +671,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T14:52:07.249Z"
+  "fetchedAt": "2026-12-08T14:57:08.104Z"
 }
