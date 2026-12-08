@@ -47,16 +47,6 @@
         "requestedAt": "2026-12-07T15:28:35Z"
       },
       {
-        "number": 318,
-        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/318",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T06:03:05Z"
-      },
-      {
         "number": 319,
         "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx (v0.52.x backport)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/319",
@@ -137,16 +127,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-07T15:28:34Z"
-      },
-      {
-        "number": 318,
-        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/318",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T06:03:19Z"
       },
       {
         "number": 319,
@@ -618,5 +598,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T08:51:39.723Z"
+  "fetchedAt": "2026-12-08T08:56:39.667Z"
 }
