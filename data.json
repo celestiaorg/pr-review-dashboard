@@ -12,6 +12,26 @@
         "requestedAt": "2026-12-08T10:33:48Z"
       },
       {
+        "number": 1193,
+        "title": "feat(types): [high] add iterator over share sequences",
+        "url": "https://github.com/celestiaorg/lumina/pull/1193",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-08T11:42:58Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-08T11:42:59Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -46,6 +66,26 @@
         "requestedAt": "2026-12-08T10:33:50Z"
       },
       {
+        "number": 1193,
+        "title": "feat(types): [high] add iterator over share sequences",
+        "url": "https://github.com/celestiaorg/lumina/pull/1193",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T11:42:59Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T11:43:00Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -57,16 +97,6 @@
       }
     ],
     "rach-id": [
-      {
-        "number": 3870,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-07T10:48:32Z"
-      },
       {
         "number": 3856,
         "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx",
@@ -212,16 +242,6 @@
         "requestedAt": "2026-12-02T12:40:22Z"
       },
       {
-        "number": 3870,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T10:48:39Z"
-      },
-      {
         "number": 8485,
         "title": "docs: [high] add ADR 032 Fibre capacity incentives",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8485",
@@ -292,6 +312,26 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-08T10:33:47Z"
+      },
+      {
+        "number": 1193,
+        "title": "feat(types): [high] add iterator over share sequences",
+        "url": "https://github.com/celestiaorg/lumina/pull/1193",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-08T11:42:57Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-08T11:42:58Z"
       },
       {
         "number": 5190,
@@ -560,5 +600,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T11:41:41.833Z"
+  "fetchedAt": "2026-12-08T11:46:41.781Z"
 }
