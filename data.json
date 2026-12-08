@@ -116,16 +116,6 @@
         "requestedAt": "2026-12-08T13:41:45Z"
       },
       {
-        "number": 3899,
-        "title": "test(blocksync): [low] let one test peer serve the whole range in TestBlockPoolBasic",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3899",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T14:28:18Z"
-      },
-      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -206,16 +196,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T13:41:42Z"
-      },
-      {
-        "number": 3899,
-        "title": "test(blocksync): [low] let one test peer serve the whole range in TestBlockPoolBasic",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3899",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T14:28:16Z"
       },
       {
         "number": 8890,
@@ -710,5 +690,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T14:32:07.899Z"
+  "fetchedAt": "2026-12-08T14:37:06.441Z"
 }
