@@ -147,6 +147,16 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
+        "number": 8891,
+        "title": "ci: [low] request reviewers on PRs the event run missed",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8891",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T22:37:40Z"
+      },
+      {
         "number": 8887,
         "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
@@ -297,6 +307,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
+      },
+      {
+        "number": 8891,
+        "title": "ci: [low] request reviewers on PRs the event run missed",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8891",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T22:37:39Z"
       },
       {
         "number": 8887,
@@ -738,6 +758,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 613,
+      "title": "ci: [medium] request reviewers on PRs the event run missed",
+      "url": "https://github.com/celestiaorg/networks/pull/613",
+      "repo": "networks",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-08T22:37:35Z"
+    },
+    {
       "number": 66,
       "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
       "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -830,5 +859,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T22:33:33.958Z"
+  "fetchedAt": "2026-12-08T22:38:33.973Z"
 }
