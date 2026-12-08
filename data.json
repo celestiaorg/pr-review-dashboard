@@ -291,6 +291,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-07T13:31:59Z"
+      },
+      {
+        "number": 8888,
+        "title": "docs(adr): [high] ADR-037 post-quantum validator consensus keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8888",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T07:50:13Z"
       }
     ],
     "vgonkivs": [
@@ -588,5 +598,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T07:46:38.251Z"
+  "fetchedAt": "2026-12-08T07:51:38.551Z"
 }
