@@ -56,16 +56,6 @@
         "requestedAt": "2026-12-07T15:28:35Z"
       },
       {
-        "number": 1191,
-        "title": "feat(types): [medium] expose blob share count, padding check and namespace rows",
-        "url": "https://github.com/celestiaorg/lumina/pull/1191",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T10:33:50Z"
-      },
-      {
         "number": 1193,
         "title": "feat(types): [high] add iterator over share sequences",
         "url": "https://github.com/celestiaorg/lumina/pull/1193",
@@ -690,5 +680,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T14:47:06.424Z"
+  "fetchedAt": "2026-12-08T14:52:07.249Z"
 }
