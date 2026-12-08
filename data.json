@@ -23,6 +23,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-07T03:50:03Z"
+      },
+      {
+        "number": 319,
+        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx (v0.52.x backport)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/319",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-08T06:03:50Z"
+      },
+      {
+        "number": 3898,
+        "title": "fix(state)!: [high] leave Nil precommits out of the block time from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3898",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-08T06:05:32Z"
       }
     ],
     "ninabarbakadze": [
@@ -35,6 +55,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-07T15:28:35Z"
+      },
+      {
+        "number": 318,
+        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/318",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T06:03:05Z"
+      },
+      {
+        "number": 319,
+        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx (v0.52.x backport)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/319",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T06:03:50Z"
+      },
+      {
+        "number": 3898,
+        "title": "fix(state)!: [high] leave Nil precommits out of the block time from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3898",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T06:05:44Z"
       }
     ],
     "rach-id": [
@@ -87,6 +137,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-07T15:28:34Z"
+      },
+      {
+        "number": 318,
+        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/318",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T06:03:19Z"
+      },
+      {
+        "number": 319,
+        "title": "fix(x/auth): [high] reject txs that expire before the next block in CheckTx (v0.52.x backport)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/319",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T06:03:50Z"
+      },
+      {
+        "number": 3898,
+        "title": "fix(state)!: [high] leave Nil precommits out of the block time from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3898",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T06:05:27Z"
       }
     ],
     "renaynay": [
@@ -508,5 +588,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T06:01:12.700Z"
+  "fetchedAt": "2026-12-08T06:06:12.804Z"
 }
