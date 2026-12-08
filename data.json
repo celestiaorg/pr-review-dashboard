@@ -137,6 +137,16 @@
         "requestedAt": "2026-12-08T13:41:45Z"
       },
       {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T20:46:33Z"
+      },
+      {
         "number": 8887,
         "title": "chore(deps): [high] bump the go-deps group across 1 directory with 10 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8887",
@@ -277,6 +287,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T19:52:31Z"
+      },
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T20:46:32Z"
       },
       {
         "number": 8887,
@@ -521,6 +541,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T19:52:30Z"
+      },
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T20:46:31Z"
       },
       {
         "number": 8887,
@@ -800,5 +830,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T20:43:10.627Z"
+  "fetchedAt": "2026-12-08T20:48:09.767Z"
 }
