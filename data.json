@@ -357,15 +357,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 1188,
-      "title": "chore(deps): [low] upgrade leopard-codec",
-      "url": "https://github.com/celestiaorg/lumina/pull/1188",
-      "repo": "lumina",
-      "author": "citizen-stig",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-03T10:17:30Z"
-    },
-    {
       "number": 8853,
       "title": "fix(blob): [high] run the blob gas check on recheck",
       "url": "https://github.com/celestiaorg/celestia-app/pull/8853",
@@ -539,5 +530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-08T09:56:40.278Z"
+  "fetchedAt": "2026-12-08T10:01:40.387Z"
 }
