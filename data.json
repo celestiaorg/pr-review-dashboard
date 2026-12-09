@@ -146,6 +146,16 @@
         "requestedAt": "2026-12-09T11:34:59Z"
       },
       {
+        "number": 3911,
+        "title": "fix(mempool): [high] apply the app's per-block limits when reaping (backport #3833)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3911",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T12:20:30Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -318,6 +328,16 @@
         "requestedAt": "2026-12-09T11:34:58Z"
       },
       {
+        "number": 3911,
+        "title": "fix(mempool): [high] apply the app's per-block limits when reaping (backport #3833)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3911",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T12:20:29Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -422,16 +442,6 @@
         "requestedAt": "2026-12-09T10:59:13Z"
       },
       {
-        "number": 3833,
-        "title": "fix(mempool): [high] apply the app's per-block limits when reaping",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3833",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T11:23:28Z"
-      },
-      {
         "number": 3834,
         "title": "fix(state): [high] pass the app's per-block limits to the mempool",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3834",
@@ -439,7 +449,7 @@
         "author": "ninabarbakadze",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T11:23:29Z"
+        "requestedAt": "2026-12-09T12:20:07Z"
       },
       {
         "number": 3856,
@@ -449,7 +459,17 @@
         "author": "ninabarbakadze",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T11:23:29Z"
+        "requestedAt": "2026-12-09T12:20:08Z"
+      },
+      {
+        "number": 3870,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T12:22:25Z"
       },
       {
         "number": 8898,
@@ -490,6 +510,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T11:34:57Z"
+      },
+      {
+        "number": 3911,
+        "title": "fix(mempool): [high] apply the app's per-block limits when reaping (backport #3833)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3911",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T12:20:27Z"
       }
     ],
     "vgonkivs": [
@@ -713,5 +743,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T12:17:51.220Z"
+  "fetchedAt": "2026-12-09T12:22:51.282Z"
 }
