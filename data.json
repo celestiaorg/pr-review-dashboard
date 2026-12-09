@@ -146,16 +146,6 @@
         "requestedAt": "2026-12-09T11:34:59Z"
       },
       {
-        "number": 3911,
-        "title": "fix(mempool): [high] apply the app's per-block limits when reaping (backport #3833)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3911",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T12:20:30Z"
-      },
-      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -743,5 +733,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T12:22:51.282Z"
+  "fetchedAt": "2026-12-09T12:27:51.733Z"
 }
