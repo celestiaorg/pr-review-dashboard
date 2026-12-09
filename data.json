@@ -46,26 +46,6 @@
     "damiannolan": [],
     "ninabarbakadze": [
       {
-        "number": 1193,
-        "title": "feat(types): [high] add iterator over share sequences",
-        "url": "https://github.com/celestiaorg/lumina/pull/1193",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T11:42:59Z"
-      },
-      {
-        "number": 1192,
-        "title": "feat(types): [high] iterate share sequences of namespace data",
-        "url": "https://github.com/celestiaorg/lumina/pull/1192",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T11:43:00Z"
-      },
-      {
         "number": 321,
         "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
@@ -663,5 +643,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T14:27:53.023Z"
+  "fetchedAt": "2026-12-09T14:32:52.713Z"
 }
