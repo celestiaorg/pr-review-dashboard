@@ -53,18 +53,7 @@
       }
     ],
     "pippokr": [],
-    "damiannolan": [
-      {
-        "number": 8892,
-        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-09T00:32:37Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 1193,
@@ -624,5 +613,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T08:07:23.874Z"
+  "fetchedAt": "2026-12-09T08:12:23.869Z"
 }
