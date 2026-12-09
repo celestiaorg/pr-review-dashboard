@@ -157,16 +157,6 @@
         "requestedAt": "2026-12-09T00:32:38Z"
       },
       {
-        "number": 8895,
-        "title": "build(deps): [low] pin store to v1.1.5-celestia",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8895",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T01:05:04Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -307,16 +297,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T00:32:33Z"
-      },
-      {
-        "number": 8895,
-        "title": "build(deps): [low] pin store to v1.1.5-celestia",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8895",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T01:05:03Z"
       },
       {
         "number": 8890,
@@ -774,5 +754,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T01:18:36.082Z"
+  "fetchedAt": "2026-12-09T01:23:36.361Z"
 }
