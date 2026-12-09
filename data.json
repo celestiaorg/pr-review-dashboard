@@ -63,6 +63,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-09T15:04:46Z"
+      },
+      {
+        "number": 3917,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T16:27:48Z"
       }
     ],
     "ninabarbakadze": [
@@ -169,26 +179,6 @@
     ],
     "rach-id": [
       {
-        "number": 8485,
-        "title": "docs: [high] add ADR 032 Fibre capacity incentives",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8485",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-07T13:31:56Z"
-      },
-      {
-        "number": 8487,
-        "title": "docs: [high] add ADR 033 Fibre delegated server",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8487",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-07T13:31:59Z"
-      },
-      {
         "number": 321,
         "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
@@ -277,6 +267,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T15:04:47Z"
+      },
+      {
+        "number": 3917,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T16:54:51Z"
       },
       {
         "number": 8898,
@@ -441,6 +441,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T15:04:42Z"
+      },
+      {
+        "number": 3917,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T16:27:43Z"
       },
       {
         "number": 8898,
@@ -713,5 +723,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T16:53:21.312Z"
+  "fetchedAt": "2026-12-09T16:58:23.409Z"
 }
