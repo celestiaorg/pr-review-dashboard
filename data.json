@@ -136,6 +136,16 @@
         "requestedAt": "2026-12-09T13:09:47Z"
       },
       {
+        "number": 8902,
+        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit (backport #8852)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8902",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T13:24:50Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -218,16 +228,6 @@
         "requestedAt": "2026-12-08T19:52:29Z"
       },
       {
-        "number": 8852,
-        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8852",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T19:52:31Z"
-      },
-      {
         "number": 8893,
         "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
@@ -266,6 +266,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T13:09:44Z"
+      },
+      {
+        "number": 8902,
+        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit (backport #8852)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8902",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T13:24:49Z"
       },
       {
         "number": 8890,
@@ -390,6 +400,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T13:09:43Z"
+      },
+      {
+        "number": 8902,
+        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit (backport #8852)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8902",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T13:24:48Z"
       }
     ],
     "vgonkivs": [
@@ -613,5 +633,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T13:22:55.149Z"
+  "fetchedAt": "2026-12-09T13:27:51.763Z"
 }
