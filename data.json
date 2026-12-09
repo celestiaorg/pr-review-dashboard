@@ -43,7 +43,18 @@
       }
     ],
     "pippokr": [],
-    "damiannolan": [],
+    "damiannolan": [
+      {
+        "number": 8892,
+        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T00:32:37Z"
+      }
+    ],
     "ninabarbakadze": [
       {
         "number": 1193,
@@ -114,6 +125,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-08T22:54:07Z"
+      },
+      {
+        "number": 8892,
+        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T00:32:38Z"
       },
       {
         "number": 8890,
@@ -236,6 +257,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
+      },
+      {
+        "number": 8892,
+        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T00:32:33Z"
       },
       {
         "number": 8890,
@@ -689,5 +720,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T00:28:35.412Z"
+  "fetchedAt": "2026-12-09T00:33:35.608Z"
 }
