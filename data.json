@@ -452,16 +452,6 @@
         "requestedAt": "2026-12-08T23:00:34Z"
       },
       {
-        "number": 3891,
-        "title": "feat(crypto)!: [high] backport ML-DSA-65 and commit sizing",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3891",
-        "repo": "celestia-core",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T05:18:07Z"
-      },
-      {
         "number": 321,
         "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
@@ -783,5 +773,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T11:02:51.954Z"
+  "fetchedAt": "2026-12-09T11:07:50.717Z"
 }
