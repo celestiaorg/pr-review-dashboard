@@ -279,6 +279,16 @@
         "requestedAt": "2026-12-09T16:54:51Z"
       },
       {
+        "number": 8903,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T16:59:01Z"
+      },
+      {
         "number": 8898,
         "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
@@ -451,6 +461,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T16:27:43Z"
+      },
+      {
+        "number": 8903,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T16:58:45Z"
       },
       {
         "number": 8898,
@@ -723,5 +743,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T16:58:23.409Z"
+  "fetchedAt": "2026-12-09T17:03:21.223Z"
 }
