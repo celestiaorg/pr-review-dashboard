@@ -22,6 +22,16 @@
         "requestedAt": "2026-12-08T11:42:59Z"
       },
       {
+        "number": 1196,
+        "title": "chore(rsema1d): [low] fill repository, authors and homepage in Cargo.toml",
+        "url": "https://github.com/celestiaorg/lumina/pull/1196",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T10:32:11Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -114,6 +124,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T04:34:50Z"
+      },
+      {
+        "number": 1196,
+        "title": "chore(rsema1d): [low] fill repository, authors and homepage in Cargo.toml",
+        "url": "https://github.com/celestiaorg/lumina/pull/1196",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T10:32:12Z"
       },
       {
         "number": 8898,
@@ -453,7 +473,7 @@
       },
       {
         "number": 3891,
-        "title": "feat(crypto): [high] backport ML-DSA-65 and commit sizing",
+        "title": "feat(crypto)!: [high] backport ML-DSA-65 and commit sizing",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3891",
         "repo": "celestia-core",
         "author": "damiannolan",
@@ -562,6 +582,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-08T11:42:58Z"
+      },
+      {
+        "number": 1196,
+        "title": "chore(rsema1d): [low] fill repository, authors and homepage in Cargo.toml",
+        "url": "https://github.com/celestiaorg/lumina/pull/1196",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T10:32:09Z"
       },
       {
         "number": 66,
@@ -763,5 +793,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T10:27:26.334Z"
+  "fetchedAt": "2026-12-09T10:32:25.894Z"
 }
