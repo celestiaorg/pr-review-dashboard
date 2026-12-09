@@ -157,26 +157,6 @@
         "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
-        "number": 8897,
-        "title": "ci: [low] add v12.x mergify backport rule and dependency branches",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8897",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T04:52:59Z"
-      },
-      {
-        "number": 327,
-        "title": "ci: [low] add mergify backport rules for release branches",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/327",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T04:53:07Z"
-      },
-      {
         "number": 3902,
         "title": "ci: [low] add v0.43.x mergify backport rule and update branch docs",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3902",
@@ -337,26 +317,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T04:34:37Z"
-      },
-      {
-        "number": 8897,
-        "title": "ci: [low] add v12.x mergify backport rule and dependency branches",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8897",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T04:52:58Z"
-      },
-      {
-        "number": 327,
-        "title": "ci: [low] add mergify backport rules for release branches",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/327",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T04:53:06Z"
       },
       {
         "number": 3902,
@@ -724,5 +684,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T04:59:03.571Z"
+  "fetchedAt": "2026-12-09T05:04:03.194Z"
 }
