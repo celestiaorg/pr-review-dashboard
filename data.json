@@ -116,16 +116,6 @@
         "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
-        "number": 66,
-        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
-        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
-        "repo": "go-libp2p-messenger",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T00:54:34Z"
-      },
-      {
         "number": 8898,
         "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
@@ -134,16 +124,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T08:27:57Z"
-      },
-      {
-        "number": 3903,
-        "title": "build(deps): [medium] bump actions/setup-node from 7.1.0 to 7.2.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3903",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T09:22:50Z"
       },
       {
         "number": 3904,
@@ -783,5 +763,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T10:17:25.242Z"
+  "fetchedAt": "2026-12-09T10:22:29.341Z"
 }
