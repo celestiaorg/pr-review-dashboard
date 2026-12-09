@@ -308,16 +308,6 @@
         "requestedAt": "2026-12-09T09:24:09Z"
       },
       {
-        "number": 3906,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.116.0 to 1.117.1",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3906",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T09:26:02Z"
-      },
-      {
         "number": 3910,
         "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
@@ -490,16 +480,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T09:24:08Z"
-      },
-      {
-        "number": 3906,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.116.0 to 1.117.1",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3906",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T09:26:00Z"
       },
       {
         "number": 3910,
@@ -733,5 +713,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T12:02:50.707Z"
+  "fetchedAt": "2026-12-09T12:07:50.861Z"
 }
