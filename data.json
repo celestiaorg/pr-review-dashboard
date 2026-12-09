@@ -116,16 +116,6 @@
         "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
-        "number": 8898,
-        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T08:27:57Z"
-      },
-      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -134,16 +124,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T13:09:47Z"
-      },
-      {
-        "number": 8902,
-        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit (backport #8852)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8902",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T13:24:50Z"
       },
       {
         "number": 8890,
@@ -633,5 +613,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T13:52:52.132Z"
+  "fetchedAt": "2026-12-09T13:57:52.987Z"
 }
