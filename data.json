@@ -363,46 +363,6 @@
     ],
     "rootulp": [
       {
-        "number": 323,
-        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T13:41:44Z"
-      },
-      {
-        "number": 8867,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T19:52:26Z"
-      },
-      {
-        "number": 8853,
-        "title": "fix(blob): [high] run the blob gas check on recheck",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8853",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T19:52:28Z"
-      },
-      {
-        "number": 8852,
-        "title": "fix(app): [high] fast recheck: take the full ante when a blob tx's blob gas does not fit",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8852",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T19:52:30Z"
-      },
-      {
         "number": 8893,
         "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
@@ -714,5 +674,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T04:39:03.392Z"
+  "fetchedAt": "2026-12-09T04:44:03.422Z"
 }
