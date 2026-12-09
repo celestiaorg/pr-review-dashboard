@@ -343,16 +343,6 @@
     ],
     "rootulp": [
       {
-        "number": 8487,
-        "title": "docs: [high] add ADR 033 Fibre delegated server",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8487",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T13:31:59Z"
-      },
-      {
         "number": 3892,
         "title": "fix(privval): [high] support ML-DSA transport and Celestia signing budgets",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3892",
@@ -361,16 +351,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T09:19:10Z"
-      },
-      {
-        "number": 3891,
-        "title": "feat(crypto): [high] backport ML-DSA-65 and commit sizing",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3891",
-        "repo": "celestia-core",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T09:19:17Z"
       },
       {
         "number": 321,
@@ -744,5 +724,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T03:39:02.309Z"
+  "fetchedAt": "2026-12-09T03:44:02.099Z"
 }
