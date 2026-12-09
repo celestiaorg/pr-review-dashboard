@@ -40,6 +40,16 @@
         "authorCategory": "external",
         "reviewer": "chatton",
         "requestedAt": "2026-12-02T01:56:04Z"
+      },
+      {
+        "number": 223,
+        "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/tastora/pull/223",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
     "pippokr": [],
@@ -135,6 +145,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T00:32:38Z"
+      },
+      {
+        "number": 66,
+        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+        "repo": "go-libp2p-messenger",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T00:54:34Z"
       },
       {
         "number": 8890,
@@ -280,6 +300,16 @@
       }
     ],
     "renaynay": [
+      {
+        "number": 66,
+        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+        "repo": "go-libp2p-messenger",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-09T00:54:36Z"
+      },
       {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
@@ -515,6 +545,36 @@
         "requestedAt": "2026-12-08T11:42:58Z"
       },
       {
+        "number": 66,
+        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+        "repo": "go-libp2p-messenger",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:33Z"
+      },
+      {
+        "number": 55,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:38Z"
+      },
+      {
+        "number": 56,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:41Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -557,6 +617,26 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
+      {
+        "number": 55,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-09T00:54:37Z"
+      },
+      {
+        "number": 56,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-09T00:54:39Z"
+      },
       {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
@@ -606,42 +686,6 @@
       "author": "damiannolan",
       "authorCategory": "coworker",
       "waitingSince": "2026-05-07T13:09:16Z"
-    },
-    {
-      "number": 66,
-      "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
-      "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
-      "repo": "go-libp2p-messenger",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-04T09:29:45Z"
-    },
-    {
-      "number": 55,
-      "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
-      "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
-      "repo": "fibre-gateway-client",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-07T17:14:45Z"
-    },
-    {
-      "number": 56,
-      "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
-      "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
-      "repo": "fibre-gateway-client",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-07T17:15:19Z"
-    },
-    {
-      "number": 223,
-      "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
-      "url": "https://github.com/celestiaorg/tastora/pull/223",
-      "repo": "tastora",
-      "author": "yash251",
-      "authorCategory": "external",
-      "waitingSince": "2026-12-04T12:13:36Z"
     }
   ],
   "teamMembers": [
@@ -700,5 +744,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T00:53:36.361Z"
+  "fetchedAt": "2026-12-09T00:58:36.053Z"
 }
