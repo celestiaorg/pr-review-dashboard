@@ -371,6 +371,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
+      },
+      {
+        "number": 3891,
+        "title": "feat(crypto): [high] backport ML-DSA-65 and commit sizing",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3891",
+        "repo": "celestia-core",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T05:18:07Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T05:18:59Z"
       }
     ],
     "vgonkivs": [
@@ -604,5 +624,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T05:17:21.006Z"
+  "fetchedAt": "2026-12-09T05:22:20.989Z"
 }
