@@ -116,16 +116,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 8892,
-        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T00:32:38Z"
-      },
-      {
         "number": 8896,
         "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
@@ -266,16 +256,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
-      },
-      {
-        "number": 8892,
-        "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8892",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T00:32:33Z"
       },
       {
         "number": 8896,
@@ -613,5 +593,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T08:22:24.077Z"
+  "fetchedAt": "2026-12-09T08:27:24.717Z"
 }
