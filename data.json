@@ -22,16 +22,6 @@
         "requestedAt": "2026-12-08T11:42:59Z"
       },
       {
-        "number": 1197,
-        "title": "chore(deps): [low] bump terser to 5.51.4 in cli/js",
-        "url": "https://github.com/celestiaorg/lumina/pull/1197",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-09T14:08:34Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -144,16 +134,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T14:06:38Z"
-      },
-      {
-        "number": 1197,
-        "title": "chore(deps): [low] bump terser to 5.51.4 in cli/js",
-        "url": "https://github.com/celestiaorg/lumina/pull/1197",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T14:08:35Z"
       },
       {
         "number": 3914,
@@ -484,16 +464,6 @@
         "requestedAt": "2026-12-08T11:42:58Z"
       },
       {
-        "number": 1197,
-        "title": "chore(deps): [low] bump terser to 5.51.4 in cli/js",
-        "url": "https://github.com/celestiaorg/lumina/pull/1197",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-09T14:08:33Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -693,5 +663,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T14:17:57.332Z"
+  "fetchedAt": "2026-12-09T14:22:54.732Z"
 }
