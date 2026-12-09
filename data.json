@@ -22,6 +22,16 @@
         "requestedAt": "2026-12-08T11:42:59Z"
       },
       {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T16:36:41Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -125,6 +135,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T14:06:38Z"
+      },
+      {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T16:36:42Z"
       },
       {
         "number": 3914,
@@ -475,6 +495,16 @@
         "requestedAt": "2026-12-08T11:42:58Z"
       },
       {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T16:36:39Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -683,5 +713,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T16:33:21.284Z"
+  "fetchedAt": "2026-12-09T16:38:21.327Z"
 }
