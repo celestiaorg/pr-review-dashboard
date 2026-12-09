@@ -126,26 +126,6 @@
         "requestedAt": "2026-12-09T08:27:57Z"
       },
       {
-        "number": 3905,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.3 to 5.19.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3905",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T09:24:11Z"
-      },
-      {
-        "number": 3910,
-        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T11:34:59Z"
-      },
-      {
         "number": 3912,
         "title": "fix(state): [high] pass the app's per-block limits to the mempool (backport #3834)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3912",
@@ -298,36 +278,6 @@
         "requestedAt": "2026-12-09T08:27:56Z"
       },
       {
-        "number": 3903,
-        "title": "build(deps): [medium] bump actions/setup-node from 7.1.0 to 7.2.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3903",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T09:22:48Z"
-      },
-      {
-        "number": 3905,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.3 to 5.19.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3905",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T09:24:09Z"
-      },
-      {
-        "number": 3910,
-        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T11:34:58Z"
-      },
-      {
         "number": 3912,
         "title": "fix(state): [high] pass the app's per-block limits to the mempool (backport #3834)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3912",
@@ -470,36 +420,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T08:27:54Z"
-      },
-      {
-        "number": 3903,
-        "title": "build(deps): [medium] bump actions/setup-node from 7.1.0 to 7.2.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3903",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T09:22:47Z"
-      },
-      {
-        "number": 3905,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.3 to 5.19.4",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3905",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T09:24:08Z"
-      },
-      {
-        "number": 3910,
-        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T11:34:57Z"
       },
       {
         "number": 3912,
@@ -743,5 +663,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T13:02:51.464Z"
+  "fetchedAt": "2026-12-09T13:07:51.747Z"
 }
