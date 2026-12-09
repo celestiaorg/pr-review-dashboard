@@ -43,7 +43,18 @@
       }
     ],
     "pippokr": [],
-    "damiannolan": [],
+    "damiannolan": [
+      {
+        "number": 3915,
+        "title": "fix(node): [high] set the mempool's block limits after state sync",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T15:04:46Z"
+      }
+    ],
     "ninabarbakadze": [
       {
         "number": 321,
@@ -238,6 +249,16 @@
         "requestedAt": "2026-12-09T14:06:36Z"
       },
       {
+        "number": 3915,
+        "title": "fix(node): [high] set the mempool's block limits after state sync",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T15:04:47Z"
+      },
+      {
         "number": 8898,
         "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
@@ -390,6 +411,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T14:06:35Z"
+      },
+      {
+        "number": 3915,
+        "title": "fix(node): [high] set the mempool's block limits after state sync",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T15:04:42Z"
       },
       {
         "number": 8898,
@@ -643,5 +674,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T15:02:52.952Z"
+  "fetchedAt": "2026-12-09T15:07:54.266Z"
 }
