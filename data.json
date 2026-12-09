@@ -147,6 +147,16 @@
         "requestedAt": "2026-12-09T00:32:38Z"
       },
       {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T04:34:50Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -289,6 +299,16 @@
         "requestedAt": "2026-12-09T00:32:33Z"
       },
       {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T04:34:37Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -342,16 +362,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 322,
-        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T13:40:15Z"
-      },
       {
         "number": 323,
         "title": "feat(x/staking)!: [high] export and import consensus key rotations",
@@ -704,5 +714,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T04:34:02.805Z"
+  "fetchedAt": "2026-12-09T04:39:03.392Z"
 }
