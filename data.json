@@ -616,6 +616,15 @@
       "author": "damiannolan",
       "authorCategory": "coworker",
       "waitingSince": "2026-05-07T13:09:16Z"
+    },
+    {
+      "number": 481,
+      "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
+      "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
+      "repo": "rsmt2d",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-09T15:51:48Z"
     }
   ],
   "teamMembers": [
@@ -674,5 +683,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T15:47:54.436Z"
+  "fetchedAt": "2026-12-09T15:52:54.148Z"
 }
