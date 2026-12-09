@@ -116,6 +116,26 @@
         "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
+        "number": 8899,
+        "title": "feat!: [high] bump main to app version 13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T14:06:34Z"
+      },
+      {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T14:06:38Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -226,6 +246,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T04:34:37Z"
+      },
+      {
+        "number": 8899,
+        "title": "feat!: [high] bump main to app version 13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T14:06:32Z"
+      },
+      {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T14:06:36Z"
       },
       {
         "number": 8898,
@@ -360,6 +400,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T10:59:13Z"
+      },
+      {
+        "number": 8899,
+        "title": "feat!: [high] bump main to app version 13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T14:06:31Z"
+      },
+      {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T14:06:35Z"
       },
       {
         "number": 8898,
@@ -613,5 +673,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T14:02:52.370Z"
+  "fetchedAt": "2026-12-09T14:07:52.224Z"
 }
