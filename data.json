@@ -157,16 +157,6 @@
         "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
-        "number": 3902,
-        "title": "ci: [low] add v0.43.x mergify backport rule and update branch docs",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3902",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T04:53:08Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -317,16 +307,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T04:34:37Z"
-      },
-      {
-        "number": 3902,
-        "title": "ci: [low] add v0.43.x mergify backport rule and update branch docs",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3902",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T04:53:07Z"
       },
       {
         "number": 8890,
@@ -684,5 +664,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T05:04:03.194Z"
+  "fetchedAt": "2026-12-09T05:09:03.153Z"
 }
