@@ -490,6 +490,53 @@ describe("commits after approval", () => {
     expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(pushedAt);
   });
 
+  describe("merge commits", () => {
+    // Merging the base branch into the PR (common in stacked PRs) adds no
+    // author work, so it should not ask the approver to review again.
+    const merge = (oid, date) =>
+      ({ commit: { oid, committedDate: date, pushedDate: null, parents: { totalCount: 2 } } });
+    const authored = (oid, date) =>
+      ({ commit: { oid, committedDate: date, pushedDate: null, parents: { totalCount: 1 } } });
+    const authoredAt = "2026-04-13T10:30:00Z";
+    const mergedAt = "2026-04-13T11:00:00Z";
+
+    test("asks for history parent counts", async () => {
+      fetch.mockResolvedValueOnce(graphqlOk([pr()]));
+      await getPendingReviews(config, MOCK_TOKEN);
+      const query = JSON.parse(fetch.mock.calls[0][1].body).query;
+      expect(query).toMatch(/history: commits\(last: 100\)[\s\S]*parents \{ totalCount \}/);
+    });
+
+    test("ignores merge commits that follow an approval", async () => {
+      fetch.mockResolvedValueOnce(graphqlOk([pr([approval], {
+        commits: { nodes: [merge("new-head", mergedAt)] },
+        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), merge("base-merge", pushedAt), merge("new-head", mergedAt)] },
+      })]));
+      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
+    });
+
+    test("restores a PR when an authored commit follows the approval, timed from that commit", async () => {
+      fetch.mockResolvedValueOnce(graphqlOk([pr([approval], {
+        commits: { nodes: [merge("new-head", mergedAt)] },
+        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), authored("fix", authoredAt), merge("new-head", mergedAt)] },
+      })]));
+      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([
+        expect.objectContaining({ number: 10, requestedAt: authoredAt }),
+      ]);
+    });
+
+    test("a later comment on a commit followed only by merges clears the entry", async () => {
+      fetch.mockResolvedValueOnce(graphqlOk([pr([
+        approval,
+        { ...approval, state: "COMMENTED", submittedAt: "2026-04-13T10:45:00Z", commit: { oid: "fix" } },
+      ], {
+        commits: { nodes: [merge("new-head", "2026-04-13T10:40:00Z")] },
+        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), authored("fix", authoredAt), merge("new-head", "2026-04-13T10:40:00Z")] },
+      })]));
+      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
+    });
+  });
+
   test("ignores unsubmitted drafts, other reviewers, non-approvals and draft PRs", async () => {
     fetch.mockResolvedValueOnce(graphqlOk([
       pr([approval, { ...approval, state: "PENDING", submittedAt: null }]),
