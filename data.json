@@ -73,6 +73,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-09T16:27:48Z"
+      },
+      {
+        "number": 8908,
+        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T22:39:46Z"
       }
     ],
     "ninabarbakadze": [
@@ -175,6 +185,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-09T20:22:07Z"
+      },
+      {
+        "number": 8908,
+        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T22:39:45Z"
       },
       {
         "number": 3914,
@@ -319,6 +339,16 @@
         "requestedAt": "2026-12-09T20:18:48Z"
       },
       {
+        "number": 8908,
+        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T22:39:44Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -340,16 +370,6 @@
       }
     ],
     "renaynay": [
-      {
-        "number": 5462,
-        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-09T22:30:07Z"
-      },
       {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
@@ -475,16 +495,6 @@
         "requestedAt": "2026-12-09T16:36:39Z"
       },
       {
-        "number": 5462,
-        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-09T22:30:05Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -557,16 +567,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 5462,
-        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-09T22:30:06Z"
-      },
       {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
@@ -703,5 +703,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T22:38:57.224Z"
+  "fetchedAt": "2026-12-09T22:43:57.182Z"
 }
