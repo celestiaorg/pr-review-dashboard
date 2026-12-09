@@ -126,24 +126,14 @@
         "requestedAt": "2026-12-09T08:27:57Z"
       },
       {
-        "number": 3912,
-        "title": "fix(state): [high] pass the app's per-block limits to the mempool (backport #3834)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3912",
+        "number": 3914,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
         "repo": "celestia-core",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T12:29:16Z"
-      },
-      {
-        "number": 3913,
-        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx (backport #3856)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3913",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T12:29:28Z"
+        "requestedAt": "2026-12-09T13:09:47Z"
       },
       {
         "number": 8890,
@@ -157,16 +147,6 @@
       }
     ],
     "rach-id": [
-      {
-        "number": 3870,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-07T10:48:32Z"
-      },
       {
         "number": 8485,
         "title": "docs: [high] add ADR 032 Fibre capacity incentives",
@@ -278,24 +258,14 @@
         "requestedAt": "2026-12-09T08:27:56Z"
       },
       {
-        "number": 3912,
-        "title": "fix(state): [high] pass the app's per-block limits to the mempool (backport #3834)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3912",
+        "number": 3914,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
         "repo": "celestia-core",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T12:29:15Z"
-      },
-      {
-        "number": 3913,
-        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx (backport #3856)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3913",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T12:29:27Z"
+        "requestedAt": "2026-12-09T13:09:44Z"
       },
       {
         "number": 8890,
@@ -402,16 +372,6 @@
         "requestedAt": "2026-12-09T10:59:13Z"
       },
       {
-        "number": 3870,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T12:22:25Z"
-      },
-      {
         "number": 8898,
         "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
@@ -422,24 +382,14 @@
         "requestedAt": "2026-12-09T08:27:54Z"
       },
       {
-        "number": 3912,
-        "title": "fix(state): [high] pass the app's per-block limits to the mempool (backport #3834)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3912",
+        "number": 3914,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
         "repo": "celestia-core",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T12:29:14Z"
-      },
-      {
-        "number": 3913,
-        "title": "fix(mempool): [high] stop reaping a signer's txs at one that follows a BlobTx (backport #3856)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3913",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T12:29:26Z"
+        "requestedAt": "2026-12-09T13:09:43Z"
       }
     ],
     "vgonkivs": [
@@ -663,5 +613,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T13:07:51.747Z"
+  "fetchedAt": "2026-12-09T13:12:51.756Z"
 }
