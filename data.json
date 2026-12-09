@@ -361,6 +361,16 @@
     ],
     "renaynay": [
       {
+        "number": 5462,
+        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-09T22:30:07Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -485,6 +495,16 @@
         "requestedAt": "2026-12-09T16:36:39Z"
       },
       {
+        "number": 5462,
+        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T22:30:05Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -557,6 +577,16 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
+      {
+        "number": 5462,
+        "title": "ci(release): [medium] pin goreleaser job actions to commit SHAs",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5462",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-09T22:30:06Z"
+      },
       {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
@@ -693,5 +723,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T22:28:57.002Z"
+  "fetchedAt": "2026-12-09T22:33:57.040Z"
 }
