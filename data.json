@@ -401,26 +401,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T10:59:13Z"
-      },
-      {
-        "number": 8899,
-        "title": "feat!: [high] bump main to app version 13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T14:06:31Z"
-      },
-      {
-        "number": 3914,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T13:09:43Z"
       }
     ],
     "vgonkivs": [
@@ -663,5 +643,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T18:33:22.981Z"
+  "fetchedAt": "2026-12-09T18:38:23.150Z"
 }
