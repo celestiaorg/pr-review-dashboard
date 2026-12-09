@@ -176,6 +176,16 @@
         "requestedAt": "2026-12-09T09:29:59Z"
       },
       {
+        "number": 3910,
+        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T11:34:59Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -378,14 +388,14 @@
         "requestedAt": "2026-12-09T09:29:58Z"
       },
       {
-        "number": 3909,
-        "title": "feat(abci): [high] add TxUsage to ResponseCheckTx and BlockLimits to ResponseInfo and ResponseFinalizeBlock (backport #3832)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3909",
+        "number": 3910,
+        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
         "repo": "celestia-core",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T11:24:38Z"
+        "requestedAt": "2026-12-09T11:34:58Z"
       },
       {
         "number": 8890,
@@ -592,14 +602,14 @@
         "requestedAt": "2026-12-09T09:29:56Z"
       },
       {
-        "number": 3909,
-        "title": "feat(abci): [high] add TxUsage to ResponseCheckTx and BlockLimits to ResponseInfo and ResponseFinalizeBlock (backport #3832)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3909",
+        "number": 3910,
+        "title": "fix(abci): [low] keep usage out of ResponseCheckTx JSON (backport #3886)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3910",
         "repo": "celestia-core",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T11:24:37Z"
+        "requestedAt": "2026-12-09T11:34:57Z"
       }
     ],
     "vgonkivs": [
@@ -823,5 +833,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T11:32:50.375Z"
+  "fetchedAt": "2026-12-09T11:37:50.170Z"
 }
