@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-08T11:42:59Z"
       },
       {
-        "number": 224,
-        "title": "ci: [low] request reviewers on PRs the event run missed",
-        "url": "https://github.com/celestiaorg/tastora/pull/224",
-        "repo": "tastora",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-09T01:00:36Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -754,5 +744,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T01:33:36.752Z"
+  "fetchedAt": "2026-12-09T01:38:36.827Z"
 }
