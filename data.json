@@ -157,6 +157,26 @@
         "requestedAt": "2026-12-09T16:36:42Z"
       },
       {
+        "number": 8906,
+        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T20:18:49Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T20:22:07Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -287,6 +307,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T16:59:01Z"
+      },
+      {
+        "number": 8906,
+        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T20:18:48Z"
       },
       {
         "number": 3914,
@@ -643,5 +673,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T20:18:24.233Z"
+  "fetchedAt": "2026-12-09T20:23:27.553Z"
 }
