@@ -443,26 +443,6 @@
         "requestedAt": "2026-12-09T14:06:35Z"
       },
       {
-        "number": 3915,
-        "title": "fix(node): [high] set the mempool's block limits after state sync",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T15:04:42Z"
-      },
-      {
-        "number": 3917,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T16:27:43Z"
-      },
-      {
         "number": 8903,
         "title": "fix(app): [high] report the execution group of a tx in CheckTx",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
@@ -743,5 +723,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T18:18:22.611Z"
+  "fetchedAt": "2026-12-09T18:23:22.630Z"
 }
