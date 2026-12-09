@@ -433,26 +433,6 @@
         "requestedAt": "2026-12-09T14:06:31Z"
       },
       {
-        "number": 8900,
-        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T14:06:35Z"
-      },
-      {
-        "number": 8903,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T16:58:45Z"
-      },
-      {
         "number": 8898,
         "title": "fix(app): [high] reject rechecks at the timeout height in the fast recheck path (backport #8892)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8898",
@@ -723,5 +703,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T18:23:22.630Z"
+  "fetchedAt": "2026-12-09T18:28:23.298Z"
 }
