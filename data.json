@@ -176,6 +176,26 @@
         "requestedAt": "2026-12-09T09:26:03Z"
       },
       {
+        "number": 3907,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.21 to 1.33.25",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3907",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T09:28:03Z"
+      },
+      {
+        "number": 3908,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.3 to 1.21.7",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3908",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T09:29:59Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -358,6 +378,26 @@
         "requestedAt": "2026-12-09T09:26:02Z"
       },
       {
+        "number": 3907,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.21 to 1.33.25",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3907",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T09:28:02Z"
+      },
+      {
+        "number": 3908,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.3 to 1.21.7",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3908",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T09:29:58Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -500,6 +540,26 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T09:26:00Z"
+      },
+      {
+        "number": 3907,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.21 to 1.33.25",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3907",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T09:28:00Z"
+      },
+      {
+        "number": 3908,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.3 to 1.21.7",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3908",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T09:29:56Z"
       }
     ],
     "vgonkivs": [
@@ -723,5 +783,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T09:27:24.395Z"
+  "fetchedAt": "2026-12-09T09:32:24.488Z"
 }
