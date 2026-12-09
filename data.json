@@ -343,16 +343,6 @@
     ],
     "rootulp": [
       {
-        "number": 321,
-        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T13:18:40Z"
-      },
-      {
         "number": 322,
         "title": "feat(x/staking)!: [high] add validator consensus key rotation",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
@@ -714,5 +704,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T03:59:02.323Z"
+  "fetchedAt": "2026-12-09T04:04:04.906Z"
 }
