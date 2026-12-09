@@ -76,7 +76,7 @@
       },
       {
         "number": 8908,
-        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -168,7 +168,7 @@
       },
       {
         "number": 8906,
-        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov",
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -188,7 +188,7 @@
       },
       {
         "number": 8908,
-        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -330,7 +330,7 @@
       },
       {
         "number": 8906,
-        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov",
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -340,7 +340,7 @@
       },
       {
         "number": 8908,
-        "title": "fix!: [high] bound x/signal tally to bonded validators and block MsgSetSendEnabled in gov (backport #8906)",
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -703,5 +703,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T23:33:57.718Z"
+  "fetchedAt": "2026-12-09T23:38:58.000Z"
 }
