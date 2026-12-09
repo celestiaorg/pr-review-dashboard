@@ -343,16 +343,6 @@
     ],
     "rootulp": [
       {
-        "number": 3892,
-        "title": "fix(privval): [high] support ML-DSA transport and Celestia signing budgets",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3892",
-        "repo": "celestia-core",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T09:19:10Z"
-      },
-      {
         "number": 321,
         "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
@@ -724,5 +714,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T03:44:02.099Z"
+  "fetchedAt": "2026-12-09T03:49:02.077Z"
 }
