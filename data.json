@@ -313,26 +313,6 @@
     ],
     "rootulp": [
       {
-        "number": 3870,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3870",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T10:48:39Z"
-      },
-      {
-        "number": 8485,
-        "title": "docs: [high] add ADR 032 Fibre capacity incentives",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8485",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-07T13:31:56Z"
-      },
-      {
         "number": 8487,
         "title": "docs: [high] add ADR 033 Fibre delegated server",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8487",
@@ -720,5 +700,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-09T00:43:36.382Z"
+  "fetchedAt": "2026-12-09T00:48:36.078Z"
 }
