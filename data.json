@@ -133,6 +133,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T04:44:13Z"
+      },
+      {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T04:45:03Z"
       }
     ],
     "ninabarbakadze": [
@@ -863,5 +873,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T04:44:25.607Z"
+  "fetchedAt": "2026-12-10T04:49:25.455Z"
 }
