@@ -32,26 +32,6 @@
         "requestedAt": "2026-12-09T16:36:41Z"
       },
       {
-        "number": 1201,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/lumina/pull/1201",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-10T00:25:24Z"
-      },
-      {
-        "number": 614,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/networks/pull/614",
-        "repo": "networks",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-10T00:26:20Z"
-      },
-      {
         "number": 225,
         "title": "ci: [low] pin GitHub Actions to commit SHAs",
         "url": "https://github.com/celestiaorg/tastora/pull/225",
@@ -82,18 +62,7 @@
         "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
-    "pippokr": [
-      {
-        "number": 614,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/networks/pull/614",
-        "repo": "networks",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-10T00:26:21Z"
-      }
-    ],
+    "pippokr": [],
     "damiannolan": [
       {
         "number": 3915,
@@ -174,16 +143,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T00:24:38Z"
-      },
-      {
-        "number": 329,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/329",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T00:24:52Z"
       }
     ],
     "ninabarbakadze": [
@@ -346,56 +305,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T00:24:37Z"
-      },
-      {
-        "number": 329,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/329",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:24:51Z"
-      },
-      {
-        "number": 68,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/68",
-        "repo": "go-libp2p-messenger",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:24:59Z"
-      },
-      {
-        "number": 348,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-square/pull/348",
-        "repo": "go-square",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:25:16Z"
-      },
-      {
-        "number": 1201,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/lumina/pull/1201",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:25:25Z"
-      },
-      {
-        "number": 378,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/nmt/pull/378",
-        "repo": "nmt",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:26:51Z"
       },
       {
         "number": 3914,
@@ -600,36 +509,6 @@
         "requestedAt": "2026-12-10T00:24:37Z"
       },
       {
-        "number": 329,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/329",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:24:50Z"
-      },
-      {
-        "number": 348,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-square/pull/348",
-        "repo": "go-square",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:25:15Z"
-      },
-      {
-        "number": 378,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/nmt/pull/378",
-        "repo": "nmt",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:26:50Z"
-      },
-      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -660,26 +539,6 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-10T00:24:42Z"
-      },
-      {
-        "number": 68,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/68",
-        "repo": "go-libp2p-messenger",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-10T00:25:00Z"
-      },
-      {
-        "number": 460,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-header/pull/460",
-        "repo": "go-header",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-10T00:25:26Z"
       },
       {
         "number": 66,
@@ -816,36 +675,6 @@
         "requestedAt": "2026-12-10T00:24:40Z"
       },
       {
-        "number": 68,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/68",
-        "repo": "go-libp2p-messenger",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-10T00:24:58Z"
-      },
-      {
-        "number": 1201,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/lumina/pull/1201",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-10T00:25:23Z"
-      },
-      {
-        "number": 460,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-header/pull/460",
-        "repo": "go-header",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-10T00:25:25Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -927,16 +756,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-10T00:24:41Z"
-      },
-      {
-        "number": 460,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/go-header/pull/460",
-        "repo": "go-header",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-10T00:25:24Z"
       },
       {
         "number": 55,
@@ -1101,5 +920,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T01:04:00.581Z"
+  "fetchedAt": "2026-12-10T01:08:59.324Z"
 }
