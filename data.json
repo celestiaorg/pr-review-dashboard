@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-09T16:36:41Z"
       },
       {
-        "number": 225,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/tastora/pull/225",
-        "repo": "tastora",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-10T00:27:06Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -920,5 +910,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T01:08:59.324Z"
+  "fetchedAt": "2026-12-10T01:13:58.709Z"
 }
