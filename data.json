@@ -259,16 +259,6 @@
         "requestedAt": "2026-12-10T00:06:51Z"
       },
       {
-        "number": 8909,
-        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:06:52Z"
-      },
-      {
         "number": 8911,
         "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
@@ -822,5 +812,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:05:23.502Z"
+  "fetchedAt": "2026-12-10T15:10:22.959Z"
 }
