@@ -107,16 +107,6 @@
         "requestedAt": "2026-12-09T20:18:49Z"
       },
       {
-        "number": 8909,
-        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:06:53Z"
-      },
-      {
         "number": 8910,
         "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
@@ -205,16 +195,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T09:21:09Z"
-      },
-      {
-        "number": 8890,
-        "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
-        "repo": "celestia-app",
-        "author": "ofri-peretz",
-        "authorCategory": "external",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T08:14:17Z"
       }
     ],
     "rach-id": [
@@ -340,7 +320,7 @@
       },
       {
         "number": 8890,
-        "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
+        "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
         "repo": "celestia-app",
         "author": "ofri-peretz",
@@ -722,5 +702,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T11:34:54.071Z"
+  "fetchedAt": "2026-12-10T11:39:54.613Z"
 }
