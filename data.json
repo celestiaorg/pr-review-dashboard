@@ -123,6 +123,26 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:55:28Z"
+      },
+      {
+        "number": 8929,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T15:16:49Z"
+      },
+      {
+        "number": 8930,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T15:17:47Z"
       }
     ],
     "ninabarbakadze": [
@@ -215,19 +235,29 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:55:27Z"
+      },
+      {
+        "number": 8929,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T15:16:48Z"
+      },
+      {
+        "number": 8930,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T15:17:46Z"
       }
     ],
     "rach-id": [
-      {
-        "number": 8867,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T19:52:27Z"
-      },
       {
         "number": 8893,
         "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
@@ -237,16 +267,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
-      },
-      {
-        "number": 8903,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T16:59:01Z"
       },
       {
         "number": 8910,
@@ -367,6 +387,26 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:55:26Z"
+      },
+      {
+        "number": 8929,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T15:16:47Z"
+      },
+      {
+        "number": 8930,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T15:17:45Z"
       },
       {
         "number": 8890,
@@ -523,26 +563,6 @@
         "requestedAt": "2026-12-10T14:22:26Z"
       },
       {
-        "number": 8867,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:22:44Z"
-      },
-      {
-        "number": 8903,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:26:21Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -561,6 +581,26 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:55:25Z"
+      },
+      {
+        "number": 8929,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T15:16:46Z"
+      },
+      {
+        "number": 8930,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T15:17:43Z"
       }
     ],
     "vgonkivs": [
@@ -802,5 +842,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:15:22.942Z"
+  "fetchedAt": "2026-12-10T15:20:23.368Z"
 }
