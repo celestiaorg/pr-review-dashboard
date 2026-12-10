@@ -483,36 +483,6 @@
         "requestedAt": "2026-12-08T23:00:34Z"
       },
       {
-        "number": 8914,
-        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T08:47:51Z"
-      },
-      {
-        "number": 8916,
-        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T12:09:42Z"
-      },
-      {
-        "number": 8921,
-        "title": "fix(fibre): [medium] cap in-flight local shard writes",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8921",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:11:55Z"
-      },
-      {
         "number": 8922,
         "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
@@ -842,5 +812,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:20:23.368Z"
+  "fetchedAt": "2026-12-10T15:25:22.620Z"
 }
