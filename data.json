@@ -67,36 +67,6 @@
     ],
     "ninabarbakadze": [
       {
-        "number": 321,
-        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T13:19:52Z"
-      },
-      {
-        "number": 322,
-        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T13:40:16Z"
-      },
-      {
-        "number": 323,
-        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-08T13:41:45Z"
-      },
-      {
         "number": 8893,
         "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
@@ -259,36 +229,6 @@
     ],
     "rach-id": [
       {
-        "number": 321,
-        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T13:19:50Z"
-      },
-      {
-        "number": 322,
-        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T13:40:14Z"
-      },
-      {
-        "number": 323,
-        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-08T13:41:42Z"
-      },
-      {
         "number": 8867,
         "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
@@ -397,16 +337,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T08:48:01Z"
-      },
-      {
-        "number": 320,
-        "title": "chore(deps): [high] pin celestia-core v0.44.0-rc0",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/320",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T09:39:16Z"
       },
       {
         "number": 3914,
@@ -531,46 +461,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T08:47:51Z"
-      },
-      {
-        "number": 321,
-        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:29:46Z"
-      },
-      {
-        "number": 322,
-        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:30:11Z"
-      },
-      {
-        "number": 323,
-        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:30:12Z"
-      },
-      {
-        "number": 320,
-        "title": "chore(deps): [high] pin celestia-core v0.44.0-rc0",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/320",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:39:17Z"
       },
       {
         "number": 8915,
@@ -852,5 +742,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:54:52.581Z"
+  "fetchedAt": "2026-12-10T09:59:53.027Z"
 }
