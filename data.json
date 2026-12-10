@@ -107,16 +107,6 @@
         "requestedAt": "2026-12-09T20:18:49Z"
       },
       {
-        "number": 1192,
-        "title": "feat(types): [high] iterate share sequences of namespace data",
-        "url": "https://github.com/celestiaorg/lumina/pull/1192",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T20:22:07Z"
-      },
-      {
         "number": 8909,
         "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
@@ -732,5 +722,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T11:29:54.700Z"
+  "fetchedAt": "2026-12-10T11:34:54.071Z"
 }
