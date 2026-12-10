@@ -113,6 +113,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
+      },
+      {
+        "number": 8934,
+        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T23:12:52Z"
+      },
+      {
+        "number": 8935,
+        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T23:13:28Z"
       }
     ],
     "ninabarbakadze": [
@@ -185,6 +205,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:33:38Z"
+      },
+      {
+        "number": 8934,
+        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T23:12:51Z"
+      },
+      {
+        "number": 8935,
+        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T23:13:27Z"
       }
     ],
     "rach-id": [
@@ -267,6 +307,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
+      },
+      {
+        "number": 8934,
+        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T23:12:50Z"
+      },
+      {
+        "number": 8935,
+        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T23:13:25Z"
       },
       {
         "number": 8890,
@@ -582,5 +642,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T23:10:51.247Z"
+  "fetchedAt": "2026-12-10T23:15:50.909Z"
 }
