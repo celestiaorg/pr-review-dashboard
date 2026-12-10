@@ -533,6 +533,16 @@
         "requestedAt": "2026-12-08T23:00:34Z"
       },
       {
+        "number": 8914,
+        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T08:47:51Z"
+      },
+      {
         "number": 321,
         "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
@@ -540,7 +550,7 @@
         "author": "damiannolan",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T10:58:52Z"
+        "requestedAt": "2026-12-10T09:29:46Z"
       },
       {
         "number": 322,
@@ -550,7 +560,7 @@
         "author": "damiannolan",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T10:59:12Z"
+        "requestedAt": "2026-12-10T09:30:11Z"
       },
       {
         "number": 323,
@@ -560,17 +570,7 @@
         "author": "damiannolan",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-09T10:59:13Z"
-      },
-      {
-        "number": 8914,
-        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T08:47:51Z"
+        "requestedAt": "2026-12-10T09:30:12Z"
       },
       {
         "number": 8915,
@@ -852,5 +852,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:29:52.945Z"
+  "fetchedAt": "2026-12-10T09:34:52.593Z"
 }
