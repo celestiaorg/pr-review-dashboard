@@ -511,6 +511,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:22:26Z"
+      },
+      {
+        "number": 8867,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:22:44Z"
+      },
+      {
+        "number": 8903,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:26:21Z"
       }
     ],
     "vgonkivs": [
@@ -752,5 +772,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T14:25:22.542Z"
+  "fetchedAt": "2026-12-10T14:30:22.050Z"
 }
