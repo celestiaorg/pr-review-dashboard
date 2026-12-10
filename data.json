@@ -361,26 +361,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:19:35Z"
-      },
-      {
-        "number": 8924,
-        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:19:41Z"
-      },
-      {
-        "number": 8927,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:33:34Z"
       }
     ],
     "vgonkivs": [
@@ -622,5 +602,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T22:30:50.535Z"
+  "fetchedAt": "2026-12-10T22:35:51.097Z"
 }
