@@ -123,16 +123,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T00:07:41Z"
-      },
-      {
-        "number": 8913,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8913",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T00:24:38Z"
       }
     ],
     "ninabarbakadze": [
@@ -285,16 +275,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T00:07:40Z"
-      },
-      {
-        "number": 8913,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8913",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:24:37Z"
       },
       {
         "number": 3914,
@@ -487,16 +467,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T00:07:38Z"
-      },
-      {
-        "number": 8913,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8913",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:24:37Z"
       },
       {
         "number": 3914,
@@ -910,5 +880,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T01:18:58.550Z"
+  "fetchedAt": "2026-12-10T01:23:59.707Z"
 }
