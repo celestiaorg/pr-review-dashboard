@@ -53,7 +53,18 @@
       }
     ],
     "pippokr": [],
-    "damiannolan": [],
+    "damiannolan": [
+      {
+        "number": 8915,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T09:17:04Z"
+      }
+    ],
     "ninabarbakadze": [
       {
         "number": 321,
@@ -94,16 +105,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-08T20:46:33Z"
-      },
-      {
-        "number": 8896,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T04:34:50Z"
       },
       {
         "number": 8899,
@@ -216,6 +217,16 @@
         "requestedAt": "2026-12-09T13:09:47Z"
       },
       {
+        "number": 8915,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T09:17:03Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -278,16 +289,6 @@
         "requestedAt": "2026-12-08T20:46:32Z"
       },
       {
-        "number": 8896,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T04:34:37Z"
-      },
-      {
         "number": 8899,
         "title": "feat!: [high] bump main to app version 13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
@@ -306,26 +307,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T14:06:36Z"
-      },
-      {
-        "number": 3915,
-        "title": "fix(node): [high] set the mempool's block limits after state sync",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T15:04:47Z"
-      },
-      {
-        "number": 3917,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
-        "repo": "celestia-core",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T16:54:51Z"
       },
       {
         "number": 8903,
@@ -406,6 +387,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T13:09:44Z"
+      },
+      {
+        "number": 8915,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T09:17:02Z"
       },
       {
         "number": 8890,
@@ -520,6 +511,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T08:47:51Z"
+      },
+      {
+        "number": 8915,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T09:17:01Z"
       }
     ],
     "vgonkivs": [
@@ -713,6 +714,24 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-10T08:08:23Z"
+    },
+    {
+      "number": 3919,
+      "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
+      "repo": "celestia-core",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-10T09:19:34Z"
+    },
+    {
+      "number": 3920,
+      "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
+      "repo": "celestia-core",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-10T09:19:41Z"
     }
   ],
   "teamMembers": [
@@ -771,5 +790,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:14:52.536Z"
+  "fetchedAt": "2026-12-10T09:19:52.688Z"
 }
