@@ -103,6 +103,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:20:00Z"
+      },
+      {
+        "number": 8904,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:22:34Z"
       }
     ],
     "ninabarbakadze": [
@@ -329,6 +339,16 @@
         "requestedAt": "2026-12-10T14:19:57Z"
       },
       {
+        "number": 8904,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:23:24Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -481,6 +501,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:19:56Z"
+      },
+      {
+        "number": 8904,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:22:26Z"
       }
     ],
     "vgonkivs": [
@@ -722,5 +752,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T14:20:21.948Z"
+  "fetchedAt": "2026-12-10T14:25:22.542Z"
 }
