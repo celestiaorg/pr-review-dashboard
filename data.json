@@ -113,16 +113,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 8933,
-        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T16:25:09Z"
       }
     ],
     "ninabarbakadze": [
@@ -277,16 +267,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
-      },
-      {
-        "number": 8933,
-        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T16:25:08Z"
       },
       {
         "number": 8890,
@@ -642,5 +622,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T19:30:48.804Z"
+  "fetchedAt": "2026-12-10T19:35:47.768Z"
 }
