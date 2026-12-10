@@ -105,16 +105,6 @@
         "requestedAt": "2026-12-10T14:20:00Z"
       },
       {
-        "number": 8904,
-        "title": "fix(fibre): [high] don't emit events from the escrow migration",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:22:34Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -832,5 +822,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:00:22.263Z"
+  "fetchedAt": "2026-12-10T15:05:23.502Z"
 }
