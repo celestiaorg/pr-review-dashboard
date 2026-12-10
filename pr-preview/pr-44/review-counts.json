@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "chatton": {
+      "week": 0,
+      "month": 0,
+      "year": 376
+    },
+    "pippokr": {
+      "week": 10,
+      "month": 47,
+      "year": 497
+    },
+    "damiannolan": {
+      "week": 9,
+      "month": 13,
+      "year": 60
+    },
+    "ninabarbakadze": {
+      "week": 3,
+      "month": 20,
+      "year": 765
+    },
+    "rach-id": {
+      "week": 1,
+      "month": 24,
+      "year": 1433
+    },
+    "renaynay": {
+      "week": 4,
+      "month": 13,
+      "year": 161
+    },
+    "rootulp": {
+      "week": 43,
+      "month": 66,
+      "year": 1361
+    },
+    "vgonkivs": {
+      "week": 0,
+      "month": 0,
+      "year": 445
+    },
+    "theodorebugnet": {
+      "week": 0,
+      "month": 0,
+      "year": 7
+    },
+    "walldiss": {
+      "week": 0,
+      "month": 5,
+      "year": 259
+    }
+  },
+  "computedAt": "2026-12-09T08:22:11.054Z",
+  "windows": {
+    "weekStart": "2026-12-07T00:00:00.000Z",
+    "monthStart": "2026-12-01T00:00:00.000Z",
+    "yearStart": "2026-01-01T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,847 @@
+{
+  "reviews": {
+    "chatton": [
+      {
+        "number": 1193,
+        "title": "feat(types): [high] add iterator over share sequences",
+        "url": "https://github.com/celestiaorg/lumina/pull/1193",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-08T11:42:58Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-08T11:42:59Z"
+      },
+      {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T16:36:41Z"
+      },
+      {
+        "number": 222,
+        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
+        "url": "https://github.com/celestiaorg/tastora/pull/222",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T01:56:04Z"
+      },
+      {
+        "number": 223,
+        "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/tastora/pull/223",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T00:54:43Z"
+      }
+    ],
+    "pippokr": [],
+    "damiannolan": [
+      {
+        "number": 3915,
+        "title": "fix(node): [high] set the mempool's block limits after state sync",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T15:04:46Z"
+      },
+      {
+        "number": 3917,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T16:27:48Z"
+      },
+      {
+        "number": 8908,
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-09T22:39:46Z"
+      },
+      {
+        "number": 8909,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T00:06:54Z"
+      },
+      {
+        "number": 8910,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T00:06:54Z"
+      },
+      {
+        "number": 8911,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T00:07:35Z"
+      },
+      {
+        "number": 8912,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T00:07:41Z"
+      },
+      {
+        "number": 38,
+        "title": "ci: [low] pin GitHub Actions to commit SHAs",
+        "url": "https://github.com/celestiaorg/ibc-go/pull/38",
+        "repo": "ibc-go",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T04:44:13Z"
+      },
+      {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T04:45:03Z"
+      }
+    ],
+    "ninabarbakadze": [
+      {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:19:52Z"
+      },
+      {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:40:16Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T13:41:45Z"
+      },
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T20:46:33Z"
+      },
+      {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T04:34:50Z"
+      },
+      {
+        "number": 8899,
+        "title": "feat!: [high] bump main to app version 13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T14:06:34Z"
+      },
+      {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T14:06:38Z"
+      },
+      {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T16:36:42Z"
+      },
+      {
+        "number": 8906,
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T20:18:49Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T20:22:07Z"
+      },
+      {
+        "number": 8908,
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T22:39:45Z"
+      },
+      {
+        "number": 8909,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T00:06:53Z"
+      },
+      {
+        "number": 8910,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T00:06:53Z"
+      },
+      {
+        "number": 8911,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T00:07:34Z"
+      },
+      {
+        "number": 8912,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T00:07:40Z"
+      },
+      {
+        "number": 3914,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-09T13:09:47Z"
+      },
+      {
+        "number": 8890,
+        "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
+        "repo": "celestia-app",
+        "author": "ofri-peretz",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-08T08:14:17Z"
+      }
+    ],
+    "rach-id": [
+      {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:19:50Z"
+      },
+      {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:40:14Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T13:41:42Z"
+      },
+      {
+        "number": 8867,
+        "title": "fix(app): [high] report the cosigners of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8867",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T19:52:27Z"
+      },
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T20:46:32Z"
+      },
+      {
+        "number": 8896,
+        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T04:34:37Z"
+      },
+      {
+        "number": 8899,
+        "title": "feat!: [high] bump main to app version 13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8899",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T14:06:32Z"
+      },
+      {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T14:06:36Z"
+      },
+      {
+        "number": 3915,
+        "title": "fix(node): [high] set the mempool's block limits after state sync",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3915",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T15:04:47Z"
+      },
+      {
+        "number": 3917,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3917",
+        "repo": "celestia-core",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T16:54:51Z"
+      },
+      {
+        "number": 8903,
+        "title": "fix(app): [high] report the execution group of a tx in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8903",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T16:59:01Z"
+      },
+      {
+        "number": 8906,
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T20:18:48Z"
+      },
+      {
+        "number": 8908,
+        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set (backport #8906)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8908",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T22:39:44Z"
+      },
+      {
+        "number": 8910,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T00:06:51Z"
+      },
+      {
+        "number": 8909,
+        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T00:06:52Z"
+      },
+      {
+        "number": 8911,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T00:07:32Z"
+      },
+      {
+        "number": 8912,
+        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T00:07:38Z"
+      },
+      {
+        "number": 3914,
+        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-09T13:09:44Z"
+      },
+      {
+        "number": 8890,
+        "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
+        "repo": "celestia-app",
+        "author": "ofri-peretz",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T08:14:16Z"
+      }
+    ],
+    "renaynay": [
+      {
+        "number": 66,
+        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+        "repo": "go-libp2p-messenger",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-09T00:54:36Z"
+      },
+      {
+        "number": 454,
+        "title": "fix(store): [high] stop flush retries when Stop times out",
+        "url": "https://github.com/celestiaorg/go-header/pull/454",
+        "repo": "go-header",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-11-29T01:24:08Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-11-30T05:20:49Z"
+      },
+      {
+        "number": 5449,
+        "title": "fix(nodebuilder/p2p): [medium] keep IPv6 bootstrappers from CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5449",
+        "repo": "celestia-node",
+        "author": "HereForTheTechNFT",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-02T07:34:44Z"
+      }
+    ],
+    "rootulp": [
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T20:46:31Z"
+      },
+      {
+        "number": 3880,
+        "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
+        "repo": "celestia-core",
+        "author": "rach-id",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-08T23:00:34Z"
+      },
+      {
+        "number": 321,
+        "title": "feat(crypto): [high] add ML-DSA-65 consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/321",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T10:58:52Z"
+      },
+      {
+        "number": 322,
+        "title": "feat(x/staking)!: [high] add validator consensus key rotation",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/322",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T10:59:12Z"
+      },
+      {
+        "number": 323,
+        "title": "feat(x/staking)!: [high] export and import consensus key rotations",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/323",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-09T10:59:13Z"
+      }
+    ],
+    "vgonkivs": [
+      {
+        "number": 1193,
+        "title": "feat(types): [high] add iterator over share sequences",
+        "url": "https://github.com/celestiaorg/lumina/pull/1193",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-08T11:42:57Z"
+      },
+      {
+        "number": 1192,
+        "title": "feat(types): [high] iterate share sequences of namespace data",
+        "url": "https://github.com/celestiaorg/lumina/pull/1192",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-08T11:42:58Z"
+      },
+      {
+        "number": 1198,
+        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
+        "url": "https://github.com/celestiaorg/lumina/pull/1198",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T16:36:39Z"
+      },
+      {
+        "number": 66,
+        "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
+        "repo": "go-libp2p-messenger",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:33Z"
+      },
+      {
+        "number": 55,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:38Z"
+      },
+      {
+        "number": 56,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-09T00:54:41Z"
+      },
+      {
+        "number": 5190,
+        "title": "fix(rpc/client): [medium] close namespace connections",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
+        "repo": "celestia-node",
+        "author": "neyy91",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-08-21T15:05:41Z"
+      },
+      {
+        "number": 454,
+        "title": "fix(store): [high] stop flush retries when Stop times out",
+        "url": "https://github.com/celestiaorg/go-header/pull/454",
+        "repo": "go-header",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-29T01:24:07Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-11-30T05:20:47Z"
+      },
+      {
+        "number": 5449,
+        "title": "fix(nodebuilder/p2p): [medium] keep IPv6 bootstrappers from CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5449",
+        "repo": "celestia-node",
+        "author": "HereForTheTechNFT",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-02T07:34:42Z"
+      }
+    ],
+    "theodorebugnet": [],
+    "walldiss": [
+      {
+        "number": 55,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-09T00:54:37Z"
+      },
+      {
+        "number": 56,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-09T00:54:39Z"
+      },
+      {
+        "number": 5437,
+        "title": "fix(nodebuilder): [medium] write configuration files atomically",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
+        "repo": "celestia-node",
+        "author": "guagucai",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-11-30T05:20:48Z"
+      },
+      {
+        "number": 5449,
+        "title": "fix(nodebuilder/p2p): [medium] keep IPv6 bootstrappers from CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5449",
+        "repo": "celestia-node",
+        "author": "HereForTheTechNFT",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-02T07:34:43Z"
+      }
+    ]
+  },
+  "unassigned": [
+    {
+      "number": 2,
+      "title": "feat: add static aggregation hook implementation for cosmosnative",
+      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/2",
+      "repo": "hyperlane-cosmos",
+      "author": "damiannolan",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-05-07T12:55:04Z"
+    },
+    {
+      "number": 3,
+      "title": "feat: add rate limited hook implementation for cosmosnative",
+      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/3",
+      "repo": "hyperlane-cosmos",
+      "author": "damiannolan",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-05-07T12:56:03Z"
+    },
+    {
+      "number": 4,
+      "title": "feat: add pausable hook implementation for cosmosnative",
+      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/4",
+      "repo": "hyperlane-cosmos",
+      "author": "damiannolan",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-05-07T13:09:16Z"
+    },
+    {
+      "number": 481,
+      "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
+      "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
+      "repo": "rsmt2d",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-09T15:51:48Z"
+    }
+  ],
+  "teamMembers": [
+    {
+      "name": "Cian",
+      "github": "chatton",
+      "defaultHidden": false
+    },
+    {
+      "name": "Cris",
+      "github": "pippokr",
+      "defaultHidden": false
+    },
+    {
+      "name": "Damian",
+      "github": "damiannolan",
+      "defaultHidden": false
+    },
+    {
+      "name": "Nina",
+      "github": "ninabarbakadze",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rachid",
+      "github": "rach-id",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rene",
+      "github": "renaynay",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rootul",
+      "github": "rootulp",
+      "defaultHidden": false
+    },
+    {
+      "name": "Slava",
+      "github": "vgonkivs",
+      "defaultHidden": false
+    },
+    {
+      "name": "Theodore",
+      "github": "theodorebugnet",
+      "defaultHidden": false
+    },
+    {
+      "name": "Vlad",
+      "github": "walldiss",
+      "defaultHidden": false
+    }
+  ],
+  "thresholds": {
+    "greenMaxHours": 12,
+    "yellowMaxHours": 24
+  },
+  "fetchedAt": "2026-12-10T06:49:05.853Z"
+}

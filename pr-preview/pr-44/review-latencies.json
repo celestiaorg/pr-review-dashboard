@@ -1,0 +1,232 @@
+{
+  "latencies": {
+    "chatton": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "year": {
+        "n": 282,
+        "medianHours": 1.4222222222222223,
+        "p90Hours": 68.4425
+      }
+    },
+    "pippokr": {
+      "week": {
+        "n": 5,
+        "medianHours": 1.8305555555555555,
+        "p90Hours": 4.174166666666666
+      },
+      "month": {
+        "n": 10,
+        "medianHours": 1.8305555555555555,
+        "p90Hours": 6.847222222222222
+      },
+      "year": {
+        "n": 149,
+        "medianHours": 0.6175,
+        "p90Hours": 65.29055555555556
+      }
+    },
+    "damiannolan": {
+      "week": {
+        "n": 4,
+        "medianHours": 7.6575,
+        "p90Hours": 28.84027777777778
+      },
+      "month": {
+        "n": 5,
+        "medianHours": 2.8922222222222222,
+        "p90Hours": 28.84027777777778
+      },
+      "year": {
+        "n": 26,
+        "medianHours": 7.6575,
+        "p90Hours": 86.40138888888889
+      }
+    },
+    "ninabarbakadze": {
+      "week": {
+        "n": 2,
+        "medianHours": 16.913888888888888,
+        "p90Hours": 16.913888888888888
+      },
+      "month": {
+        "n": 16,
+        "medianHours": 47.263888888888886,
+        "p90Hours": 68.30888888888889
+      },
+      "year": {
+        "n": 493,
+        "medianHours": 8.930277777777778,
+        "p90Hours": 57.988055555555555
+      }
+    },
+    "rach-id": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 17,
+        "medianHours": 3.093888888888889,
+        "p90Hours": 9.645555555555555
+      },
+      "year": {
+        "n": 939,
+        "medianHours": 2.3202777777777777,
+        "p90Hours": 21.891111111111112
+      }
+    },
+    "renaynay": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 6,
+        "medianHours": 15.928055555555556,
+        "p90Hours": 190.69027777777777
+      },
+      "year": {
+        "n": 111,
+        "medianHours": 15.549166666666666,
+        "p90Hours": 126.0736111111111
+      }
+    },
+    "rootulp": {
+      "week": {
+        "n": 36,
+        "medianHours": 8.840277777777779,
+        "p90Hours": 154.20416666666668
+      },
+      "month": {
+        "n": 52,
+        "medianHours": 8.589722222222223,
+        "p90Hours": 154.17888888888888
+      },
+      "year": {
+        "n": 541,
+        "medianHours": 3.376388888888889,
+        "p90Hours": 15.873888888888889
+      }
+    },
+    "vgonkivs": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "year": {
+        "n": 333,
+        "medianHours": 7.725,
+        "p90Hours": 129.3713888888889
+      }
+    },
+    "theodorebugnet": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "year": {
+        "n": 3,
+        "medianHours": 10.970277777777778,
+        "p90Hours": 17.329444444444444
+      }
+    },
+    "walldiss": {
+      "week": {
+        "n": 0,
+        "medianHours": null,
+        "p90Hours": null
+      },
+      "month": {
+        "n": 4,
+        "medianHours": 62.433055555555555,
+        "p90Hours": 62.63666666666666
+      },
+      "year": {
+        "n": 117,
+        "medianHours": 23.79277777777778,
+        "p90Hours": 262.91027777777776
+      }
+    }
+  },
+  "teamMembers": [
+    {
+      "name": "Cian",
+      "github": "chatton",
+      "defaultHidden": false
+    },
+    {
+      "name": "Cris",
+      "github": "pippokr",
+      "defaultHidden": false
+    },
+    {
+      "name": "Damian",
+      "github": "damiannolan",
+      "defaultHidden": false
+    },
+    {
+      "name": "Nina",
+      "github": "ninabarbakadze",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rachid",
+      "github": "rach-id",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rene",
+      "github": "renaynay",
+      "defaultHidden": false
+    },
+    {
+      "name": "Rootul",
+      "github": "rootulp",
+      "defaultHidden": false
+    },
+    {
+      "name": "Slava",
+      "github": "vgonkivs",
+      "defaultHidden": false
+    },
+    {
+      "name": "Theodore",
+      "github": "theodorebugnet",
+      "defaultHidden": false
+    },
+    {
+      "name": "Vlad",
+      "github": "walldiss",
+      "defaultHidden": false
+    }
+  ],
+  "computedAt": "2026-12-09T08:25:46.567Z",
+  "windows": {
+    "weekStart": "2026-12-07T00:00:00.000Z",
+    "monthStart": "2026-12-01T00:00:00.000Z",
+    "yearStart": "2026-01-01T00:00:00.000Z"
+  }
+}
