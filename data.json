@@ -63,6 +63,46 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:11:59Z"
+      },
+      {
+        "number": 8922,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:19:32Z"
+      },
+      {
+        "number": 8923,
+        "title": "feat(fibre): [medium] readiness check for the shard store",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:19:39Z"
+      },
+      {
+        "number": 8924,
+        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:19:44Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:20:00Z"
       }
     ],
     "ninabarbakadze": [
@@ -95,6 +135,46 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:11:57Z"
+      },
+      {
+        "number": 8922,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:19:31Z"
+      },
+      {
+        "number": 8923,
+        "title": "feat(fibre): [medium] readiness check for the shard store",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:19:38Z"
+      },
+      {
+        "number": 8924,
+        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:19:43Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:19:58Z"
       }
     ],
     "rach-id": [
@@ -209,6 +289,46 @@
         "requestedAt": "2026-12-10T14:11:56Z"
       },
       {
+        "number": 8922,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:19:29Z"
+      },
+      {
+        "number": 8923,
+        "title": "feat(fibre): [medium] readiness check for the shard store",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:19:36Z"
+      },
+      {
+        "number": 8924,
+        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:19:42Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:19:57Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -321,6 +441,46 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:11:55Z"
+      },
+      {
+        "number": 8922,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:19:28Z"
+      },
+      {
+        "number": 8923,
+        "title": "feat(fibre): [medium] readiness check for the shard store",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:19:35Z"
+      },
+      {
+        "number": 8924,
+        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:19:41Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:19:56Z"
       }
     ],
     "vgonkivs": [
@@ -562,5 +722,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T14:15:22.498Z"
+  "fetchedAt": "2026-12-10T14:20:21.948Z"
 }
