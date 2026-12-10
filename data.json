@@ -97,16 +97,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 1198,
-        "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
-        "url": "https://github.com/celestiaorg/lumina/pull/1198",
-        "repo": "lumina",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T16:36:42Z"
-      },
-      {
         "number": 8906,
         "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
@@ -195,16 +185,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T11:11:44Z"
-      },
-      {
-        "number": 3914,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T13:09:47Z"
       },
       {
         "number": 8915,
@@ -337,16 +317,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T08:48:01Z"
-      },
-      {
-        "number": 3914,
-        "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T13:09:44Z"
       },
       {
         "number": 8915,
@@ -762,5 +732,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T11:24:54.135Z"
+  "fetchedAt": "2026-12-10T11:29:54.700Z"
 }
