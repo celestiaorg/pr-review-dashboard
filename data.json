@@ -113,6 +113,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
+      },
+      {
+        "number": 8933,
+        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T16:25:09Z"
       }
     ],
     "ninabarbakadze": [
@@ -299,6 +309,16 @@
         "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
+        "number": 8933,
+        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T16:25:08Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -411,6 +431,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:33:34Z"
+      },
+      {
+        "number": 8933,
+        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T16:25:07Z"
       }
     ],
     "vgonkivs": [
@@ -652,5 +682,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T16:20:23.408Z"
+  "fetchedAt": "2026-12-10T16:25:24.119Z"
 }
