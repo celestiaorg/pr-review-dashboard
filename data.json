@@ -227,6 +227,16 @@
         "requestedAt": "2026-12-10T08:48:02Z"
       },
       {
+        "number": 320,
+        "title": "chore(deps): [high] pin celestia-core v0.44.0-rc0",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/320",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T09:39:18Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -419,6 +429,16 @@
         "requestedAt": "2026-12-10T08:48:01Z"
       },
       {
+        "number": 320,
+        "title": "chore(deps): [high] pin celestia-core v0.44.0-rc0",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/320",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T09:39:16Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -571,6 +591,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T09:30:12Z"
+      },
+      {
+        "number": 320,
+        "title": "chore(deps): [high] pin celestia-core v0.44.0-rc0",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/320",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T09:39:17Z"
       },
       {
         "number": 8915,
@@ -852,5 +882,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:34:52.593Z"
+  "fetchedAt": "2026-12-10T09:39:52.605Z"
 }
