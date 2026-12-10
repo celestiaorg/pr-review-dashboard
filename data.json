@@ -117,16 +117,6 @@
         "requestedAt": "2026-12-10T12:09:44Z"
       },
       {
-        "number": 8915,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T09:17:03Z"
-      },
-      {
         "number": 3920,
         "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
@@ -167,16 +157,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-09T16:59:01Z"
-      },
-      {
-        "number": 8906,
-        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-09T20:18:48Z"
       },
       {
         "number": 8910,
@@ -237,16 +217,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T12:09:43Z"
-      },
-      {
-        "number": 8915,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T09:17:02Z"
       },
       {
         "number": 3920,
@@ -351,16 +321,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T12:09:42Z"
-      },
-      {
-        "number": 8915,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:17:01Z"
       },
       {
         "number": 3920,
@@ -612,5 +572,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T13:09:59.870Z"
+  "fetchedAt": "2026-12-10T13:14:56.058Z"
 }
