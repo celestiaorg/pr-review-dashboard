@@ -513,16 +513,6 @@
         "requestedAt": "2026-12-10T14:19:41Z"
       },
       {
-        "number": 8925,
-        "title": "chore(fibre): [low] build target and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:19:56Z"
-      },
-      {
         "number": 8904,
         "title": "fix(fibre): [high] don't emit events from the escrow migration",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
@@ -812,5 +802,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:25:22.620Z"
+  "fetchedAt": "2026-12-10T15:30:23.180Z"
 }
