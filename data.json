@@ -65,16 +65,6 @@
         "requestedAt": "2026-12-09T22:39:46Z"
       },
       {
-        "number": 8909,
-        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8909",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T00:06:54Z"
-      },
-      {
         "number": 8910,
         "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
@@ -103,26 +93,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T00:07:41Z"
-      },
-      {
-        "number": 38,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/ibc-go/pull/38",
-        "repo": "ibc-go",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T04:44:13Z"
-      },
-      {
-        "number": 8896,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8896",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T04:45:03Z"
       }
     ],
     "ninabarbakadze": [
@@ -862,5 +832,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T08:59:52.401Z"
+  "fetchedAt": "2026-12-10T09:04:52.315Z"
 }
