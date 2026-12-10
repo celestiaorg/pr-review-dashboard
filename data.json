@@ -259,16 +259,6 @@
         "requestedAt": "2026-12-10T00:06:51Z"
       },
       {
-        "number": 8911,
-        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:07:32Z"
-      },
-      {
         "number": 8912,
         "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
@@ -812,5 +802,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:10:22.959Z"
+  "fetchedAt": "2026-12-10T15:15:22.942Z"
 }
