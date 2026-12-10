@@ -123,6 +123,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T00:07:41Z"
+      },
+      {
+        "number": 38,
+        "title": "ci: [low] pin GitHub Actions to commit SHAs",
+        "url": "https://github.com/celestiaorg/ibc-go/pull/38",
+        "repo": "ibc-go",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T04:44:13Z"
       }
     ],
     "ninabarbakadze": [
@@ -788,24 +798,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 21,
-      "title": "ci: [low] pin GitHub Actions to commit SHAs",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/21",
-      "repo": "hyperlane-cosmos",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-10T00:24:50Z"
-    },
-    {
-      "number": 38,
-      "title": "ci: [low] pin GitHub Actions to commit SHAs",
-      "url": "https://github.com/celestiaorg/ibc-go/pull/38",
-      "repo": "ibc-go",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-10T00:24:56Z"
-    },
-    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -871,5 +863,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T04:39:26.574Z"
+  "fetchedAt": "2026-12-10T04:44:25.607Z"
 }
