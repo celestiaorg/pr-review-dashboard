@@ -36,36 +36,36 @@
     },
     "damiannolan": {
       "week": {
-        "n": 4,
-        "medianHours": 7.6575,
-        "p90Hours": 28.84027777777778
+        "n": 15,
+        "medianHours": 8.960277777777778,
+        "p90Hours": 17.64666666666667
       },
       "month": {
-        "n": 5,
-        "medianHours": 2.8922222222222222,
-        "p90Hours": 28.84027777777778
+        "n": 16,
+        "medianHours": 8.960277777777778,
+        "p90Hours": 17.64666666666667
       },
       "year": {
-        "n": 26,
-        "medianHours": 7.6575,
-        "p90Hours": 86.40138888888889
+        "n": 37,
+        "medianHours": 8.707777777777778,
+        "p90Hours": 46.33222222222222
       }
     },
     "ninabarbakadze": {
       "week": {
-        "n": 2,
-        "medianHours": 16.913888888888888,
-        "p90Hours": 16.913888888888888
+        "n": 22,
+        "medianHours": 4.286111111111111,
+        "p90Hours": 26.826944444444443
       },
       "month": {
-        "n": 16,
-        "medianHours": 47.263888888888886,
-        "p90Hours": 68.30888888888889
+        "n": 36,
+        "medianHours": 13.914722222222222,
+        "p90Hours": 50.29333333333334
       },
       "year": {
-        "n": 493,
-        "medianHours": 8.930277777777778,
-        "p90Hours": 57.988055555555555
+        "n": 513,
+        "medianHours": 8.89611111111111,
+        "p90Hours": 57.84777777777778
       }
     },
     "rach-id": {
@@ -87,52 +87,52 @@
     },
     "renaynay": {
       "week": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 2,
+        "medianHours": 1.3644444444444443,
+        "p90Hours": 1.3644444444444443
       },
       "month": {
-        "n": 6,
-        "medianHours": 15.928055555555556,
+        "n": 8,
+        "medianHours": 15.735833333333334,
         "p90Hours": 190.69027777777777
       },
       "year": {
-        "n": 111,
-        "medianHours": 15.549166666666666,
+        "n": 113,
+        "medianHours": 13.234444444444444,
         "p90Hours": 126.0736111111111
       }
     },
     "rootulp": {
       "week": {
-        "n": 36,
-        "medianHours": 8.840277777777779,
-        "p90Hours": 154.20416666666668
+        "n": 46,
+        "medianHours": 5.622222222222222,
+        "p90Hours": 154.1811111111111
       },
       "month": {
-        "n": 52,
-        "medianHours": 8.589722222222223,
-        "p90Hours": 154.17888888888888
+        "n": 62,
+        "medianHours": 5.175,
+        "p90Hours": 38.12305555555555
       },
       "year": {
-        "n": 541,
-        "medianHours": 3.376388888888889,
-        "p90Hours": 15.873888888888889
+        "n": 551,
+        "medianHours": 3.4458333333333333,
+        "p90Hours": 14.970833333333333
       }
     },
     "vgonkivs": {
       "week": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 2,
+        "medianHours": 20.47222222222222,
+        "p90Hours": 20.47222222222222
       },
       "month": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 2,
+        "medianHours": 20.47222222222222,
+        "p90Hours": 20.47222222222222
       },
       "year": {
-        "n": 333,
-        "medianHours": 7.725,
+        "n": 335,
+        "medianHours": 8.125277777777777,
         "p90Hours": 129.3713888888889
       }
     },
@@ -223,7 +223,7 @@
       "defaultHidden": false
     }
   ],
-  "computedAt": "2026-12-09T08:25:46.567Z",
+  "computedAt": "2026-12-10T11:58:00.573Z",
   "windows": {
     "weekStart": "2026-12-07T00:00:00.000Z",
     "monthStart": "2026-12-01T00:00:00.000Z",
