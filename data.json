@@ -67,16 +67,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 8911,
-        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:07:34Z"
-      },
-      {
         "number": 8914,
         "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
@@ -85,26 +75,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T08:48:02Z"
-      },
-      {
-        "number": 1203,
-        "title": "chore(blockstore): [medium] move blockstore into the workspace with its history",
-        "url": "https://github.com/celestiaorg/lumina/pull/1203",
-        "repo": "lumina",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T11:11:07Z"
-      },
-      {
-        "number": 8916,
-        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T12:09:44Z"
       }
     ],
     "rach-id": [
@@ -199,16 +169,6 @@
         "requestedAt": "2026-12-10T12:09:43Z"
       },
       {
-        "number": 3920,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T09:21:08Z"
-      },
-      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -301,16 +261,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T12:09:42Z"
-      },
-      {
-        "number": 3920,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:21:07Z"
       }
     ],
     "vgonkivs": [
@@ -552,5 +502,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T13:50:21.650Z"
+  "fetchedAt": "2026-12-10T13:55:21.825Z"
 }
