@@ -511,16 +511,6 @@
     ],
     "renaynay": [
       {
-        "number": 5463,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5463",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-10T00:24:42Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -645,16 +635,6 @@
         "requestedAt": "2026-12-09T16:36:39Z"
       },
       {
-        "number": 5463,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5463",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-10T00:24:40Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -727,16 +707,6 @@
     ],
     "theodorebugnet": [],
     "walldiss": [
-      {
-        "number": 5463,
-        "title": "ci: [low] pin GitHub Actions to commit SHAs",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5463",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-10T00:24:41Z"
-      },
       {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
@@ -873,5 +843,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T04:49:25.455Z"
+  "fetchedAt": "2026-12-10T04:54:27.067Z"
 }
