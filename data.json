@@ -63,6 +63,26 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T09:17:04Z"
+      },
+      {
+        "number": 3919,
+        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T09:20:26Z"
+      },
+      {
+        "number": 3920,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T09:21:10Z"
       }
     ],
     "ninabarbakadze": [
@@ -225,6 +245,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T09:17:03Z"
+      },
+      {
+        "number": 3919,
+        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T09:20:25Z"
+      },
+      {
+        "number": 3920,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T09:21:09Z"
       },
       {
         "number": 8890,
@@ -399,6 +439,26 @@
         "requestedAt": "2026-12-10T09:17:02Z"
       },
       {
+        "number": 3919,
+        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T09:20:24Z"
+      },
+      {
+        "number": 3920,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T09:21:08Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -521,6 +581,26 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T09:17:01Z"
+      },
+      {
+        "number": 3919,
+        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T09:20:23Z"
+      },
+      {
+        "number": 3920,
+        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T09:21:07Z"
       }
     ],
     "vgonkivs": [
@@ -714,24 +794,6 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-10T08:08:23Z"
-    },
-    {
-      "number": 3919,
-      "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
-      "repo": "celestia-core",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-10T09:19:34Z"
-    },
-    {
-      "number": 3920,
-      "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
-      "repo": "celestia-core",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-10T09:19:41Z"
     }
   ],
   "teamMembers": [
@@ -790,5 +852,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:19:52.688Z"
+  "fetchedAt": "2026-12-10T09:24:52.758Z"
 }
