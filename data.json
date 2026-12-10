@@ -2,26 +2,6 @@
   "reviews": {
     "chatton": [
       {
-        "number": 1193,
-        "title": "feat(types): [high] add iterator over share sequences",
-        "url": "https://github.com/celestiaorg/lumina/pull/1193",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-08T11:42:58Z"
-      },
-      {
-        "number": 1192,
-        "title": "feat(types): [high] iterate share sequences of namespace data",
-        "url": "https://github.com/celestiaorg/lumina/pull/1192",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-08T11:42:59Z"
-      },
-      {
         "number": 1198,
         "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
         "url": "https://github.com/celestiaorg/lumina/pull/1198",
@@ -40,16 +20,6 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-10T11:11:06Z"
-      },
-      {
-        "number": 1204,
-        "title": "chore(leopard-codec): [medium] move leopard-codec into the workspace with its history",
-        "url": "https://github.com/celestiaorg/lumina/pull/1204",
-        "repo": "lumina",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-10T11:11:43Z"
       },
       {
         "number": 222,
@@ -155,16 +125,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T11:11:07Z"
-      },
-      {
-        "number": 1204,
-        "title": "chore(leopard-codec): [medium] move leopard-codec into the workspace with its history",
-        "url": "https://github.com/celestiaorg/lumina/pull/1204",
-        "repo": "lumina",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T11:11:44Z"
       },
       {
         "number": 8915,
@@ -435,26 +395,6 @@
     ],
     "vgonkivs": [
       {
-        "number": 1193,
-        "title": "feat(types): [high] add iterator over share sequences",
-        "url": "https://github.com/celestiaorg/lumina/pull/1193",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-08T11:42:57Z"
-      },
-      {
-        "number": 1192,
-        "title": "feat(types): [high] iterate share sequences of namespace data",
-        "url": "https://github.com/celestiaorg/lumina/pull/1192",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-08T11:42:58Z"
-      },
-      {
         "number": 1198,
         "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
         "url": "https://github.com/celestiaorg/lumina/pull/1198",
@@ -473,16 +413,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-10T11:11:05Z"
-      },
-      {
-        "number": 1204,
-        "title": "chore(leopard-codec): [medium] move leopard-codec into the workspace with its history",
-        "url": "https://github.com/celestiaorg/lumina/pull/1204",
-        "repo": "lumina",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-10T11:11:42Z"
       },
       {
         "number": 66,
@@ -702,5 +632,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T11:49:55.143Z"
+  "fetchedAt": "2026-12-10T11:54:55.116Z"
 }
