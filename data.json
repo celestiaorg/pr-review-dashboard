@@ -20,6 +20,26 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-10T11:11:06Z"
+      },
+      {
+        "number": 222,
+        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
+        "url": "https://github.com/celestiaorg/tastora/pull/222",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T01:56:04Z"
+      },
+      {
+        "number": 223,
+        "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
+        "url": "https://github.com/celestiaorg/tastora/pull/223",
+        "repo": "tastora",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
     "pippokr": [],
@@ -95,14 +115,14 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 8930,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "number": 8932,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration (backport #8904)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8932",
         "repo": "celestia-app",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T15:17:47Z"
+        "requestedAt": "2026-12-10T15:51:58Z"
       }
     ],
     "ninabarbakadze": [
@@ -185,16 +205,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:33:38Z"
-      },
-      {
-        "number": 8930,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T15:17:46Z"
       }
     ],
     "rach-id": [
@@ -299,14 +309,14 @@
         "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
-        "number": 8930,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "number": 8932,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration (backport #8904)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8932",
         "repo": "celestia-app",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T15:17:45Z"
+        "requestedAt": "2026-12-10T15:51:55Z"
       },
       {
         "number": 8890,
@@ -423,14 +433,14 @@
         "requestedAt": "2026-12-10T14:33:34Z"
       },
       {
-        "number": 8930,
-        "title": "fix(app): [high] report the execution group of a tx in CheckTx (backport #8903)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8930",
+        "number": 8932,
+        "title": "fix(fibre): [high] don't emit events from the escrow migration (backport #8904)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8932",
         "repo": "celestia-app",
         "author": "mergify",
         "authorCategory": "bot",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T15:17:43Z"
+        "requestedAt": "2026-12-10T15:51:53Z"
       }
     ],
     "vgonkivs": [
@@ -672,5 +682,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:50:32.074Z"
+  "fetchedAt": "2026-12-10T15:55:23.118Z"
 }
