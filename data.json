@@ -113,6 +113,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:22:34Z"
+      },
+      {
+        "number": 8927,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:33:40Z"
       }
     ],
     "ninabarbakadze": [
@@ -185,6 +195,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:19:58Z"
+      },
+      {
+        "number": 8927,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:33:38Z"
       }
     ],
     "rach-id": [
@@ -347,6 +367,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:23:24Z"
+      },
+      {
+        "number": 8927,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
         "number": 8890,
@@ -531,6 +561,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:26:21Z"
+      },
+      {
+        "number": 8927,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:33:34Z"
       }
     ],
     "vgonkivs": [
@@ -772,5 +812,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T14:30:22.050Z"
+  "fetchedAt": "2026-12-10T14:35:22.541Z"
 }
