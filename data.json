@@ -806,15 +806,6 @@
       "waitingSince": "2026-12-10T00:24:56Z"
     },
     {
-      "number": 482,
-      "title": "ci: [low] pin GitHub Actions to commit SHAs",
-      "url": "https://github.com/celestiaorg/rsmt2d/pull/482",
-      "repo": "rsmt2d",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-10T00:25:10Z"
-    },
-    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -880,5 +871,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T04:24:25.305Z"
+  "fetchedAt": "2026-12-10T04:29:25.436Z"
 }
