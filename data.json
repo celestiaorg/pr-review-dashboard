@@ -77,26 +77,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 8906,
-        "title": "fix(x/signal)!: [high] only bonded validators signal, and tally over the bonded set",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8906",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-09T20:18:49Z"
-      },
-      {
-        "number": 8910,
-        "title": "fix(app)!: [high] block MsgSetSendEnabled in governance proposals (backport #8909)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8910",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:06:53Z"
-      },
-      {
         "number": 8911,
         "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8911",
@@ -105,16 +85,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T00:07:34Z"
-      },
-      {
-        "number": 8912,
-        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T00:07:40Z"
       },
       {
         "number": 8914,
@@ -155,16 +125,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T09:17:03Z"
-      },
-      {
-        "number": 3919,
-        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T09:20:25Z"
       },
       {
         "number": 3920,
@@ -289,16 +249,6 @@
         "requestedAt": "2026-12-10T09:17:02Z"
       },
       {
-        "number": 3919,
-        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T09:20:24Z"
-      },
-      {
         "number": 3920,
         "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
@@ -411,16 +361,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T09:17:01Z"
-      },
-      {
-        "number": 3919,
-        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T09:20:23Z"
       },
       {
         "number": 3920,
@@ -672,5 +612,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T12:54:59.832Z"
+  "fetchedAt": "2026-12-10T12:59:57.055Z"
 }
