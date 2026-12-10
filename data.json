@@ -55,26 +55,6 @@
     "pippokr": [],
     "damiannolan": [
       {
-        "number": 8915,
-        "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T09:17:04Z"
-      },
-      {
-        "number": 3919,
-        "title": "fix(node): [high] set the mempool's block limits after state sync (backport #3915)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3919",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T09:20:26Z"
-      },
-      {
         "number": 3920,
         "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
@@ -872,5 +852,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T09:49:53.049Z"
+  "fetchedAt": "2026-12-10T09:54:52.581Z"
 }
