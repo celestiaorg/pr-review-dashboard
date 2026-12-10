@@ -463,6 +463,16 @@
         "requestedAt": "2026-12-10T08:47:51Z"
       },
       {
+        "number": 8900,
+        "title": "refactor!: [medium] rename Go module to celestia-app/v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8900",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T10:39:05Z"
+      },
+      {
         "number": 8915,
         "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
@@ -742,5 +752,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T10:44:53.908Z"
+  "fetchedAt": "2026-12-10T10:49:53.707Z"
 }
