@@ -341,26 +341,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:19:28Z"
-      },
-      {
-        "number": 8923,
-        "title": "feat(fibre): [medium] readiness check for the shard store",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:19:35Z"
       }
     ],
     "vgonkivs": [
@@ -602,5 +582,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T22:35:51.097Z"
+  "fetchedAt": "2026-12-10T22:40:50.772Z"
 }
