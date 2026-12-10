@@ -115,16 +115,6 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 8928,
-        "title": "fix(app): [high] report tx usage and per-block limits to the mempool (backport #8815)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8928",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:55:28Z"
-      },
-      {
         "number": 8929,
         "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
@@ -227,16 +217,6 @@
         "requestedAt": "2026-12-10T14:33:38Z"
       },
       {
-        "number": 8928,
-        "title": "fix(app): [high] report tx usage and per-block limits to the mempool (backport #8815)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8928",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:55:27Z"
-      },
-      {
         "number": 8929,
         "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
@@ -277,16 +257,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T00:06:51Z"
-      },
-      {
-        "number": 8912,
-        "title": "fix(x/signal)!: [high] delete a validator's signal when staking removes it (backport #8911)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8912",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T00:07:38Z"
       },
       {
         "number": 8914,
@@ -377,16 +347,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
-      },
-      {
-        "number": 8928,
-        "title": "fix(app): [high] report tx usage and per-block limits to the mempool (backport #8815)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8928",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:55:26Z"
       },
       {
         "number": 8929,
@@ -531,16 +491,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:33:34Z"
-      },
-      {
-        "number": 8928,
-        "title": "fix(app): [high] report tx usage and per-block limits to the mempool (backport #8815)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8928",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:55:25Z"
       },
       {
         "number": 8929,
@@ -802,5 +752,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:30:23.180Z"
+  "fetchedAt": "2026-12-10T15:35:23.045Z"
 }
