@@ -45,6 +45,16 @@
     "pippokr": [],
     "damiannolan": [
       {
+        "number": 8916,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T12:09:45Z"
+      },
+      {
         "number": 3920,
         "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
@@ -125,6 +135,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T11:11:07Z"
+      },
+      {
+        "number": 8916,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T12:09:44Z"
       },
       {
         "number": 8915,
@@ -249,6 +269,16 @@
         "requestedAt": "2026-12-10T08:48:01Z"
       },
       {
+        "number": 8916,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T12:09:43Z"
+      },
+      {
         "number": 8915,
         "title": "fix(deps)!: [high] bump celestia-core to v0.43.1 (backport #8896)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8915",
@@ -361,6 +391,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T08:47:51Z"
+      },
+      {
+        "number": 8916,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8916",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T12:09:42Z"
       },
       {
         "number": 8915,
@@ -632,5 +672,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T12:04:55.404Z"
+  "fetchedAt": "2026-12-10T12:09:55.447Z"
 }
