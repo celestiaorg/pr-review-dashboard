@@ -20,26 +20,6 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-10T11:11:06Z"
-      },
-      {
-        "number": 222,
-        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
-        "url": "https://github.com/celestiaorg/tastora/pull/222",
-        "repo": "tastora",
-        "author": "yash251",
-        "authorCategory": "external",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T01:56:04Z"
-      },
-      {
-        "number": 223,
-        "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
-        "url": "https://github.com/celestiaorg/tastora/pull/223",
-        "repo": "tastora",
-        "author": "yash251",
-        "authorCategory": "external",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
     "pippokr": [],
@@ -113,16 +93,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 8929,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T15:16:49Z"
       },
       {
         "number": 8930,
@@ -215,16 +185,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:33:38Z"
-      },
-      {
-        "number": 8929,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T15:16:48Z"
       },
       {
         "number": 8930,
@@ -329,16 +289,6 @@
         "requestedAt": "2026-12-10T14:19:57Z"
       },
       {
-        "number": 8904,
-        "title": "fix(fibre): [high] don't emit events from the escrow migration",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:23:24Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -347,16 +297,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
-      },
-      {
-        "number": 8929,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T15:16:47Z"
       },
       {
         "number": 8930,
@@ -473,16 +413,6 @@
         "requestedAt": "2026-12-10T14:19:41Z"
       },
       {
-        "number": 8904,
-        "title": "fix(fibre): [high] don't emit events from the escrow migration",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8904",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T14:22:26Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -491,16 +421,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:33:34Z"
-      },
-      {
-        "number": 8929,
-        "title": "fix(app): [high] report the cosigners of a tx in CheckTx (backport #8867)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8929",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T15:16:46Z"
       },
       {
         "number": 8930,
@@ -752,5 +672,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T15:45:23.636Z"
+  "fetchedAt": "2026-12-10T15:50:32.074Z"
 }
