@@ -185,16 +185,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:33:38Z"
-      },
-      {
-        "number": 379,
-        "title": "chore(deps): [high] bump github.com/tidwall/gjson from 1.20.7 to 1.21.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/379",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T21:02:33Z"
       }
     ],
     "rach-id": [
@@ -277,16 +267,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
-      },
-      {
-        "number": 379,
-        "title": "chore(deps): [high] bump github.com/tidwall/gjson from 1.20.7 to 1.21.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/379",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T21:02:31Z"
       },
       {
         "number": 8890,
@@ -401,16 +381,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:33:34Z"
-      },
-      {
-        "number": 379,
-        "title": "chore(deps): [high] bump github.com/tidwall/gjson from 1.20.7 to 1.21.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/379",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T21:02:32Z"
       }
     ],
     "vgonkivs": [
@@ -652,5 +622,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T22:20:50.193Z"
+  "fetchedAt": "2026-12-10T22:25:50.600Z"
 }
