@@ -277,6 +277,16 @@
         "requestedAt": "2026-12-10T00:07:40Z"
       },
       {
+        "number": 8914,
+        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T08:48:02Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -469,6 +479,16 @@
         "requestedAt": "2026-12-10T00:07:38Z"
       },
       {
+        "number": 8914,
+        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T08:48:01Z"
+      },
+      {
         "number": 3914,
         "title": "fix(mempool): [high] reap a tx only after the earlier txs of all its signers (backport #3870)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3914",
@@ -581,6 +601,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-09T10:59:13Z"
+      },
+      {
+        "number": 8914,
+        "title": "docs(adr): [high] ADR-037: enable ML-DSA-65 consensus keys by governance",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8914",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T08:47:51Z"
       }
     ],
     "vgonkivs": [
@@ -832,5 +862,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T08:44:52.238Z"
+  "fetchedAt": "2026-12-10T08:49:51.970Z"
 }
