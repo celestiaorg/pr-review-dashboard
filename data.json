@@ -401,16 +401,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T14:33:34Z"
-      },
-      {
-        "number": 8933,
-        "title": "test(app): [low] check that CheckTx rejects a tx that times out before the next block",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8933",
-        "repo": "celestia-app",
-        "author": "ninabarbakadze",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-10T16:25:07Z"
       }
     ],
     "vgonkivs": [
@@ -652,5 +642,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T18:55:25.641Z"
+  "fetchedAt": "2026-12-10T19:00:26.195Z"
 }
