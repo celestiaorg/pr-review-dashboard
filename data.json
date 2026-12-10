@@ -53,6 +53,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T12:09:45Z"
+      },
+      {
+        "number": 8921,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8921",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-10T14:11:59Z"
       }
     ],
     "ninabarbakadze": [
@@ -75,6 +85,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T08:48:02Z"
+      },
+      {
+        "number": 8921,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8921",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-10T14:11:57Z"
       }
     ],
     "rach-id": [
@@ -169,6 +189,26 @@
         "requestedAt": "2026-12-10T12:09:43Z"
       },
       {
+        "number": 8815,
+        "title": "fix(app): [high] report tx usage and per-block limits to the mempool",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8815",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:06:16Z"
+      },
+      {
+        "number": 8921,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8921",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-10T14:11:56Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -261,6 +301,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-10T12:09:42Z"
+      },
+      {
+        "number": 8815,
+        "title": "fix(app): [high] report tx usage and per-block limits to the mempool",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8815",
+        "repo": "celestia-app",
+        "author": "ninabarbakadze",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:06:16Z"
+      },
+      {
+        "number": 8921,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8921",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-10T14:11:55Z"
       }
     ],
     "vgonkivs": [
@@ -502,5 +562,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T14:10:22.627Z"
+  "fetchedAt": "2026-12-10T14:15:22.498Z"
 }
