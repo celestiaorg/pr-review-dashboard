@@ -53,16 +53,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T12:09:45Z"
-      },
-      {
-        "number": 3920,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T09:21:10Z"
       }
     ],
     "ninabarbakadze": [
@@ -115,16 +105,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T12:09:44Z"
-      },
-      {
-        "number": 3920,
-        "title": "fix(mempool): [high] order a signer's reaped txs by the app's execution group (backport #3917)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3920",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T09:21:09Z"
       }
     ],
     "rach-id": [
@@ -572,5 +552,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-10T13:45:21.525Z"
+  "fetchedAt": "2026-12-10T13:50:21.650Z"
 }
