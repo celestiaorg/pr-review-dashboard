@@ -103,6 +103,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T20:29:18Z"
+      },
+      {
+        "number": 8940,
+        "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T22:25:15Z"
+      },
+      {
+        "number": 8941,
+        "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T22:25:35Z"
       }
     ],
     "ninabarbakadze": [
@@ -267,6 +287,26 @@
         "requestedAt": "2026-12-11T20:29:28Z"
       },
       {
+        "number": 8940,
+        "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T22:25:14Z"
+      },
+      {
+        "number": 8941,
+        "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T22:25:34Z"
+      },
+      {
         "number": 380,
         "title": "chore(deps): [high] bump github.com/tidwall/gjson from 1.21.0 to 1.21.2",
         "url": "https://github.com/celestiaorg/nmt/pull/380",
@@ -417,6 +457,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T20:29:28Z"
+      },
+      {
+        "number": 8940,
+        "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T22:25:13Z"
+      },
+      {
+        "number": 8941,
+        "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T22:25:34Z"
       },
       {
         "number": 380,
@@ -982,5 +1042,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T22:23:06.411Z"
+  "fetchedAt": "2026-12-11T22:28:06.945Z"
 }
