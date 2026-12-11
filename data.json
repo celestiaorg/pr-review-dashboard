@@ -185,6 +185,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T10:49:07Z"
+      },
+      {
+        "number": 8917,
+        "title": "feat!: [high] integrate consensus key rotation for v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8917",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T12:27:41Z"
+      },
+      {
+        "number": 8918,
+        "title": "feat!: [high] let governance enable ML-DSA-65 consensus keys from v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8918",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T12:27:43Z"
+      },
+      {
+        "number": 8919,
+        "title": "test(docker-e2e): [low] hand a validator over to an ML-DSA-65 standby node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8919",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T12:27:45Z"
       }
     ],
     "rach-id": [
@@ -267,6 +297,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
+      },
+      {
+        "number": 8917,
+        "title": "feat!: [high] integrate consensus key rotation for v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8917",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T12:27:40Z"
+      },
+      {
+        "number": 8918,
+        "title": "feat!: [high] let governance enable ML-DSA-65 consensus keys from v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8918",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T12:27:42Z"
+      },
+      {
+        "number": 8919,
+        "title": "test(docker-e2e): [low] hand a validator over to an ML-DSA-65 standby node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8919",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T12:27:44Z"
       },
       {
         "number": 8890,
@@ -401,6 +461,36 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
+      },
+      {
+        "number": 8917,
+        "title": "feat!: [high] integrate consensus key rotation for v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8917",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-11T12:27:39Z"
+      },
+      {
+        "number": 8918,
+        "title": "feat!: [high] let governance enable ML-DSA-65 consensus keys from v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8918",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-11T12:27:41Z"
+      },
+      {
+        "number": 8919,
+        "title": "test(docker-e2e): [low] hand a validator over to an ML-DSA-65 standby node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8919",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-11T12:27:43Z"
       }
     ],
     "vgonkivs": [
@@ -782,5 +872,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T12:27:12.141Z"
+  "fetchedAt": "2026-12-11T12:32:11.920Z"
 }
