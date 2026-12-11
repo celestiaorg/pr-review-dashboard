@@ -483,16 +483,6 @@
     ],
     "rootulp": [
       {
-        "number": 8893,
-        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T20:46:31Z"
-      },
-      {
         "number": 3880,
         "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
@@ -932,5 +922,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T16:47:16.073Z"
+  "fetchedAt": "2026-12-11T16:52:16.103Z"
 }
