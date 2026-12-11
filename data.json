@@ -123,16 +123,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T22:25:35Z"
-      },
-      {
-        "number": 8943,
-        "title": "test: [low] add a docker e2e test for a validator behind celestiaorg/kms",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8943",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T23:11:25Z"
       }
     ],
     "ninabarbakadze": [
@@ -315,16 +305,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T22:25:34Z"
-      },
-      {
-        "number": 8943,
-        "title": "test: [low] add a docker e2e test for a validator behind celestiaorg/kms",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8943",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T23:11:24Z"
       }
     ],
     "rach-id": [
@@ -487,16 +467,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T22:25:34Z"
-      },
-      {
-        "number": 8943,
-        "title": "test: [low] add a docker e2e test for a validator behind celestiaorg/kms",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8943",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T23:11:23Z"
       },
       {
         "number": 8890,
@@ -1042,5 +1012,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T23:43:07.899Z"
+  "fetchedAt": "2026-12-11T23:48:08.000Z"
 }
