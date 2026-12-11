@@ -205,16 +205,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T00:19:03Z"
-      },
-      {
-        "number": 1207,
-        "title": "fix(node)!: [high] point Mocha at mocha-5 and its bootstrappers",
-        "url": "https://github.com/celestiaorg/lumina/pull/1207",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:20:14Z"
       }
     ],
     "rach-id": [
@@ -802,5 +792,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T08:11:45.182Z"
+  "fetchedAt": "2026-12-11T08:16:44.229Z"
 }
