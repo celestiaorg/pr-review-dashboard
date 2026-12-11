@@ -93,6 +93,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
+      },
+      {
+        "number": 333,
+        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T20:29:18Z"
+      },
+      {
+        "number": 8939,
+        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T20:30:06Z"
       }
     ],
     "ninabarbakadze": [
@@ -245,6 +265,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T19:17:21Z"
+      },
+      {
+        "number": 333,
+        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T20:29:28Z"
+      },
+      {
+        "number": 8939,
+        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T20:30:05Z"
       }
     ],
     "rach-id": [
@@ -377,6 +417,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T16:07:01Z"
+      },
+      {
+        "number": 333,
+        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T20:29:28Z"
+      },
+      {
+        "number": 8939,
+        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T20:30:04Z"
       },
       {
         "number": 8890,
@@ -922,5 +982,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T20:27:43.841Z"
+  "fetchedAt": "2026-12-11T20:32:43.947Z"
 }
