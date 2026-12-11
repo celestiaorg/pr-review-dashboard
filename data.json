@@ -381,6 +381,16 @@
     ],
     "renaynay": [
       {
+        "number": 5464,
+        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T17:07:41Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -513,6 +523,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-10T11:11:05Z"
+      },
+      {
+        "number": 5464,
+        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T17:07:49Z"
       },
       {
         "number": 66,
@@ -668,6 +688,16 @@
         "requestedAt": "2026-12-11T10:49:06Z"
       },
       {
+        "number": 5464,
+        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T17:07:41Z"
+      },
+      {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
@@ -798,15 +828,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 5464,
-      "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
-      "repo": "celestia-node",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-11T17:07:34Z"
-    },
-    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -881,5 +902,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T17:07:41.060Z"
+  "fetchedAt": "2026-12-11T17:12:41.360Z"
 }
