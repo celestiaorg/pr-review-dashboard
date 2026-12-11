@@ -115,16 +115,6 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 8934,
-        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T23:12:52Z"
-      },
-      {
         "number": 317,
         "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
@@ -133,16 +123,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T00:19:01Z"
-      },
-      {
-        "number": 8937,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T00:32:50Z"
       }
     ],
     "ninabarbakadze": [
@@ -217,16 +197,6 @@
         "requestedAt": "2026-12-10T14:33:38Z"
       },
       {
-        "number": 8934,
-        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T23:12:51Z"
-      },
-      {
         "number": 317,
         "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
@@ -245,16 +215,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T00:20:14Z"
-      },
-      {
-        "number": 8937,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:32:49Z"
       }
     ],
     "rach-id": [
@@ -339,16 +299,6 @@
         "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
-        "number": 8934,
-        "title": "test(e2e): [low] log consensus round state when TestRollback waits time out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8934",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T23:12:50Z"
-      },
-      {
         "number": 317,
         "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
@@ -357,16 +307,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T00:19:02Z"
-      },
-      {
-        "number": 8937,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T00:32:48Z"
       },
       {
         "number": 8890,
@@ -682,5 +622,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T01:06:18.518Z"
+  "fetchedAt": "2026-12-11T01:11:21.785Z"
 }
