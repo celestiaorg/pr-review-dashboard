@@ -133,6 +133,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T23:13:28Z"
+      },
+      {
+        "number": 317,
+        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T00:19:01Z"
+      },
+      {
+        "number": 8936,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T00:19:36Z"
       }
     ],
     "ninabarbakadze": [
@@ -225,6 +245,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T23:13:27Z"
+      },
+      {
+        "number": 317,
+        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T00:19:03Z"
+      },
+      {
+        "number": 8936,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T00:19:35Z"
+      },
+      {
+        "number": 1207,
+        "title": "fix(node)!: [high] point Mocha at mocha-5 and its bootstrappers",
+        "url": "https://github.com/celestiaorg/lumina/pull/1207",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T00:20:14Z"
       }
     ],
     "rach-id": [
@@ -327,6 +377,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T23:13:25Z"
+      },
+      {
+        "number": 317,
+        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T00:19:02Z"
+      },
+      {
+        "number": 8936,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T00:19:34Z"
       },
       {
         "number": 8890,
@@ -642,5 +712,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T00:15:52.983Z"
+  "fetchedAt": "2026-12-11T00:20:51.896Z"
 }
