@@ -153,6 +153,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T00:19:36Z"
+      },
+      {
+        "number": 8931,
+        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T00:21:45Z"
+      },
+      {
+        "number": 3924,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T00:21:41Z"
       }
     ],
     "ninabarbakadze": [
@@ -275,6 +295,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T00:20:14Z"
+      },
+      {
+        "number": 8931,
+        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T00:21:44Z"
+      },
+      {
+        "number": 3924,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T00:21:40Z"
       }
     ],
     "rach-id": [
@@ -397,6 +437,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T00:19:34Z"
+      },
+      {
+        "number": 8931,
+        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T00:21:43Z"
+      },
+      {
+        "number": 3924,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T00:21:39Z"
       },
       {
         "number": 8890,
@@ -712,5 +772,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T00:20:51.896Z"
+  "fetchedAt": "2026-12-11T00:25:51.733Z"
 }
