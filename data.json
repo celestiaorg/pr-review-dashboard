@@ -145,16 +145,6 @@
         "requestedAt": "2026-12-11T00:19:01Z"
       },
       {
-        "number": 8931,
-        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T00:21:45Z"
-      },
-      {
         "number": 8937,
         "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
@@ -277,16 +267,6 @@
         "requestedAt": "2026-12-11T00:20:14Z"
       },
       {
-        "number": 8931,
-        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:21:44Z"
-      },
-      {
         "number": 8937,
         "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
@@ -407,16 +387,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T00:19:02Z"
-      },
-      {
-        "number": 8931,
-        "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T00:21:43Z"
       },
       {
         "number": 8937,
@@ -752,5 +722,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T00:41:17.854Z"
+  "fetchedAt": "2026-12-11T00:46:17.414Z"
 }
