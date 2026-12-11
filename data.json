@@ -145,16 +145,6 @@
         "requestedAt": "2026-12-11T00:19:01Z"
       },
       {
-        "number": 8936,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T00:19:36Z"
-      },
-      {
         "number": 8931,
         "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
@@ -163,16 +153,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T00:21:45Z"
-      },
-      {
-        "number": 3924,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T00:21:41Z"
       }
     ],
     "ninabarbakadze": [
@@ -277,16 +257,6 @@
         "requestedAt": "2026-12-11T00:19:03Z"
       },
       {
-        "number": 8936,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:19:35Z"
-      },
-      {
         "number": 1207,
         "title": "fix(node)!: [high] point Mocha at mocha-5 and its bootstrappers",
         "url": "https://github.com/celestiaorg/lumina/pull/1207",
@@ -305,16 +275,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T00:21:44Z"
-      },
-      {
-        "number": 3924,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:21:40Z"
       }
     ],
     "rach-id": [
@@ -429,16 +389,6 @@
         "requestedAt": "2026-12-11T00:19:02Z"
       },
       {
-        "number": 8936,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8936",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T00:19:34Z"
-      },
-      {
         "number": 8931,
         "title": "test(x/signal): [low] note that the stale-signal gas test measures only signal store gas",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8931",
@@ -447,16 +397,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T00:21:43Z"
-      },
-      {
-        "number": 3924,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3924",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T00:21:39Z"
       },
       {
         "number": 8890,
@@ -772,5 +712,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T00:25:51.733Z"
+  "fetchedAt": "2026-12-11T00:30:52.018Z"
 }
