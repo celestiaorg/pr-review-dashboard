@@ -103,16 +103,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T20:29:18Z"
-      },
-      {
-        "number": 8939,
-        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T20:30:06Z"
       }
     ],
     "ninabarbakadze": [
@@ -275,16 +265,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T20:29:28Z"
-      },
-      {
-        "number": 8939,
-        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T20:30:05Z"
       }
     ],
     "rach-id": [
@@ -427,16 +407,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T20:29:28Z"
-      },
-      {
-        "number": 8939,
-        "title": "docs(adr): [low] update ADR-035 after cosmos-sdk#317 merged",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8939",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T20:30:04Z"
       },
       {
         "number": 8890,
@@ -982,5 +952,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T20:42:44.545Z"
+  "fetchedAt": "2026-12-11T20:47:44.683Z"
 }
