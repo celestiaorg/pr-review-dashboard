@@ -215,6 +215,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T12:27:45Z"
+      },
+      {
+        "number": 8938,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T15:15:10Z"
       }
     ],
     "rach-id": [
@@ -327,6 +337,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T12:27:44Z"
+      },
+      {
+        "number": 8938,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T15:15:09Z"
       },
       {
         "number": 8890,
@@ -491,6 +511,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-11T12:27:43Z"
+      },
+      {
+        "number": 8938,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-11T15:15:08Z"
       }
     ],
     "vgonkivs": [
@@ -872,5 +902,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T15:12:14.573Z"
+  "fetchedAt": "2026-12-11T15:17:14.412Z"
 }
