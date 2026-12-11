@@ -225,6 +225,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T15:15:10Z"
+      },
+      {
+        "number": 330,
+        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T16:07:03Z"
       }
     ],
     "rach-id": [
@@ -347,6 +357,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T15:15:09Z"
+      },
+      {
+        "number": 330,
+        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T16:07:01Z"
       },
       {
         "number": 8890,
@@ -521,6 +541,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-11T15:15:08Z"
+      },
+      {
+        "number": 330,
+        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
+        "repo": "cosmos-sdk",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-11T16:07:02Z"
       }
     ],
     "vgonkivs": [
@@ -902,5 +932,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T16:02:15.150Z"
+  "fetchedAt": "2026-12-11T16:07:14.909Z"
 }
