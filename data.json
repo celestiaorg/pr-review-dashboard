@@ -331,6 +331,66 @@
         "requestedAt": "2026-12-09T00:54:36Z"
       },
       {
+        "number": 461,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/461",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:34Z"
+      },
+      {
+        "number": 462,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/462",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:38Z"
+      },
+      {
+        "number": 463,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/463",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:41Z"
+      },
+      {
+        "number": 464,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/464",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:50Z"
+      },
+      {
+        "number": 466,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/trace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/466",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:53Z"
+      },
+      {
+        "number": 465,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/465",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-11T04:03:56Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -435,6 +495,66 @@
         "requestedAt": "2026-12-09T00:54:41Z"
       },
       {
+        "number": 461,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/461",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:33Z"
+      },
+      {
+        "number": 462,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/462",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:37Z"
+      },
+      {
+        "number": 463,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/463",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:40Z"
+      },
+      {
+        "number": 464,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/464",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:49Z"
+      },
+      {
+        "number": 466,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/trace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/466",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:52Z"
+      },
+      {
+        "number": 465,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/465",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-11T04:03:55Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -496,6 +616,66 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-09T00:54:39Z"
+      },
+      {
+        "number": 461,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/461",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:32Z"
+      },
+      {
+        "number": 462,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/462",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:36Z"
+      },
+      {
+        "number": 463,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/463",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:39Z"
+      },
+      {
+        "number": 464,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk/metric from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/464",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:48Z"
+      },
+      {
+        "number": 466,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel/trace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/466",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:51Z"
+      },
+      {
+        "number": 465,
+        "title": "chore(deps): [high] bump go.opentelemetry.io/otel from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/465",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T04:03:54Z"
       },
       {
         "number": 5437,
@@ -622,5 +802,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T04:01:21.161Z"
+  "fetchedAt": "2026-12-11T04:06:21.309Z"
 }
