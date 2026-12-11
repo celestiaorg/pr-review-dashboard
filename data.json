@@ -491,26 +491,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
-        "number": 8938,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-11T15:15:08Z"
-      },
-      {
-        "number": 330,
-        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-11T16:07:02Z"
       }
     ],
     "vgonkivs": [
@@ -818,6 +798,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 5464,
+      "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
+      "repo": "celestia-node",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-11T17:07:34Z"
+    },
+    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -892,5 +881,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T17:02:40.957Z"
+  "fetchedAt": "2026-12-11T17:07:41.060Z"
 }
