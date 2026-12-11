@@ -125,16 +125,6 @@
         "requestedAt": "2026-12-10T23:12:52Z"
       },
       {
-        "number": 8935,
-        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T23:13:28Z"
-      },
-      {
         "number": 317,
         "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
@@ -235,16 +225,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T23:12:51Z"
-      },
-      {
-        "number": 8935,
-        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T23:13:27Z"
       },
       {
         "number": 317,
@@ -369,16 +349,6 @@
         "requestedAt": "2026-12-10T23:12:50Z"
       },
       {
-        "number": 8935,
-        "title": "ci: [low] cap govulncheck memory so the runner is not killed",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8935",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T23:13:25Z"
-      },
-      {
         "number": 317,
         "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
@@ -471,16 +441,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
-        "number": 8937,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/pebble-rebuild",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8937",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-11T00:32:47Z"
       }
     ],
     "vgonkivs": [
@@ -722,5 +682,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T00:51:18.366Z"
+  "fetchedAt": "2026-12-11T00:56:18.388Z"
 }
