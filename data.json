@@ -93,16 +93,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 317,
-        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T00:19:01Z"
       }
     ],
     "ninabarbakadze": [
@@ -177,14 +167,24 @@
         "requestedAt": "2026-12-10T14:33:38Z"
       },
       {
-        "number": 317,
-        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
+        "number": 1195,
+        "title": "feat(types): [high] add proof of all sequences of a namespace revealing only their first shares",
+        "url": "https://github.com/celestiaorg/lumina/pull/1195",
+        "repo": "lumina",
+        "author": "citizen-stig",
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T00:19:03Z"
+        "requestedAt": "2026-12-11T10:49:05Z"
+      },
+      {
+        "number": 1199,
+        "title": "fix(types): [high] don't panic in NamespaceData::verify on an oversized DAH",
+        "url": "https://github.com/celestiaorg/lumina/pull/1199",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T10:49:07Z"
       }
     ],
     "rach-id": [
@@ -267,16 +267,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:33:36Z"
-      },
-      {
-        "number": 317,
-        "title": "feat(x/auth)!: [high] add ML-DSA-65 keys and hybrid accounts from SDK v0.55",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/317",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T00:19:02Z"
       },
       {
         "number": 8890,
@@ -568,6 +558,26 @@
     "theodorebugnet": [],
     "walldiss": [
       {
+        "number": 1195,
+        "title": "feat(types): [high] add proof of all sequences of a namespace revealing only their first shares",
+        "url": "https://github.com/celestiaorg/lumina/pull/1195",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T10:49:04Z"
+      },
+      {
+        "number": 1199,
+        "title": "fix(types): [high] don't panic in NamespaceData::verify on an oversized DAH",
+        "url": "https://github.com/celestiaorg/lumina/pull/1199",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T10:49:06Z"
+      },
+      {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
@@ -772,5 +782,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T10:46:45.857Z"
+  "fetchedAt": "2026-12-11T10:51:47.107Z"
 }
