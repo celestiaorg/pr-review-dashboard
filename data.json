@@ -93,6 +93,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
+      },
+      {
+        "number": 3926,
+        "title": "test(consensus): [low] wait ensureVoteTimeout in ensureVoteMatch",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3926",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-11T19:14:08Z"
       }
     ],
     "ninabarbakadze": [
@@ -235,6 +245,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T16:07:03Z"
+      },
+      {
+        "number": 3926,
+        "title": "test(consensus): [low] wait ensureVoteTimeout in ensureVoteMatch",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3926",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T19:14:07Z"
+      },
+      {
+        "number": 1210,
+        "title": "feat(node): [high] dial AutoTLS Secure WebSocket addresses of bootnodes",
+        "url": "https://github.com/celestiaorg/lumina/pull/1210",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-11T19:17:21Z"
       }
     ],
     "rach-id": [
@@ -367,6 +397,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T16:07:01Z"
+      },
+      {
+        "number": 3926,
+        "title": "test(consensus): [low] wait ensureVoteTimeout in ensureVoteMatch",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3926",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-11T19:14:06Z"
       },
       {
         "number": 8890,
@@ -698,6 +738,16 @@
         "requestedAt": "2026-12-11T17:07:41Z"
       },
       {
+        "number": 1210,
+        "title": "feat(node): [high] dial AutoTLS Secure WebSocket addresses of bootnodes",
+        "url": "https://github.com/celestiaorg/lumina/pull/1210",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-11T19:17:20Z"
+      },
+      {
         "number": 55,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
@@ -902,5 +952,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-11T19:12:42.685Z"
+  "fetchedAt": "2026-12-11T19:17:43.365Z"
 }
