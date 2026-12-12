@@ -133,16 +133,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-12T00:00:14Z"
-      },
-      {
-        "number": 8945,
-        "title": "test: [low] add tmkms docker e2e test",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8945",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-12T00:02:24Z"
       }
     ],
     "ninabarbakadze": [
@@ -335,16 +325,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-12T00:00:13Z"
-      },
-      {
-        "number": 8945,
-        "title": "test: [low] add tmkms docker e2e test",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8945",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-12T00:02:23Z"
       }
     ],
     "rach-id": [
@@ -517,16 +497,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-12T00:00:12Z"
-      },
-      {
-        "number": 8945,
-        "title": "test: [low] add tmkms docker e2e test",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8945",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-12T00:02:22Z"
       },
       {
         "number": 8890,
@@ -1072,5 +1042,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-12T00:13:08.523Z"
+  "fetchedAt": "2026-12-12T00:18:08.800Z"
 }
