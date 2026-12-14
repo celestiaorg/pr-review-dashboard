@@ -153,6 +153,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-12T19:41:25Z"
+      },
+      {
+        "number": 335,
+        "title": "fix(x/auth)!: [high] bound multisig nesting depth",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/335",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T05:54:58Z"
+      },
+      {
+        "number": 336,
+        "title": "fix(x/slashing)!: [high] reject validators on tombstoned consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/336",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T05:57:31Z"
       }
     ],
     "ninabarbakadze": [
@@ -355,6 +375,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-12T19:41:24Z"
+      },
+      {
+        "number": 335,
+        "title": "fix(x/auth)!: [high] bound multisig nesting depth",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/335",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T05:54:58Z"
+      },
+      {
+        "number": 336,
+        "title": "fix(x/slashing)!: [high] reject validators on tombstoned consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/336",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T05:57:30Z"
       }
     ],
     "rach-id": [
@@ -537,6 +577,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-12T19:41:23Z"
+      },
+      {
+        "number": 335,
+        "title": "fix(x/auth)!: [high] bound multisig nesting depth",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/335",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T05:54:57Z"
+      },
+      {
+        "number": 336,
+        "title": "fix(x/slashing)!: [high] reject validators on tombstoned consensus keys",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/336",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T05:57:29Z"
       },
       {
         "number": 8890,
@@ -1082,5 +1142,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T05:52:38.799Z"
+  "fetchedAt": "2026-12-14T05:57:38.702Z"
 }
