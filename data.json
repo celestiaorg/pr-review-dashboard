@@ -86,7 +86,7 @@
       },
       {
         "number": 8925,
-        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
         "repo": "celestia-app",
         "author": "walldiss",
@@ -113,6 +113,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T14:34:21Z"
+      },
+      {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T16:24:26Z"
       },
       {
         "number": 8950,
@@ -178,7 +188,7 @@
       },
       {
         "number": 8925,
-        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
         "repo": "celestia-app",
         "author": "walldiss",
@@ -287,6 +297,16 @@
         "requestedAt": "2026-12-14T14:34:20Z"
       },
       {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T16:24:25Z"
+      },
+      {
         "number": 8950,
         "title": "chore(deps): [high] bump the go-deps group with 23 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8950",
@@ -360,7 +380,7 @@
       },
       {
         "number": 8925,
-        "title": "chore(fibre): [low] build target and README for fibre-readiness",
+        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
         "repo": "celestia-app",
         "author": "walldiss",
@@ -437,6 +457,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T14:34:19Z"
+      },
+      {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T16:24:24Z"
       },
       {
         "number": 8950,
@@ -681,6 +711,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T16:17:51Z"
+      },
+      {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-14T16:24:23Z"
       },
       {
         "number": 8950,
@@ -1240,5 +1280,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T16:19:32.016Z"
+  "fetchedAt": "2026-12-14T16:24:31.726Z"
 }
