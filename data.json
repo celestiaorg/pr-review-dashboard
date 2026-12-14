@@ -205,16 +205,6 @@
         "requestedAt": "2026-12-14T06:00:54Z"
       },
       {
-        "number": 8947,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T06:26:06Z"
-      },
-      {
         "number": 23,
         "title": "fix(ism)!: [high] charge gas per signature recovery in aggregate",
         "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/23",
@@ -1550,5 +1540,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T12:29:06.077Z"
+  "fetchedAt": "2026-12-14T12:34:06.771Z"
 }
