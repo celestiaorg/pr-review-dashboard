@@ -165,16 +165,6 @@
         "requestedAt": "2026-12-14T05:57:31Z"
       },
       {
-        "number": 337,
-        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T05:59:35Z"
-      },
-      {
         "number": 338,
         "title": "fix(x/distribution)!: [high] limit validator rewards pool deposits to the bond denom",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/338",
@@ -185,16 +175,6 @@
         "requestedAt": "2026-12-14T06:00:08Z"
       },
       {
-        "number": 339,
-        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/339",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T06:00:54Z"
-      },
-      {
         "number": 23,
         "title": "fix(ism)!: [high] charge gas per signature recovery in aggregate",
         "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/23",
@@ -203,26 +183,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T12:02:24Z"
-      },
-      {
-        "number": 8948,
-        "title": "chore(deps): [medium] bump github.com/ethereum/go-ethereum from 1.17.10 to 1.17.11 in /test/docker-e2e in the go-deps-docker-e2e group",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8948",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T09:47:37Z"
-      },
-      {
-        "number": 8949,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T09:48:57Z"
       },
       {
         "number": 8950,
@@ -435,16 +395,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T05:57:30Z"
-      },
-      {
-        "number": 337,
-        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T05:59:34Z"
       },
       {
         "number": 338,
@@ -687,16 +637,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T05:57:29Z"
-      },
-      {
-        "number": 337,
-        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T05:59:33Z"
       },
       {
         "number": 338,
@@ -1530,5 +1470,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T12:49:06.620Z"
+  "fetchedAt": "2026-12-14T12:54:07.483Z"
 }
