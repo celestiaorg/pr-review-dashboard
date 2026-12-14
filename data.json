@@ -380,6 +380,16 @@
         "requestedAt": "2026-12-14T16:24:24Z"
       },
       {
+        "number": 8946,
+        "title": "fix!: [high] keep fibre settlement independent of other txs in a block",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8946",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T19:35:08Z"
+      },
+      {
         "number": 3927,
         "title": "fix(light/store/db): [high] close iterator before writing the prune batch",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3927",
@@ -1169,5 +1179,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T22:23:05.096Z"
+  "fetchedAt": "2026-12-14T22:28:05.366Z"
 }
