@@ -105,14 +105,14 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 8941,
-        "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
+        "number": 8952,
+        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
         "repo": "celestia-app",
-        "author": "rootulp",
+        "author": "jonas089",
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T22:25:35Z"
+        "requestedAt": "2026-12-14T14:34:21Z"
       },
       {
         "number": 8950,
@@ -297,6 +297,16 @@
         "requestedAt": "2026-12-14T06:26:05Z"
       },
       {
+        "number": 8952,
+        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
+        "repo": "celestia-app",
+        "author": "jonas089",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T14:34:20Z"
+      },
+      {
         "number": 8950,
         "title": "chore(deps): [high] bump the go-deps group with 23 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8950",
@@ -467,6 +477,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T06:26:05Z"
+      },
+      {
+        "number": 8952,
+        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
+        "repo": "celestia-app",
+        "author": "jonas089",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T14:34:19Z"
       },
       {
         "number": 8950,
@@ -671,6 +691,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
+      },
+      {
+        "number": 8952,
+        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
+        "repo": "celestia-app",
+        "author": "jonas089",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-14T14:34:18Z"
       },
       {
         "number": 8950,
@@ -1128,15 +1158,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 8952,
-      "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
-      "repo": "celestia-app",
-      "author": "jonas089",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-14T14:34:06Z"
-    },
-    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -1229,5 +1250,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T14:34:08.544Z"
+  "fetchedAt": "2026-12-14T14:39:08.839Z"
 }
