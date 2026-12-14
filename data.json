@@ -215,6 +215,16 @@
         "requestedAt": "2026-12-14T06:26:06Z"
       },
       {
+        "number": 23,
+        "title": "fix(ism)!: [high] charge gas per signature recovery in aggregate",
+        "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/23",
+        "repo": "hyperlane-cosmos",
+        "author": "jonas089",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T12:02:24Z"
+      },
+      {
         "number": 8948,
         "title": "chore(deps): [medium] bump github.com/ethereum/go-ethereum from 1.17.10 to 1.17.11 in /test/docker-e2e in the go-deps-docker-e2e group",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8948",
@@ -1510,5 +1520,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T11:59:05.263Z"
+  "fetchedAt": "2026-12-14T12:04:06.385Z"
 }
