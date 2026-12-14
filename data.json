@@ -1132,7 +1132,7 @@
   "unassigned": [
     {
       "number": 2,
-      "title": "feat: add static aggregation hook implementation for cosmosnative",
+      "title": "feat(hooks): [high] add static aggregation hook implementation for cosmosnative",
       "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/2",
       "repo": "hyperlane-cosmos",
       "author": "damiannolan",
@@ -1141,7 +1141,7 @@
     },
     {
       "number": 3,
-      "title": "feat: add rate limited hook implementation for cosmosnative",
+      "title": "feat(hooks): [high] add rate limited hook implementation for cosmosnative",
       "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/3",
       "repo": "hyperlane-cosmos",
       "author": "damiannolan",
@@ -1150,7 +1150,7 @@
     },
     {
       "number": 4,
-      "title": "feat: add pausable hook implementation for cosmosnative",
+      "title": "feat(hooks): [high] add pausable hook implementation for cosmosnative",
       "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/4",
       "repo": "hyperlane-cosmos",
       "author": "damiannolan",
@@ -1250,5 +1250,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T15:49:33.135Z"
+  "fetchedAt": "2026-12-14T15:54:31.189Z"
 }
