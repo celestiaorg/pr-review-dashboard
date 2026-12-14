@@ -367,16 +367,6 @@
         "requestedAt": "2026-12-11T12:27:45Z"
       },
       {
-        "number": 330,
-        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T16:07:03Z"
-      },
-      {
         "number": 1210,
         "title": "feat(node): [high] dial AutoTLS Secure WebSocket addresses of bootnodes",
         "url": "https://github.com/celestiaorg/lumina/pull/1210",
@@ -637,16 +627,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T12:27:44Z"
-      },
-      {
-        "number": 330,
-        "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
-        "repo": "cosmos-sdk",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T16:07:01Z"
       },
       {
         "number": 333,
@@ -1362,5 +1342,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T10:44:05.147Z"
+  "fetchedAt": "2026-12-14T10:49:04.412Z"
 }
