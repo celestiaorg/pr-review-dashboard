@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-13T01:03:28Z"
       },
       {
-        "number": 615,
-        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /scripts/peers/verifypeer",
-        "url": "https://github.com/celestiaorg/networks/pull/615",
-        "repo": "networks",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-13T01:48:19Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -62,18 +52,7 @@
         "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
-    "pippokr": [
-      {
-        "number": 615,
-        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /scripts/peers/verifypeer",
-        "url": "https://github.com/celestiaorg/networks/pull/615",
-        "repo": "networks",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-13T01:48:20Z"
-      }
-    ],
+    "pippokr": [],
     "damiannolan": [
       {
         "number": 8922,
@@ -692,16 +671,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
-        "number": 615,
-        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /scripts/peers/verifypeer",
-        "url": "https://github.com/celestiaorg/networks/pull/615",
-        "repo": "networks",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-13T01:48:20Z"
       }
     ],
     "vgonkivs": [
@@ -1113,5 +1082,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T05:47:38.620Z"
+  "fetchedAt": "2026-12-14T05:52:38.799Z"
 }
