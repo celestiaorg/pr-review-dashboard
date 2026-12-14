@@ -861,6 +861,16 @@
         "requestedAt": "2026-12-11T04:03:56Z"
       },
       {
+        "number": 5465,
+        "title": "chore(deps): [medium] bump alpine from 3.24.4 to 3.25.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5465",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-14T11:02:46Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -1055,6 +1065,16 @@
         "requestedAt": "2026-12-11T04:03:55Z"
       },
       {
+        "number": 5465,
+        "title": "chore(deps): [medium] bump alpine from 3.24.4 to 3.25.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5465",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-14T11:02:44Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -1218,6 +1238,16 @@
         "requestedAt": "2026-12-11T04:03:54Z"
       },
       {
+        "number": 5465,
+        "title": "chore(deps): [medium] bump alpine from 3.24.4 to 3.25.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5465",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-14T11:02:45Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -1342,5 +1372,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T10:59:04.654Z"
+  "fetchedAt": "2026-12-14T11:04:05.138Z"
 }
