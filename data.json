@@ -145,16 +145,6 @@
         "requestedAt": "2026-12-12T00:00:14Z"
       },
       {
-        "number": 8944,
-        "title": "feat!: [high] remove x/zkism from the v13 state machine",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8944",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-12T19:41:25Z"
-      },
-      {
         "number": 335,
         "title": "fix(x/auth)!: [high] bound multisig nesting depth",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/335",
@@ -1540,5 +1530,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T12:34:06.771Z"
+  "fetchedAt": "2026-12-14T12:39:06.140Z"
 }
