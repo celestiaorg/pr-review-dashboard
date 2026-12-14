@@ -174,16 +174,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T19:57:55Z"
-      },
-      {
-        "number": 3928,
-        "title": "test(e2e): [low] pick duplicate vote heights from the latest chain height",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3928",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T21:59:08Z"
       }
     ],
     "ninabarbakadze": [
@@ -306,16 +296,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T19:57:54Z"
-      },
-      {
-        "number": 3928,
-        "title": "test(e2e): [low] pick duplicate vote heights from the latest chain height",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3928",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T21:59:07Z"
       }
     ],
     "rach-id": [
@@ -408,16 +388,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:57:53Z"
-      },
-      {
-        "number": 3928,
-        "title": "test(e2e): [low] pick duplicate vote heights from the latest chain height",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3928",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T21:59:06Z"
       },
       {
         "number": 8890,
@@ -1199,5 +1169,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T22:03:05.161Z"
+  "fetchedAt": "2026-12-14T22:08:05.094Z"
 }
