@@ -367,16 +367,6 @@
         "requestedAt": "2026-12-11T12:27:45Z"
       },
       {
-        "number": 8938,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T15:15:10Z"
-      },
-      {
         "number": 330,
         "title": "fix(x/staking)!: [high] reschedule pending key rotations from the restarted chain's initial height",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/330",
@@ -647,16 +637,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T12:27:44Z"
-      },
-      {
-        "number": 8938,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8938",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T15:15:09Z"
       },
       {
         "number": 330,
@@ -1382,5 +1362,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T10:39:04.366Z"
+  "fetchedAt": "2026-12-14T10:44:05.147Z"
 }
