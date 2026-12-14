@@ -203,6 +203,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T06:00:54Z"
+      },
+      {
+        "number": 8947,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T06:26:06Z"
       }
     ],
     "ninabarbakadze": [
@@ -455,6 +465,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T06:00:53Z"
+      },
+      {
+        "number": 8947,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T06:26:05Z"
       }
     ],
     "rach-id": [
@@ -687,6 +707,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T06:00:52Z"
+      },
+      {
+        "number": 8947,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T06:26:05Z"
       },
       {
         "number": 8890,
@@ -1232,5 +1262,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T06:22:39.435Z"
+  "fetchedAt": "2026-12-14T06:27:39.456Z"
 }
