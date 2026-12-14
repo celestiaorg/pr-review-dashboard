@@ -223,6 +223,16 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T09:47:37Z"
+      },
+      {
+        "number": 8949,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T09:48:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -495,6 +505,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T09:47:36Z"
+      },
+      {
+        "number": 8949,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T09:48:57Z"
       }
     ],
     "rach-id": [
@@ -749,6 +769,16 @@
         "requestedAt": "2026-12-14T09:47:35Z"
       },
       {
+        "number": 8949,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T09:48:56Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -891,6 +921,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T09:47:34Z"
+      },
+      {
+        "number": 8949,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-14T09:48:55Z"
       }
     ],
     "vgonkivs": [
@@ -1302,5 +1342,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T09:47:42.275Z"
+  "fetchedAt": "2026-12-14T09:52:41.779Z"
 }
