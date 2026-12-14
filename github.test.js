@@ -417,6 +417,9 @@ describe("dismissed reviews", () => {
 });
 
 describe("commits after approval", () => {
+  // GitHub keeps counting an approval after new commits unless the repo
+  // dismisses stale approvals, which shows up as a dismissal. So new commits
+  // alone do not put the PR back in the approver's queue.
   const config = {
     org: "celestiaorg", repos: ["celestia-app"],
     teamMembers: [{ name: "Rootul", github: "rootulp" }],
@@ -437,131 +440,40 @@ describe("commits after approval", () => {
     };
   }
 
-  test("restores a PR after commits follow an approval without an explicit request", async () => {
+  test("an approval still counts after new commits, so the PR stays off the queue", async () => {
     fetch.mockResolvedValueOnce(graphqlOk([pr()]));
-    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([
-      expect.objectContaining({ number: 10, requestedAt: pushedAt }),
-    ]);
-    const query = JSON.parse(fetch.mock.calls[0][1].body).query;
-    expect(query).toContain("headRefOid");
-    expect(query).toContain("commit { oid }");
-    expect(query).toContain("history: commits(last: 100)");
-  });
-
-  test.each(["APPROVED", "CHANGES_REQUESTED", "COMMENTED"])(
-    "a later %s review clears the entry", async (state) => {
-      fetch.mockResolvedValueOnce(graphqlOk([pr([
-        approval, { ...approval, state, submittedAt: "2026-04-13T11:00:00Z", commit: { oid: "new-head" } },
-      ])]));
-      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
-    }
-  );
-
-  test("does not add an approval of the current head, even with a future commit date", async () => {
-    fetch.mockResolvedValueOnce(graphqlOk([pr([{ ...approval, commit: { oid: "new-head" } }])]));
     expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
   });
 
-  test("a comment before the new commits does not satisfy the need to review them", async () => {
+  test("an approval followed by a comment still counts after new commits", async () => {
     fetch.mockResolvedValueOnce(graphqlOk([pr([
       approval, { ...approval, state: "COMMENTED", submittedAt: "2026-04-13T09:30:00Z" },
     ])]));
-    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(pushedAt);
-  });
-
-  test("detects a newly pushed head even with an old commit date and no push date", async () => {
-    fetch.mockResolvedValueOnce(graphqlOk([pr([approval], {
-      commits: { nodes: [{ commit: { oid: "new-head", committedDate: "2026-04-12T10:00:00Z", pushedDate: null } }] },
-    })]));
-    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(approvedAt);
-  });
-
-  test("ignores an approval of a commit outside the PR when the head predates the approval", async () => {
-    // GitHub can point a review at a commit the PR never contained, e.g. one it
-    // made when auto-merge was enabled. The head did not change after approval.
-    fetch.mockResolvedValueOnce(graphqlOk([pr([{ ...approval, commit: { oid: "not-in-pr" } }], {
-      commits: { nodes: [{ commit: { oid: "new-head", committedDate: "2026-04-12T10:00:00Z", pushedDate: null } }] },
-    })]));
     expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
   });
 
-  test("restores an approval of a commit outside the PR when the head is newer than the approval", async () => {
-    fetch.mockResolvedValueOnce(graphqlOk([pr([{ ...approval, commit: { oid: "force-pushed-away" } }])]));
-    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp[0].requestedAt).toBe(pushedAt);
-  });
-
-  describe("merge commits", () => {
-    // Merging the base branch into the PR (common in stacked PRs) adds no
-    // author work, so it should not ask the approver to review again.
-    const merge = (oid, date) =>
-      ({ commit: { oid, committedDate: date, pushedDate: null, parents: { totalCount: 2 } } });
-    const authored = (oid, date) =>
-      ({ commit: { oid, committedDate: date, pushedDate: null, parents: { totalCount: 1 } } });
-    const authoredAt = "2026-04-13T10:30:00Z";
-    const mergedAt = "2026-04-13T11:00:00Z";
-
-    test("asks for history parent counts", async () => {
-      fetch.mockResolvedValueOnce(graphqlOk([pr()]));
-      await getPendingReviews(config, MOCK_TOKEN);
-      const query = JSON.parse(fetch.mock.calls[0][1].body).query;
-      expect(query).toMatch(/history: commits\(last: 100\)[\s\S]*parents \{ totalCount \}/);
-    });
-
-    test("ignores merge commits that follow an approval", async () => {
-      fetch.mockResolvedValueOnce(graphqlOk([pr([approval], {
-        commits: { nodes: [merge("new-head", mergedAt)] },
-        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), merge("base-merge", pushedAt), merge("new-head", mergedAt)] },
-      })]));
-      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
-    });
-
-    test("restores a PR when an authored commit follows the approval, timed from that commit", async () => {
-      fetch.mockResolvedValueOnce(graphqlOk([pr([approval], {
-        commits: { nodes: [merge("new-head", mergedAt)] },
-        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), authored("fix", authoredAt), merge("new-head", mergedAt)] },
-      })]));
-      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([
-        expect.objectContaining({ number: 10, requestedAt: authoredAt }),
-      ]);
-    });
-
-    test("a later comment on a commit followed only by merges clears the entry", async () => {
-      fetch.mockResolvedValueOnce(graphqlOk([pr([
-        approval,
-        { ...approval, state: "COMMENTED", submittedAt: "2026-04-13T10:45:00Z", commit: { oid: "fix" } },
-      ], {
-        commits: { nodes: [merge("new-head", "2026-04-13T10:40:00Z")] },
-        history: { nodes: [authored("original", "2026-04-13T08:00:00Z"), authored("fix", authoredAt), merge("new-head", "2026-04-13T10:40:00Z")] },
-      })]));
-      expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([]);
-    });
-  });
-
-  test("ignores unsubmitted drafts, other reviewers, non-approvals and draft PRs", async () => {
-    fetch.mockResolvedValueOnce(graphqlOk([
-      pr([approval, { ...approval, state: "PENDING", submittedAt: null }]),
-      pr([{ ...approval, author: { login: "external" } }]),
-      pr([{ ...approval, state: "COMMENTED" }]),
-      pr([{ ...approval, state: "CHANGES_REQUESTED" }]),
-      pr([approval], { isDraft: true }),
-    ]));
-    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toHaveLength(1);
-  });
-
-  test("combines new commits, dismissal and explicit requests into one queue entry", async () => {
+  test("a stale approval dismissed on push returns the PR, timed from the dismissal", async () => {
     const dismissed = { ...approval, state: "DISMISSED" };
+    fetch.mockResolvedValueOnce(graphqlOk([pr([dismissed, { review: dismissed, createdAt: pushedAt }])]));
+    expect((await getPendingReviews(config, MOCK_TOKEN)).rootulp).toEqual([
+      expect.objectContaining({ number: 10, requestedAt: pushedAt }),
+    ]);
+  });
+
+  test("an explicit re-request after new commits returns the PR, timed from the request", async () => {
     fetch.mockResolvedValueOnce(graphqlOk([pr([
-      dismissed, { review: dismissed, createdAt: pushedAt },
-      { requestedReviewer: approval.author, createdAt: approvedAt },
+      approval, { requestedReviewer: approval.author, createdAt: pushedAt },
     ], { reviewRequests: { nodes: [{ requestedReviewer: approval.author }] } })]));
     const result = await getPendingReviews(config, MOCK_TOKEN);
     expect(result.rootulp).toHaveLength(1);
     expect(result.rootulp[0].requestedAt).toBe(pushedAt);
   });
 
-  test("deduplicates a new-commit entry with an explicit request", async () => {
+  test("combines a dismissal and an explicit request into one queue entry", async () => {
+    const dismissed = { ...approval, state: "DISMISSED" };
     fetch.mockResolvedValueOnce(graphqlOk([pr([
-      approval, { requestedReviewer: approval.author, createdAt: approvedAt },
+      dismissed, { review: dismissed, createdAt: pushedAt },
+      { requestedReviewer: approval.author, createdAt: approvedAt },
     ], { reviewRequests: { nodes: [{ requestedReviewer: approval.author }] } })]));
     const result = await getPendingReviews(config, MOCK_TOKEN);
     expect(result.rootulp).toHaveLength(1);
