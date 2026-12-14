@@ -693,6 +693,16 @@
         "requestedAt": "2026-12-14T14:34:18Z"
       },
       {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-14T16:24:23Z"
+      },
+      {
         "number": 8923,
         "title": "feat(fibre): [medium] readiness check for the shard store",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
@@ -700,7 +710,7 @@
         "author": "walldiss",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:17:49Z"
+        "requestedAt": "2026-12-14T16:24:25Z"
       },
       {
         "number": 8924,
@@ -710,17 +720,7 @@
         "author": "walldiss",
         "authorCategory": "coworker",
         "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:17:51Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:24:23Z"
+        "requestedAt": "2026-12-14T16:24:25Z"
       },
       {
         "number": 8950,
@@ -1280,5 +1280,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T16:24:31.726Z"
+  "fetchedAt": "2026-12-14T16:29:31.821Z"
 }
