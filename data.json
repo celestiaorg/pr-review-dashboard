@@ -115,16 +115,6 @@
         "requestedAt": "2026-12-11T20:29:18Z"
       },
       {
-        "number": 8940,
-        "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T22:25:15Z"
-      },
-      {
         "number": 8941,
         "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
@@ -1290,5 +1280,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T13:54:08.158Z"
+  "fetchedAt": "2026-12-14T13:59:07.840Z"
 }
