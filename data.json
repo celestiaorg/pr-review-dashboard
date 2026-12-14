@@ -795,16 +795,6 @@
         "requestedAt": "2026-12-09T00:54:33Z"
       },
       {
-        "number": 55,
-        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-09T00:54:38Z"
-      },
-      {
         "number": 56,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
@@ -1006,16 +996,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-11T19:17:20Z"
-      },
-      {
-        "number": 55,
-        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 2 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/55",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-09T00:54:37Z"
       },
       {
         "number": 56,
@@ -1222,6 +1202,15 @@
       "author": "github-actions",
       "authorCategory": "bot",
       "waitingSince": "2026-12-14T11:47:15Z"
+    },
+    {
+      "number": 58,
+      "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 6 updates",
+      "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/58",
+      "repo": "fibre-gateway-client",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-14T17:15:34Z"
     }
   ],
   "teamMembers": [
@@ -1280,5 +1269,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T17:14:32.328Z"
+  "fetchedAt": "2026-12-14T17:19:32.519Z"
 }
