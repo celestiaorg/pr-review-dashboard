@@ -155,16 +155,6 @@
         "requestedAt": "2026-12-14T05:54:58Z"
       },
       {
-        "number": 336,
-        "title": "fix(x/slashing)!: [high] reject validators on tombstoned consensus keys",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/336",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T05:57:31Z"
-      },
-      {
         "number": 8950,
         "title": "chore(deps): [high] bump the go-deps group with 23 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8950",
@@ -173,16 +163,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T09:54:59Z"
-      },
-      {
-        "number": 8951,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/scan-blockresults",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8951",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T13:03:01Z"
       }
     ],
     "ninabarbakadze": [
@@ -1340,5 +1320,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T13:14:07.165Z"
+  "fetchedAt": "2026-12-14T13:19:08.094Z"
 }
