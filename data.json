@@ -173,6 +173,36 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T05:57:31Z"
+      },
+      {
+        "number": 337,
+        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T05:59:35Z"
+      },
+      {
+        "number": 338,
+        "title": "fix(x/distribution)!: [high] limit validator rewards pool deposits to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/338",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T06:00:08Z"
+      },
+      {
+        "number": 339,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/339",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T06:00:54Z"
       }
     ],
     "ninabarbakadze": [
@@ -395,6 +425,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T05:57:30Z"
+      },
+      {
+        "number": 337,
+        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T05:59:34Z"
+      },
+      {
+        "number": 338,
+        "title": "fix(x/distribution)!: [high] limit validator rewards pool deposits to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/338",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T06:00:07Z"
+      },
+      {
+        "number": 339,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/339",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T06:00:53Z"
       }
     ],
     "rach-id": [
@@ -597,6 +657,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T05:57:29Z"
+      },
+      {
+        "number": 337,
+        "title": "fix(x/distribution)!: [high] limit community pool funding to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/337",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T05:59:33Z"
+      },
+      {
+        "number": 338,
+        "title": "fix(x/distribution)!: [high] limit validator rewards pool deposits to the bond denom",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/338",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T06:00:06Z"
+      },
+      {
+        "number": 339,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/339",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T06:00:52Z"
       },
       {
         "number": 8890,
@@ -1142,5 +1232,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T05:57:38.702Z"
+  "fetchedAt": "2026-12-14T06:02:38.363Z"
 }
