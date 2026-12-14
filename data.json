@@ -165,16 +165,6 @@
         "requestedAt": "2026-12-14T05:57:31Z"
       },
       {
-        "number": 23,
-        "title": "fix(ism)!: [high] charge gas per signature recovery in aggregate",
-        "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/23",
-        "repo": "hyperlane-cosmos",
-        "author": "jonas089",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T12:02:24Z"
-      },
-      {
         "number": 8950,
         "title": "chore(deps): [high] bump the go-deps group with 23 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8950",
@@ -397,16 +387,6 @@
         "requestedAt": "2026-12-14T06:26:05Z"
       },
       {
-        "number": 8948,
-        "title": "chore(deps): [medium] bump github.com/ethereum/go-ethereum from 1.17.10 to 1.17.11 in /test/docker-e2e in the go-deps-docker-e2e group",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8948",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T09:47:36Z"
-      },
-      {
         "number": 8949,
         "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8949",
@@ -617,16 +597,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T06:26:05Z"
-      },
-      {
-        "number": 8948,
-        "title": "chore(deps): [medium] bump github.com/ethereum/go-ethereum from 1.17.10 to 1.17.11 in /test/docker-e2e in the go-deps-docker-e2e group",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8948",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T09:47:35Z"
       },
       {
         "number": 8949,
@@ -841,16 +811,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
-        "number": 8948,
-        "title": "chore(deps): [medium] bump github.com/ethereum/go-ethereum from 1.17.10 to 1.17.11 in /test/docker-e2e in the go-deps-docker-e2e group",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8948",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T09:47:34Z"
       },
       {
         "number": 8949,
@@ -1410,5 +1370,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T13:04:07.049Z"
+  "fetchedAt": "2026-12-14T13:09:07.392Z"
 }
