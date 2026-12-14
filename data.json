@@ -113,16 +113,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T09:54:59Z"
-      },
-      {
-        "number": 8953,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T16:14:21Z"
       }
     ],
     "ninabarbakadze": [
@@ -285,16 +275,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T13:03:00Z"
-      },
-      {
-        "number": 8953,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T16:14:20Z"
       }
     ],
     "rach-id": [
@@ -427,16 +407,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T13:02:59Z"
-      },
-      {
-        "number": 8953,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T16:14:19Z"
       },
       {
         "number": 8890,
@@ -641,26 +611,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T16:24:23Z"
-      },
-      {
-        "number": 8951,
-        "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/scan-blockresults",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8951",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T13:02:58Z"
-      },
-      {
-        "number": 8953,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:14:18Z"
       }
     ],
     "vgonkivs": [
@@ -1179,5 +1129,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T19:24:34.215Z"
+  "fetchedAt": "2026-12-14T19:29:34.410Z"
 }
