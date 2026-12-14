@@ -16,7 +16,6 @@ const REVIEW_TIMELINE = `
     }
     ... on PullRequestReview {
       submittedAt state author { login __typename }
-      commit { oid }
     }
   }
 `;
@@ -35,13 +34,6 @@ const PENDING_REVIEWS_QUERY = `
           createdAt
           authorAssociation
           author { login __typename }
-          headRefOid
-          commits(last: 1) {
-            nodes { commit { oid committedDate pushedDate } }
-          }
-          history: commits(last: 100) {
-            nodes { commit { oid committedDate pushedDate parents { totalCount } } }
-          }
           reviewRequests(first: 20) {
             nodes {
               requestedReviewer {
@@ -158,80 +150,6 @@ function mostRecentRequestedAt(timelineNodes, reviewer) {
   return times.length ? times[times.length - 1] : null;
 }
 
-function commitDate(commit) {
-  return commit && (commit.pushedDate || commit.committedDate);
-}
-
-// A merge commit (e.g. merging the base branch in, common in stacked PRs) adds
-// no author work, so it does not call for another review.
-function isMergeCommit(commit) {
-  return (commit.parents?.totalCount || 0) > 1;
-}
-
-// Compare commit identities as well as dates: a commit can be pushed after an
-// approval even if it was authored/committed earlier. Identity only counts when
-// the reviewed commit is in the PR's history: GitHub can point a review at a
-// commit the PR never had (e.g. one made when auto-merge is enabled), so for
-// those only the dates decide. Merge commits after the reviewed commit are
-// ignored. A later submitted review satisfies the re-review; pending drafts do
-// not.
-function updatedApprovalRequests(pr, timelineNodes) {
-  const requests = new Map();
-  const head = pr.commits?.nodes?.[0]?.commit;
-  if (!head) return requests;
-  const headOid = pr.headRefOid || head.oid;
-  const history = (pr.history?.nodes || []).map((n) => n.commit).filter((c) => c?.oid);
-  // Non-merge commits after the given one, or null if it is not in the history.
-  const authoredAfter = (oid) => {
-    const index = oid ? history.findIndex((c) => c.oid === oid) : -1;
-    return index < 0 ? null : history.slice(index + 1).filter((c) => !isMergeCommit(c));
-  };
-  const lastAuthored = history.filter((c) => !isMergeCommit(c)).pop();
-  const latestReviews = new Map();
-  const latestDecisions = new Map();
-  for (const review of timelineNodes) {
-    if (!review.author || !review.submittedAt ||
-        !["APPROVED", "CHANGES_REQUESTED", "COMMENTED"].includes(review.state)) continue;
-    const login = review.author.login;
-    const latest = latestReviews.get(login);
-    if (!latest || new Date(review.submittedAt) > new Date(latest.submittedAt)) {
-      latestReviews.set(login, review);
-    }
-    if (review.state !== "COMMENTED") {
-      const decision = latestDecisions.get(login);
-      if (!decision || new Date(review.submittedAt) > new Date(decision.submittedAt)) {
-        latestDecisions.set(login, review);
-      }
-    }
-  }
-  for (const [login, review] of latestDecisions) {
-    if (review.state !== "APPROVED") continue;
-    const reviewedOid = review.commit?.oid;
-    if (headOid && reviewedOid && headOid === reviewedOid) continue;
-    const unseen = authoredAfter(reviewedOid);
-    let changedAt;
-    if (unseen) {
-      if (unseen.length === 0) continue;
-      changedAt = commitDate(unseen[unseen.length - 1]) || commitDate(head);
-    } else {
-      changedAt = commitDate(lastAuthored) || commitDate(head);
-      if (!(new Date(changedAt) > new Date(review.submittedAt))) continue;
-    }
-    const latest = latestReviews.get(login);
-    if (latest !== review) {
-      const latestOid = latest.commit?.oid;
-      const latestUnseen = authoredAfter(latestOid);
-      if (latestOid === headOid || (latestUnseen && latestUnseen.length === 0) ||
-          new Date(latest.submittedAt) >= new Date(changedAt)) continue;
-    }
-    // GitHub can omit pushedDate. Never start the wait before the approval
-    // when the only available commit date is older than the reviewed commit.
-    requests.set(login, new Date(changedAt) > new Date(review.submittedAt)
-      ? changedAt : review.submittedAt);
-  }
-  return requests;
-}
-
 // GraphQL types bot accounts as Bot, but the same accounts show up as a plain
 // login suffixed with "[bot]" elsewhere, so check both.
 function isBotAuthor(author) {
@@ -338,18 +256,15 @@ async function getDashboardData(config, token) {
         });
       }
       const dismissedRequests = dismissedReviewRequests(timelineNodes);
-      const updatedRequests = updatedApprovalRequests(pr, timelineNodes);
       const requestedReviewers = new Set((pr.reviewRequests.nodes || [])
         .map((r) => r.requestedReviewer && r.requestedReviewer.login)
         .filter(Boolean));
       for (const reviewer of dismissedRequests.keys()) requestedReviewers.add(reviewer);
-      for (const reviewer of updatedRequests.keys()) requestedReviewers.add(reviewer);
       for (const reviewer of requestedReviewers) {
         if (!teamHandles.has(reviewer)) continue;
         const requestedAt = [
           mostRecentRequestedAt(timelineNodes, reviewer),
           dismissedRequests.get(reviewer),
-          updatedRequests.get(reviewer),
         ].filter(Boolean).sort((a, b) => new Date(a) - new Date(b)).pop();
         if (requestedAt && result[reviewer]) {
           result[reviewer].push({

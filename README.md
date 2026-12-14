@@ -8,7 +8,7 @@ A live dashboard that shows each protocol team member's pending PR review queue,
 
 - Card grid showing each team member's pending reviews
 - Dismissed reviews return to the reviewer's queue even without a new review request; the wait starts at dismissal (or a later explicit request), and a replacement review clears the entry
-- New commits after an approval also return the PR to that reviewer's queue until they submit another review. Merge commits (for example, merging the base branch into a stacked PR) do not count. Wait time starts at the latest non-merge commit's push date (commit date if unavailable, bounded by the approval date). If GitHub ties the approval to a commit that is not in the PR (for example one it made when auto-merge was enabled), only the dates decide.
+- An approval keeps a PR out of the reviewer's queue after new commits, as it does on GitHub. The PR returns only when GitHub stops counting the approval (the review is dismissed, for example by a stale-review rule) or when someone requests that reviewer again
 - Wait times color-coded: green (≤12h), yellow (12-24h), red (>24h)
 - **Unassigned** card lists open, non-draft PRs that no user has been asked to review and no human (other than the author) has reviewed, so the team can see which PRs still need a reviewer. A team-only review request (e.g. from CODEOWNERS) and bot reviews do not count as assigned. The wait starts when the PR was opened, or when it was last marked ready for review.
 - Toggle buttons to show/hide members (e.g., when they're on another project), listed alphabetically
@@ -17,7 +17,7 @@ A live dashboard that shows each protocol team member's pending PR review queue,
 - Auto-refreshes every 5 minutes
 - Only shows open, non-draft PRs in [protocol repos](https://github.com/celestiaorg/protocol?tab=readme-ov-file#repos)
 - **Reviews completed** section at the top of the page with per-teammate bar charts for this week, this month, and YTD
-- Completed-review totals count each PR once per teammate, at their first review date; re-reviews after new commits or dismissals do not add to the totals
+- Completed-review totals count each PR once per teammate, at their first review date; re-reviews after dismissals or new requests do not add to the totals
 
 ## Prerequisites
 
