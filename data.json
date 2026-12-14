@@ -65,26 +65,6 @@
         "requestedAt": "2026-12-10T14:19:32Z"
       },
       {
-        "number": 8923,
-        "title": "feat(fibre): [medium] readiness check for the shard store",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:19:39Z"
-      },
-      {
-        "number": 8924,
-        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:19:44Z"
-      },
-      {
         "number": 8925,
         "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
@@ -165,26 +145,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:19:31Z"
-      },
-      {
-        "number": 8923,
-        "title": "feat(fibre): [medium] readiness check for the shard store",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:19:38Z"
-      },
-      {
-        "number": 8924,
-        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:19:43Z"
       },
       {
         "number": 8925,
@@ -357,26 +317,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:19:29Z"
-      },
-      {
-        "number": 8923,
-        "title": "feat(fibre): [medium] readiness check for the shard store",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:19:36Z"
-      },
-      {
-        "number": 8924,
-        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:19:42Z"
       },
       {
         "number": 8925,
@@ -701,26 +641,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T16:24:23Z"
-      },
-      {
-        "number": 8923,
-        "title": "feat(fibre): [medium] readiness check for the shard store",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8923",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:44:06Z"
-      },
-      {
-        "number": 8924,
-        "title": "feat(fibre): [medium] readiness check for PFF block processing under load",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8924",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:44:06Z"
       },
       {
         "number": 8950,
@@ -1269,5 +1189,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T17:19:32.519Z"
+  "fetchedAt": "2026-12-14T17:24:32.433Z"
 }
