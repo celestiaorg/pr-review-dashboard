@@ -643,16 +643,6 @@
         "requestedAt": "2026-12-14T16:24:23Z"
       },
       {
-        "number": 8950,
-        "title": "chore(deps): [high] bump the go-deps group with 23 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8950",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T09:54:57Z"
-      },
-      {
         "number": 8951,
         "title": "chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /tools/scan-blockresults",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8951",
@@ -1189,5 +1179,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T19:19:34.270Z"
+  "fetchedAt": "2026-12-14T19:24:34.215Z"
 }
