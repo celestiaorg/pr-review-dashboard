@@ -165,16 +165,6 @@
         "requestedAt": "2026-12-14T05:57:31Z"
       },
       {
-        "number": 338,
-        "title": "fix(x/distribution)!: [high] limit validator rewards pool deposits to the bond denom",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/338",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T06:00:08Z"
-      },
-      {
         "number": 23,
         "title": "fix(ism)!: [high] charge gas per signature recovery in aggregate",
         "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/23",
@@ -1470,5 +1460,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T12:54:07.483Z"
+  "fetchedAt": "2026-12-14T12:59:08.037Z"
 }
