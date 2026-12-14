@@ -123,6 +123,16 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T09:54:59Z"
+      },
+      {
+        "number": 8953,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-14T16:14:21Z"
       }
     ],
     "ninabarbakadze": [
@@ -277,16 +287,6 @@
         "requestedAt": "2026-12-14T06:00:53Z"
       },
       {
-        "number": 8947,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T06:26:05Z"
-      },
-      {
         "number": 8952,
         "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
@@ -315,6 +315,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T13:03:00Z"
+      },
+      {
+        "number": 8953,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-14T16:14:20Z"
       }
     ],
     "rach-id": [
@@ -449,16 +459,6 @@
         "requestedAt": "2026-12-14T06:00:52Z"
       },
       {
-        "number": 8947,
-        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8947",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T06:26:05Z"
-      },
-      {
         "number": 8952,
         "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
@@ -487,6 +487,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T13:02:59Z"
+      },
+      {
+        "number": 8953,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-14T16:14:19Z"
       },
       {
         "number": 8890,
@@ -701,6 +711,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T13:02:58Z"
+      },
+      {
+        "number": 8953,
+        "title": "fix(pkg/user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8947)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8953",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-14T16:14:18Z"
       }
     ],
     "vgonkivs": [
@@ -1230,5 +1250,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T16:09:31.502Z"
+  "fetchedAt": "2026-12-14T16:14:31.974Z"
 }
