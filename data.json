@@ -105,16 +105,6 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 333,
-        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-11T20:29:18Z"
-      },
-      {
         "number": 8941,
         "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
@@ -123,16 +113,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-11T22:25:35Z"
-      },
-      {
-        "number": 334,
-        "title": "fix(store): [high] restore snapshots taken right before a store upgrade",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/334",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-12T00:00:14Z"
       },
       {
         "number": 8950,
@@ -247,16 +227,6 @@
         "requestedAt": "2026-12-11T19:17:21Z"
       },
       {
-        "number": 333,
-        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T20:29:28Z"
-      },
-      {
         "number": 8940,
         "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
@@ -275,16 +245,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-11T22:25:34Z"
-      },
-      {
-        "number": 334,
-        "title": "fix(store): [high] restore snapshots taken right before a store upgrade",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/334",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-12T00:00:13Z"
       },
       {
         "number": 8944,
@@ -439,16 +399,6 @@
         "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
-        "number": 333,
-        "title": "fix(x/auth): [high] drop multisig ML-DSA case from simulated signature size",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/333",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-11T20:29:28Z"
-      },
-      {
         "number": 8940,
         "title": "feat!: [high] add x/pqaccount module with ML-DSA-65 governance flag",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8940",
@@ -467,16 +417,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-11T22:25:34Z"
-      },
-      {
-        "number": 334,
-        "title": "fix(store): [high] restore snapshots taken right before a store upgrade",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/334",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-12T00:00:12Z"
       },
       {
         "number": 8944,
@@ -1188,6 +1128,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 8952,
+      "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
+      "repo": "celestia-app",
+      "author": "jonas089",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-14T14:34:06Z"
+    },
+    {
       "number": 481,
       "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
       "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
@@ -1280,5 +1229,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T14:29:08.441Z"
+  "fetchedAt": "2026-12-14T14:34:08.544Z"
 }
