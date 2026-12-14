@@ -2,6 +2,16 @@
   "reviews": {
     "chatton": [
       {
+        "number": 1378,
+        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-09T10:08:24Z"
+      },
+      {
         "number": 1198,
         "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
         "url": "https://github.com/celestiaorg/lumina/pull/1198",
@@ -20,6 +30,26 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-10T11:11:06Z"
+      },
+      {
+        "number": 1423,
+        "title": "feat(iam): [high] scope Relay deploy roles to GitHub environments",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1423",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-14T09:32:45Z"
+      },
+      {
+        "number": 1427,
+        "title": "feat(eden): [high] close public ssh on the eden hosts",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1427",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-14T13:16:48Z"
       },
       {
         "number": 226,
@@ -52,7 +82,38 @@
         "requestedAt": "2026-12-09T00:54:43Z"
       }
     ],
-    "pippokr": [],
+    "pippokr": [
+      {
+        "number": 1378,
+        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-09T10:08:26Z"
+      },
+      {
+        "number": 1423,
+        "title": "feat(iam): [high] scope Relay deploy roles to GitHub environments",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1423",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-14T09:32:46Z"
+      },
+      {
+        "number": 1427,
+        "title": "feat(eden): [high] close public ssh on the eden hosts",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1427",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-14T13:16:49Z"
+      }
+    ],
     "damiannolan": [
       {
         "number": 8922,
@@ -533,16 +594,6 @@
     ],
     "rootulp": [
       {
-        "number": 3880,
-        "title": "test(propagation): [medium] cover per-peer catch-up claims and the tip hand-off",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3880",
-        "repo": "celestia-core",
-        "author": "rach-id",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-08T23:00:34Z"
-      },
-      {
         "number": 8952,
         "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
@@ -593,6 +644,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-11T17:07:49Z"
+      },
+      {
+        "number": 68,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-07T00:56:30Z"
       },
       {
         "number": 66,
@@ -673,6 +734,16 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-11T04:03:55Z"
+      },
+      {
+        "number": 70,
+        "title": "chore(deps): [medium] bump the go-deps group across 1 directory with 11 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/70",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-14T01:01:30Z"
       },
       {
         "number": 5465,
@@ -765,7 +836,18 @@
         "requestedAt": "2026-12-02T07:34:42Z"
       }
     ],
-    "theodorebugnet": [],
+    "theodorebugnet": [
+      {
+        "number": 1378,
+        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "theodorebugnet",
+        "requestedAt": "2026-12-09T10:08:08Z"
+      }
+    ],
     "walldiss": [
       {
         "number": 1195,
@@ -806,6 +888,16 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-11T19:17:20Z"
+      },
+      {
+        "number": 68,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-07T00:56:29Z"
       },
       {
         "number": 56,
@@ -876,6 +968,16 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-11T04:03:54Z"
+      },
+      {
+        "number": 70,
+        "title": "chore(deps): [medium] bump the go-deps group across 1 directory with 11 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/70",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-14T01:01:29Z"
       },
       {
         "number": 5465,
@@ -976,6 +1078,24 @@
       "author": "damiannolan",
       "authorCategory": "coworker",
       "waitingSince": "2026-05-07T13:09:16Z"
+    },
+    {
+      "number": 1426,
+      "title": "cleanup(tailnet-ssh): [medium] drop the transitional public scrape allows",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1426",
+      "repo": "infrastructure",
+      "author": "pippokr",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-14T12:19:17Z"
+    },
+    {
+      "number": 136,
+      "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
+      "url": "https://github.com/celestiaorg/da-proxy/pull/136",
+      "repo": "da-proxy",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-11-14T02:29:39Z"
     },
     {
       "number": 481,
@@ -1079,5 +1199,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T19:44:35.112Z"
+  "fetchedAt": "2026-12-14T19:48:03.714Z"
 }
