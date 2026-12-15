@@ -186,6 +186,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T16:24:25Z"
+      },
+      {
+        "number": 141,
+        "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
+        "url": "https://github.com/celestiaorg/da-proxy/pull/141",
+        "repo": "da-proxy",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:26:37Z"
       }
     ],
     "rach-id": [
@@ -362,28 +372,7 @@
         "requestedAt": "2026-12-02T07:34:44Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T15:59:43Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T15:59:45Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -574,6 +563,16 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-15T01:44:15Z"
+      },
+      {
+        "number": 141,
+        "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
+        "url": "https://github.com/celestiaorg/da-proxy/pull/141",
+        "repo": "da-proxy",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-15T16:26:36Z"
       },
       {
         "number": 5190,
@@ -898,5 +897,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:24:32.982Z"
+  "fetchedAt": "2026-12-15T16:29:33.594Z"
 }
