@@ -412,6 +412,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T15:46:18Z"
+      },
+      {
+        "number": 8927,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T15:54:42Z"
       }
     ],
     "vgonkivs": [
@@ -947,5 +957,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:54:32.838Z"
+  "fetchedAt": "2026-12-15T15:59:32.565Z"
 }
