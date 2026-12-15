@@ -923,33 +923,6 @@
   },
   "unassigned": [
     {
-      "number": 2,
-      "title": "feat(hooks): [high] add static aggregation hook implementation for cosmosnative",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/2",
-      "repo": "hyperlane-cosmos",
-      "author": "damiannolan",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-05-07T12:55:04Z"
-    },
-    {
-      "number": 3,
-      "title": "feat(hooks): [high] add rate limited hook implementation for cosmosnative",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/3",
-      "repo": "hyperlane-cosmos",
-      "author": "damiannolan",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-05-07T12:56:03Z"
-    },
-    {
-      "number": 4,
-      "title": "feat(hooks): [high] add pausable hook implementation for cosmosnative",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/4",
-      "repo": "hyperlane-cosmos",
-      "author": "damiannolan",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-05-07T13:09:16Z"
-    },
-    {
       "number": 136,
       "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
       "url": "https://github.com/celestiaorg/da-proxy/pull/136",
@@ -1024,5 +997,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:14:33.122Z"
+  "fetchedAt": "2026-12-15T15:19:32.630Z"
 }
