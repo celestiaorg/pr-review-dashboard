@@ -62,6 +62,26 @@
         "requestedAt": "2026-12-13T01:03:28Z"
       },
       {
+        "number": 617,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/617",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T02:05:03Z"
+      },
+      {
+        "number": 616,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/616",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T02:05:07Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -112,6 +132,26 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T13:16:49Z"
+      },
+      {
+        "number": 617,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/617",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-15T02:05:04Z"
+      },
+      {
+        "number": 616,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/616",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-15T02:05:08Z"
       }
     ],
     "damiannolan": [
@@ -562,6 +602,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-14T16:24:23Z"
+      },
+      {
+        "number": 617,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/617",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T02:05:05Z"
+      },
+      {
+        "number": 616,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/616",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T02:05:08Z"
       }
     ],
     "vgonkivs": [
@@ -1085,24 +1145,6 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-10T08:08:23Z"
-    },
-    {
-      "number": 616,
-      "title": "chore(peers): [medium] refresh mocha-5 peers",
-      "url": "https://github.com/celestiaorg/networks/pull/616",
-      "repo": "networks",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-14T11:46:55Z"
-    },
-    {
-      "number": 617,
-      "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
-      "url": "https://github.com/celestiaorg/networks/pull/617",
-      "repo": "networks",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-14T11:47:15Z"
     }
   ],
   "teamMembers": [
@@ -1161,5 +1203,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T02:03:36.365Z"
+  "fetchedAt": "2026-12-15T02:08:36.606Z"
 }
