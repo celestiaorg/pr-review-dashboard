@@ -462,46 +462,6 @@
         "requestedAt": "2026-12-11T04:03:56Z"
       },
       {
-        "number": 5465,
-        "title": "chore(deps): [medium] bump alpine from 3.24.4 to 3.25.0",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5465",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-14T11:02:46Z"
-      },
-      {
-        "number": 5466,
-        "title": "chore(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.4 in the patch-updates group",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5466",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-14T11:04:15Z"
-      },
-      {
-        "number": 5467,
-        "title": "chore(deps): [medium] bump actions/upload-artifact from 6.0.0 to 7.0.2",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5467",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-14T11:04:22Z"
-      },
-      {
-        "number": 5468,
-        "title": "chore(deps): [medium] bump actions/setup-go from 6.5.0 to 7.1.0",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5468",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-14T11:04:33Z"
-      },
-      {
         "number": 5469,
         "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 14 updates",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5469",
@@ -1131,5 +1091,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T08:24:02.089Z"
+  "fetchedAt": "2026-12-15T08:29:02.345Z"
 }
