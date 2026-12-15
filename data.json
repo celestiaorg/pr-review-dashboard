@@ -106,16 +106,6 @@
         "requestedAt": "2026-12-10T14:33:40Z"
       },
       {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T15:46:20Z"
-      },
-      {
         "number": 8925,
         "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
@@ -146,16 +136,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-08T20:46:33Z"
-      },
-      {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:19:31Z"
       },
       {
         "number": 8925,
@@ -228,16 +208,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
-      },
-      {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:19:29Z"
       },
       {
         "number": 8925,
@@ -422,16 +392,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T13:10:01Z"
-      },
-      {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T15:46:18Z"
       },
       {
         "number": 8927,
@@ -997,5 +957,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:04:33.126Z"
+  "fetchedAt": "2026-12-15T16:09:32.912Z"
 }
