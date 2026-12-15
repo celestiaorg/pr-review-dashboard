@@ -126,16 +126,6 @@
         "requestedAt": "2026-12-10T14:19:32Z"
       },
       {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:20:00Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -144,26 +134,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 8952,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
-        "repo": "celestia-app",
-        "author": "jonas089",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T14:34:21Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T16:24:26Z"
       },
       {
         "number": 3927,
@@ -1091,5 +1061,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T09:19:03.439Z"
+  "fetchedAt": "2026-12-15T09:24:03.347Z"
 }
