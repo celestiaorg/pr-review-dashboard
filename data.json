@@ -42,16 +42,6 @@
         "requestedAt": "2026-12-14T09:32:45Z"
       },
       {
-        "number": 1427,
-        "title": "feat(eden): [high] close public ssh on the eden hosts",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1427",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-14T13:16:48Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -964,5 +954,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T14:54:31.873Z"
+  "fetchedAt": "2026-12-15T14:59:31.752Z"
 }
