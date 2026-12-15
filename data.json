@@ -126,6 +126,16 @@
         "requestedAt": "2026-12-15T16:57:41Z"
       },
       {
+        "number": 8963,
+        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8963",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T17:04:47Z"
+      },
+      {
         "number": 22,
         "title": "chore(deps): bump the go_modules group across 2 directories with 10 updates",
         "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/22",
@@ -248,6 +258,16 @@
         "requestedAt": "2026-12-15T16:57:40Z"
       },
       {
+        "number": 8963,
+        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8963",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T17:04:46Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -358,6 +378,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-15T16:57:39Z"
+      },
+      {
+        "number": 8963,
+        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8963",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T17:04:45Z"
       },
       {
         "number": 8958,
@@ -1108,5 +1138,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T17:04:33.965Z"
+  "fetchedAt": "2026-12-15T17:09:33.657Z"
 }
