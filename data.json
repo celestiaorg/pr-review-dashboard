@@ -96,16 +96,6 @@
     ],
     "damiannolan": [
       {
-        "number": 8927,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
         "number": 8925,
         "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
@@ -146,16 +136,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:19:58Z"
-      },
-      {
-        "number": 8927,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:33:38Z"
       },
       {
         "number": 1195,
@@ -218,16 +198,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-10T14:19:57Z"
-      },
-      {
-        "number": 8927,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:33:36Z"
       },
       {
         "number": 8941,
@@ -392,16 +362,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T13:10:01Z"
-      },
-      {
-        "number": 8927,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T15:54:42Z"
       },
       {
         "number": 8925,
@@ -957,5 +917,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:14:32.678Z"
+  "fetchedAt": "2026-12-15T16:19:33.398Z"
 }
