@@ -43,7 +43,7 @@
       },
       {
         "number": 1435,
-        "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
+        "title": "feat(eden): [high] move to ev-metrics v1.0.0 and retire its DA verifier alerts and panels",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
         "repo": "infrastructure",
         "author": "auricom",
@@ -115,7 +115,7 @@
       },
       {
         "number": 1435,
-        "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
+        "title": "feat(eden): [high] move to ev-metrics v1.0.0 and retire its DA verifier alerts and panels",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
         "repo": "infrastructure",
         "author": "auricom",
@@ -997,5 +997,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:19:32.630Z"
+  "fetchedAt": "2026-12-15T15:24:33.302Z"
 }
