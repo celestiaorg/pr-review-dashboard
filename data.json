@@ -928,15 +928,6 @@
       "waitingSince": "2026-12-14T12:19:17Z"
     },
     {
-      "number": 1433,
-      "title": "docs(monitoring): [low] make alert rule files, loki-rules and edge alerts discoverable",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1433",
-      "repo": "infrastructure",
-      "author": "pippokr",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-15T11:16:08Z"
-    },
-    {
       "number": 136,
       "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
       "url": "https://github.com/celestiaorg/da-proxy/pull/136",
@@ -1011,5 +1002,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T12:49:29.385Z"
+  "fetchedAt": "2026-12-15T12:54:29.568Z"
 }
