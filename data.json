@@ -730,16 +730,6 @@
         "requestedAt": "2026-12-11T17:07:41Z"
       },
       {
-        "number": 1210,
-        "title": "feat(node): [high] dial AutoTLS Secure WebSocket addresses of bootnodes",
-        "url": "https://github.com/celestiaorg/lumina/pull/1210",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-11T19:17:20Z"
-      },
-      {
         "number": 483,
         "title": "refactor!: [high] replace celestiaorg/merkletree in DefaultTree and pin dependency outputs",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/483",
@@ -1024,5 +1014,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T13:54:30.572Z"
+  "fetchedAt": "2026-12-15T13:59:31.472Z"
 }
