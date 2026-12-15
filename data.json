@@ -42,6 +42,26 @@
         "requestedAt": "2026-12-14T09:32:45Z"
       },
       {
+        "number": 1435,
+        "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T15:09:36Z"
+      },
+      {
+        "number": 1437,
+        "title": "fix(monitoring): [high] add the per-full-node eden rpc probes the overview queries",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1437",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T15:10:56Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -92,6 +112,26 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T09:32:46Z"
+      },
+      {
+        "number": 1435,
+        "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-15T15:09:37Z"
+      },
+      {
+        "number": 1437,
+        "title": "fix(monitoring): [high] add the per-full-node eden rpc probes the overview queries",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1437",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-15T15:10:57Z"
       }
     ],
     "damiannolan": [
@@ -910,15 +950,6 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
-      "number": 1435,
-      "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
-      "repo": "infrastructure",
-      "author": "auricom",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-15T15:09:25Z"
-    },
-    {
       "number": 136,
       "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
       "url": "https://github.com/celestiaorg/da-proxy/pull/136",
@@ -993,5 +1024,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:09:32.057Z"
+  "fetchedAt": "2026-12-15T15:14:33.122Z"
 }
