@@ -174,6 +174,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-14T19:57:55Z"
+      },
+      {
+        "number": 351,
+        "title": "refactor: [high] replace golang.org/x/exp with the standard library and pin protobuf bytes",
+        "url": "https://github.com/celestiaorg/go-square/pull/351",
+        "repo": "go-square",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T00:03:45Z"
       }
     ],
     "ninabarbakadze": [
@@ -1068,15 +1078,6 @@
       "waitingSince": "2026-11-14T02:29:39Z"
     },
     {
-      "number": 481,
-      "title": "chore(deps): [high] bump github.com/celestiaorg/nmt from 0.24.5 to 0.24.6",
-      "url": "https://github.com/celestiaorg/rsmt2d/pull/481",
-      "repo": "rsmt2d",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-09T15:51:48Z"
-    },
-    {
       "number": 22,
       "title": "chore(deps): bump the go_modules group across 2 directories with 10 updates",
       "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/22",
@@ -1169,5 +1170,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T00:03:06.816Z"
+  "fetchedAt": "2026-12-15T00:08:08.130Z"
 }
