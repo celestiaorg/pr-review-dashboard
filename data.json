@@ -116,16 +116,6 @@
     ],
     "damiannolan": [
       {
-        "number": 8922,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8922",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-10T14:19:32Z"
-      },
-      {
         "number": 8927,
         "title": "fix(fibre): [high] size download admission reservations by the stored shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8927",
@@ -1021,5 +1011,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T09:29:03.432Z"
+  "fetchedAt": "2026-12-15T09:34:03.366Z"
 }
