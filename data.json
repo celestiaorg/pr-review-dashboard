@@ -114,6 +114,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T15:59:45Z"
+      },
+      {
+        "number": 22,
+        "title": "chore(deps): bump the go_modules group across 2 directories with 10 updates",
+        "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/22",
+        "repo": "hyperlane-cosmos",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:23:01Z"
       }
     ],
     "ninabarbakadze": [
@@ -353,16 +363,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 1434,
-        "title": "docs(notion-sync): [low] correct the Notion page titles in the sync map",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1434",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T13:10:01Z"
-      },
       {
         "number": 8925,
         "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
@@ -841,26 +841,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 136,
-      "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
-      "url": "https://github.com/celestiaorg/da-proxy/pull/136",
-      "repo": "da-proxy",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-11-14T02:29:39Z"
-    },
-    {
-      "number": 22,
-      "title": "chore(deps): bump the go_modules group across 2 directories with 10 updates",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/22",
-      "repo": "hyperlane-cosmos",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-10T08:08:23Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -917,5 +898,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:19:33.398Z"
+  "fetchedAt": "2026-12-15T16:24:32.982Z"
 }
