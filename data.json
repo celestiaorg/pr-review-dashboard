@@ -154,6 +154,36 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T16:34:05Z"
+      },
+      {
+        "number": 8960,
+        "title": "fix(blob): [high] run the blob gas check on recheck (backport #8853)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8960",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:38:48Z"
+      },
+      {
+        "number": 8961,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:38:53Z"
+      },
+      {
+        "number": 8962,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:39:12Z"
       }
     ],
     "ninabarbakadze": [
@@ -246,6 +276,36 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:34:04Z"
+      },
+      {
+        "number": 8960,
+        "title": "fix(blob): [high] run the blob gas check on recheck (backport #8853)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8960",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:38:47Z"
+      },
+      {
+        "number": 8961,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:38:52Z"
+      },
+      {
+        "number": 8962,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:39:11Z"
       }
     ],
     "rach-id": [
@@ -318,6 +378,36 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-15T16:34:03Z"
+      },
+      {
+        "number": 8960,
+        "title": "fix(blob): [high] run the blob gas check on recheck (backport #8853)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8960",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T16:38:46Z"
+      },
+      {
+        "number": 8961,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T16:38:51Z"
+      },
+      {
+        "number": 8962,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T16:39:10Z"
       }
     ],
     "renaynay": [
@@ -462,6 +552,36 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T16:34:01Z"
+      },
+      {
+        "number": 8960,
+        "title": "fix(blob): [high] run the blob gas check on recheck (backport #8853)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8960",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T16:38:45Z"
+      },
+      {
+        "number": 8961,
+        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T16:38:49Z"
+      },
+      {
+        "number": 8962,
+        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T16:39:09Z"
       }
     ],
     "vgonkivs": [
@@ -988,5 +1108,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:34:33.816Z"
+  "fetchedAt": "2026-12-15T16:39:33.730Z"
 }
