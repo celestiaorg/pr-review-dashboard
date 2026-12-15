@@ -62,26 +62,6 @@
         "requestedAt": "2026-12-13T01:03:28Z"
       },
       {
-        "number": 617,
-        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
-        "url": "https://github.com/celestiaorg/networks/pull/617",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-15T02:05:03Z"
-      },
-      {
-        "number": 616,
-        "title": "chore(peers): [medium] refresh mocha-5 peers",
-        "url": "https://github.com/celestiaorg/networks/pull/616",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-15T02:05:07Z"
-      },
-      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -132,26 +112,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T13:16:49Z"
-      },
-      {
-        "number": 617,
-        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
-        "url": "https://github.com/celestiaorg/networks/pull/617",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-15T02:05:04Z"
-      },
-      {
-        "number": 616,
-        "title": "chore(peers): [medium] refresh mocha-5 peers",
-        "url": "https://github.com/celestiaorg/networks/pull/616",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-15T02:05:08Z"
       }
     ],
     "damiannolan": [
@@ -582,48 +542,7 @@
         "requestedAt": "2026-12-02T07:34:44Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 8952,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
-        "repo": "celestia-app",
-        "author": "jonas089",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T14:34:18Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-14T16:24:23Z"
-      },
-      {
-        "number": 617,
-        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
-        "url": "https://github.com/celestiaorg/networks/pull/617",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T02:05:05Z"
-      },
-      {
-        "number": 616,
-        "title": "chore(peers): [medium] refresh mocha-5 peers",
-        "url": "https://github.com/celestiaorg/networks/pull/616",
-        "repo": "networks",
-        "author": "github-actions",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T02:05:08Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1203,5 +1122,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T05:23:39.446Z"
+  "fetchedAt": "2026-12-15T05:28:40.130Z"
 }
