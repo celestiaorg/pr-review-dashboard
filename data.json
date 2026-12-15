@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-14T09:32:45Z"
       },
       {
+        "number": 1439,
+        "title": "feat(da-proxy): [medium] adapter evaluator v0.2.0 with Relay-like bulk-sync reads",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1439",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T20:43:49Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -92,6 +102,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T09:32:46Z"
+      },
+      {
+        "number": 1439,
+        "title": "feat(da-proxy): [medium] adapter evaluator v0.2.0 with Relay-like bulk-sync reads",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1439",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-15T20:43:38Z"
       }
     ],
     "damiannolan": [
@@ -134,26 +154,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T16:23:01Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T16:38:53Z"
-      },
-      {
-        "number": 8962,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T16:39:12Z"
       }
     ],
     "ninabarbakadze": [
@@ -226,26 +226,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T16:38:52Z"
-      },
-      {
-        "number": 8962,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T16:39:11Z"
       }
     ],
     "rach-id": [
@@ -298,26 +278,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-15T16:57:39Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-15T16:38:51Z"
-      },
-      {
-        "number": 8962,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-15T16:39:10Z"
       }
     ],
     "renaynay": [
@@ -330,6 +290,16 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-11T17:07:41Z"
+      },
+      {
+        "number": 1439,
+        "title": "feat(da-proxy): [medium] adapter evaluator v0.2.0 with Relay-like bulk-sync reads",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1439",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-15T20:43:38Z"
       },
       {
         "number": 66,
@@ -442,48 +412,7 @@
         "requestedAt": "2026-12-02T07:34:44Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 8964,
-        "title": "feat(fibre): [medium] download admission slot wait metric and shard-sized read buffer",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8964",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T16:57:38Z"
-      },
-      {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T17:36:16Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T17:36:18Z"
-      },
-      {
-        "number": 8962,
-        "title": "fix(fibre): [high] size download admission reservations by the stored shard (backport #8927)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8962",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T16:39:09Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1008,5 +937,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T20:40:00.553Z"
+  "fetchedAt": "2026-12-15T20:45:00.600Z"
 }
