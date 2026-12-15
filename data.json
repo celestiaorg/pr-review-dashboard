@@ -1064,6 +1064,15 @@
       "author": "dependabot",
       "authorCategory": "bot",
       "waitingSince": "2026-12-10T08:08:23Z"
+    },
+    {
+      "number": 1432,
+      "title": "chore: [high] bump Ghost image 6.81.2-alpine -> 6.84.0-alpine (minor — review carefully)",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1432",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-15T06:25:47Z"
     }
   ],
   "teamMembers": [
@@ -1122,5 +1131,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T06:23:40.710Z"
+  "fetchedAt": "2026-12-15T06:28:40.203Z"
 }
