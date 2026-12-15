@@ -52,6 +52,16 @@
         "requestedAt": "2026-12-14T13:16:48Z"
       },
       {
+        "number": 1433,
+        "title": "docs(monitoring): [low] make alert rule files, loki-rules and edge alerts discoverable",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1433",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T11:16:18Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -1011,5 +1021,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T11:14:07.129Z"
+  "fetchedAt": "2026-12-15T11:19:05.455Z"
 }
