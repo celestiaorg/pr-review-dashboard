@@ -102,16 +102,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T09:32:46Z"
-      },
-      {
-        "number": 1427,
-        "title": "feat(eden): [high] close public ssh on the eden hosts",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1427",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-14T13:16:49Z"
       }
     ],
     "damiannolan": [
@@ -124,16 +114,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 8957,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos (backport #8952)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8957",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T13:10:47Z"
       }
     ],
     "ninabarbakadze": [
@@ -216,16 +196,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T16:24:25Z"
-      },
-      {
-        "number": 8957,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos (backport #8952)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8957",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T13:10:46Z"
       }
     ],
     "rach-id": [
@@ -298,16 +268,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
-      },
-      {
-        "number": 8957,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos (backport #8952)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8957",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-15T13:10:45Z"
       }
     ],
     "renaynay": [
@@ -442,16 +402,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T13:10:01Z"
-      },
-      {
-        "number": 8957,
-        "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos (backport #8952)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8957",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-15T13:10:44Z"
       }
     ],
     "vgonkivs": [
@@ -1014,5 +964,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T14:49:31.371Z"
+  "fetchedAt": "2026-12-15T14:54:31.873Z"
 }
