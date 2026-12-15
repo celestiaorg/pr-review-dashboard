@@ -258,16 +258,6 @@
         "requestedAt": "2026-12-11T22:25:34Z"
       },
       {
-        "number": 8944,
-        "title": "feat!: [high] remove x/zkism from the v13 state machine",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8944",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-12T19:41:24Z"
-      },
-      {
         "number": 8952,
         "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
@@ -350,16 +340,6 @@
         "requestedAt": "2026-12-11T22:25:34Z"
       },
       {
-        "number": 8944,
-        "title": "feat!: [high] remove x/zkism from the v13 state machine",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8944",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-12T19:41:23Z"
-      },
-      {
         "number": 8952,
         "title": "fix(ante)!: [high] move ISM signature recovery gas to hyperlane-cosmos",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8952",
@@ -404,7 +384,7 @@
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
         "repo": "celestia-app",
-        "author": "ofri-peretz",
+        "author": null,
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T08:14:16Z"
@@ -1170,5 +1150,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T00:08:08.130Z"
+  "fetchedAt": "2026-12-15T00:13:07.425Z"
 }
