@@ -114,6 +114,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T15:46:20Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T15:59:43Z"
+      },
+      {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T15:59:45Z"
       }
     ],
     "ninabarbakadze": [
@@ -422,6 +442,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-15T15:54:42Z"
+      },
+      {
+        "number": 8925,
+        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T15:59:43Z"
+      },
+      {
+        "number": 8954,
+        "title": "feat(fibre): [medium] readiness network check against a reference node",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T15:59:45Z"
       }
     ],
     "vgonkivs": [
@@ -957,5 +997,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:59:32.565Z"
+  "fetchedAt": "2026-12-15T16:04:33.126Z"
 }
