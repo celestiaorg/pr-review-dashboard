@@ -238,16 +238,6 @@
         "requestedAt": "2026-12-11T10:49:07Z"
       },
       {
-        "number": 1210,
-        "title": "feat(node): [high] dial AutoTLS Secure WebSocket addresses of bootnodes",
-        "url": "https://github.com/celestiaorg/lumina/pull/1210",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T19:17:21Z"
-      },
-      {
         "number": 8941,
         "title": "feat!: [high] gate ML-DSA-65 user keys behind x/pqaccount",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8941",
@@ -1179,5 +1169,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-14T23:58:06.860Z"
+  "fetchedAt": "2026-12-15T00:03:06.816Z"
 }
