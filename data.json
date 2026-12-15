@@ -134,26 +134,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
-      },
-      {
-        "number": 3927,
-        "title": "fix(light/store/db): [high] close iterator before writing the prune batch",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3927",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-14T19:57:55Z"
-      },
-      {
-        "number": 351,
-        "title": "refactor: [high] replace golang.org/x/exp with the standard library and pin protobuf bytes",
-        "url": "https://github.com/celestiaorg/go-square/pull/351",
-        "repo": "go-square",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T00:03:45Z"
       }
     ],
     "ninabarbakadze": [
@@ -246,16 +226,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T16:24:25Z"
-      },
-      {
-        "number": 3927,
-        "title": "fix(light/store/db): [high] close iterator before writing the prune batch",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3927",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T19:57:54Z"
       }
     ],
     "rach-id": [
@@ -338,16 +308,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
-      },
-      {
-        "number": 3927,
-        "title": "fix(light/store/db): [high] close iterator before writing the prune batch",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3927",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T19:57:53Z"
       }
     ],
     "renaynay": [
@@ -1061,5 +1021,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T09:24:03.347Z"
+  "fetchedAt": "2026-12-15T09:29:03.432Z"
 }
