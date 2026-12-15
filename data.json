@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-14T09:32:45Z"
       },
       {
+        "number": 1438,
+        "title": "feat(monitoring): [high] port the edge stalled-delivery alert to mainnet",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1438",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-15T16:31:50Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -124,6 +134,26 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T16:23:01Z"
+      },
+      {
+        "number": 8958,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes (backport #8921)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8958",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:33:57Z"
+      },
+      {
+        "number": 8959,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error (backport #8916)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8959",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T16:34:05Z"
       }
     ],
     "ninabarbakadze": [
@@ -196,6 +226,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
+      },
+      {
+        "number": 8958,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes (backport #8921)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8958",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:33:56Z"
+      },
+      {
+        "number": 8959,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error (backport #8916)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8959",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T16:34:04Z"
       }
     ],
     "rach-id": [
@@ -248,6 +298,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
+      },
+      {
+        "number": 8958,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes (backport #8921)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8958",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T16:33:55Z"
+      },
+      {
+        "number": 8959,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error (backport #8916)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8959",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T16:34:03Z"
       }
     ],
     "renaynay": [
@@ -372,7 +442,28 @@
         "requestedAt": "2026-12-02T07:34:44Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 8958,
+        "title": "fix(fibre): [medium] cap in-flight local shard writes (backport #8921)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8958",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T16:33:54Z"
+      },
+      {
+        "number": 8959,
+        "title": "fix(fibre): [low] do not report a cancelled shard read as a server error (backport #8916)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8959",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-15T16:34:01Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -897,5 +988,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T16:29:33.594Z"
+  "fetchedAt": "2026-12-15T16:34:33.816Z"
 }
