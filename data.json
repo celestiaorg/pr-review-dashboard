@@ -910,6 +910,15 @@
       "waitingSince": "2026-05-07T13:09:16Z"
     },
     {
+      "number": 1435,
+      "title": "feat(monitoring): [high] drop ev-metrics DA verifier panels and alerts for eden",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
+      "repo": "infrastructure",
+      "author": "auricom",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-15T15:09:25Z"
+    },
+    {
       "number": 136,
       "title": "build(deps): [medium] bump the go_modules group across 2 directories with 2 updates",
       "url": "https://github.com/celestiaorg/da-proxy/pull/136",
@@ -984,5 +993,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:04:33.034Z"
+  "fetchedAt": "2026-12-15T15:09:32.057Z"
 }
