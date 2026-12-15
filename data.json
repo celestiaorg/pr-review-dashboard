@@ -102,16 +102,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T09:32:46Z"
-      },
-      {
-        "number": 1435,
-        "title": "feat(eden): [high] move to ev-metrics v1.0.0 and retire its DA verifier alerts and panels",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1435",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-15T15:09:37Z"
       }
     ],
     "damiannolan": [
@@ -977,5 +967,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:34:32.726Z"
+  "fetchedAt": "2026-12-15T15:39:32.948Z"
 }
