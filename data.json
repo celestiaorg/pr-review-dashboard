@@ -104,6 +104,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-10T14:33:40Z"
+      },
+      {
+        "number": 3930,
+        "title": "fix(mempool/cat): [high] take the pool lock in Flush",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3930",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-15T15:00:44Z"
       }
     ],
     "ninabarbakadze": [
@@ -186,6 +196,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-14T16:24:25Z"
+      },
+      {
+        "number": 3930,
+        "title": "fix(mempool/cat): [high] take the pool lock in Flush",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3930",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-15T15:00:43Z"
       }
     ],
     "rach-id": [
@@ -258,6 +278,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
+      },
+      {
+        "number": 3930,
+        "title": "fix(mempool/cat): [high] take the pool lock in Flush",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3930",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-15T15:00:42Z"
       }
     ],
     "renaynay": [
@@ -954,5 +984,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T14:59:31.752Z"
+  "fetchedAt": "2026-12-15T15:04:33.034Z"
 }
