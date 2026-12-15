@@ -52,16 +52,6 @@
         "requestedAt": "2026-12-15T15:09:36Z"
       },
       {
-        "number": 1437,
-        "title": "fix(monitoring): [high] add the per-full-node eden rpc probes the overview queries",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1437",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-15T15:10:56Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -122,16 +112,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-15T15:09:37Z"
-      },
-      {
-        "number": 1437,
-        "title": "fix(monitoring): [high] add the per-full-node eden rpc probes the overview queries",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1437",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-15T15:10:57Z"
       }
     ],
     "damiannolan": [
@@ -997,5 +977,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-15T15:24:33.302Z"
+  "fetchedAt": "2026-12-15T15:29:32.559Z"
 }
