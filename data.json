@@ -214,6 +214,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
+      },
+      {
+        "number": 3931,
+        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:42:36Z"
+      },
+      {
+        "number": 3941,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:42:41Z"
       }
     ],
     "ninabarbakadze": [
@@ -328,6 +348,16 @@
         "requestedAt": "2026-12-16T16:10:57Z"
       },
       {
+        "number": 3931,
+        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:42:35Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -336,6 +366,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
+      },
+      {
+        "number": 3941,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:42:40Z"
       }
     ],
     "rach-id": [
@@ -438,6 +478,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
+      },
+      {
+        "number": 3931,
+        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:42:34Z"
+      },
+      {
+        "number": 3941,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:42:39Z"
       }
     ],
     "renaynay": [
@@ -622,6 +682,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:33:19Z"
+      },
+      {
+        "number": 3941,
+        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T16:42:38Z"
       }
     ],
     "vgonkivs": [
@@ -1138,5 +1208,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T16:42:05.053Z"
+  "fetchedAt": "2026-12-16T16:47:05.267Z"
 }
