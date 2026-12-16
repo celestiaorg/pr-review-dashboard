@@ -198,16 +198,6 @@
         "requestedAt": "2026-12-15T16:26:37Z"
       },
       {
-        "number": 3935,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.1 to 1.117.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3935",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T09:24:49Z"
-      },
-      {
         "number": 3939,
         "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.16.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
@@ -278,16 +268,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T12:39:11Z"
-      },
-      {
-        "number": 3935,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.1 to 1.117.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3935",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T09:24:48Z"
       },
       {
         "number": 3939,
@@ -452,16 +432,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T12:39:10Z"
-      },
-      {
-        "number": 3935,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.1 to 1.117.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3935",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T09:24:47Z"
       },
       {
         "number": 3939,
@@ -1008,5 +978,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T12:51:35.009Z"
+  "fetchedAt": "2026-12-16T12:56:35.333Z"
 }
