@@ -214,16 +214,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T17:05:24Z"
-      },
-      {
-        "number": 3941,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T16:42:41Z"
       }
     ],
     "ninabarbakadze": [
@@ -346,16 +336,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
-      },
-      {
-        "number": 3941,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T16:42:40Z"
       }
     ],
     "rach-id": [
@@ -468,16 +448,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T17:05:22Z"
-      },
-      {
-        "number": 3941,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T16:42:39Z"
       }
     ],
     "renaynay": [
@@ -1148,5 +1118,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T20:12:08.100Z"
+  "fetchedAt": "2026-12-16T20:17:08.700Z"
 }
