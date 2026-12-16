@@ -1151,17 +1151,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 24,
-      "title": "chore(deps): bump the go_modules group across 2 directories with 4 updates",
-      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/24",
-      "repo": "hyperlane-cosmos",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-16T10:06:41Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1218,5 +1208,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T11:06:33.541Z"
+  "fetchedAt": "2026-12-16T11:11:33.921Z"
 }
