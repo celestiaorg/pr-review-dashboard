@@ -188,6 +188,16 @@
         "requestedAt": "2026-12-16T12:39:12Z"
       },
       {
+        "number": 1212,
+        "title": "perf(client,rpc): [high] validate headers from RPC once",
+        "url": "https://github.com/celestiaorg/lumina/pull/1212",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T12:59:25Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -750,6 +760,16 @@
         "requestedAt": "2026-12-16T10:05:21Z"
       },
       {
+        "number": 1212,
+        "title": "perf(client,rpc): [high] validate headers from RPC once",
+        "url": "https://github.com/celestiaorg/lumina/pull/1212",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-16T12:59:24Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -978,5 +998,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T12:56:35.333Z"
+  "fetchedAt": "2026-12-16T13:01:36.455Z"
 }
