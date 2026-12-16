@@ -73,7 +73,7 @@
       },
       {
         "number": 1447,
-        "title": "fix(ansible): [high] reuse installed DA tokens during rolling updates",
+        "title": "fix(eden): [high] reuse installed DA tokens during rolling updates",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
         "repo": "infrastructure",
         "author": "auricom",
@@ -165,7 +165,7 @@
       },
       {
         "number": 1447,
-        "title": "fix(ansible): [high] reuse installed DA tokens during rolling updates",
+        "title": "fix(eden): [high] reuse installed DA tokens during rolling updates",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
         "repo": "infrastructure",
         "author": "auricom",
@@ -1058,5 +1058,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T15:22:03.836Z"
+  "fetchedAt": "2026-12-16T15:27:04.003Z"
 }
