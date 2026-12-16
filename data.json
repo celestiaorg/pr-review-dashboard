@@ -2,6 +2,16 @@
   "reviews": {
     "chatton": [
       {
+        "number": 1283,
+        "title": "feat(fibre-load): [high] prepare continuous write and E2E load services",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1283",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-02T16:49:57Z"
+      },
+      {
         "number": 1378,
         "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
@@ -52,6 +62,16 @@
         "requestedAt": "2026-12-15T20:43:49Z"
       },
       {
+        "number": 1286,
+        "title": "feat(monitoring): [medium] add traffic generator health panel",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-16T13:25:04Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -84,6 +104,16 @@
     ],
     "pippokr": [
       {
+        "number": 1283,
+        "title": "feat(fibre-load): [high] prepare continuous write and E2E load services",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1283",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-02T16:49:58Z"
+      },
+      {
         "number": 1378,
         "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
@@ -102,6 +132,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-14T09:32:46Z"
+      },
+      {
+        "number": 1286,
+        "title": "feat(monitoring): [medium] add traffic generator health panel",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-16T13:25:05Z"
       }
     ],
     "damiannolan": [
@@ -978,5 +1018,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T13:21:35.815Z"
+  "fetchedAt": "2026-12-16T13:26:35.995Z"
 }
