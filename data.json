@@ -72,26 +72,6 @@
         "requestedAt": "2026-12-16T13:25:04Z"
       },
       {
-        "number": 1445,
-        "title": "chore(eden): [high] bump ev-node to v1.5.1 on eden testnet and mainnet",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1445",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-16T13:52:39Z"
-      },
-      {
-        "number": 1446,
-        "title": "fix(eden): [high] spell out ansible_ssh_host per host so delegated tasks reach them",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1446",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-16T14:49:57Z"
-      },
-      {
         "number": 1447,
         "title": "fix(ansible): [high] reuse installed DA tokens during rolling updates",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
@@ -192,6 +172,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-16T15:14:03Z"
+      },
+      {
+        "number": 1448,
+        "title": "feat(fibre-load): [high] configure Corto generator host access and monitoring",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1448",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-16T15:17:03Z"
       }
     ],
     "damiannolan": [
@@ -1068,5 +1058,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T15:17:04.080Z"
+  "fetchedAt": "2026-12-16T15:22:03.836Z"
 }
