@@ -176,6 +176,46 @@
         "requestedAt": "2026-12-15T15:59:43Z"
       },
       {
+        "number": 8965,
+        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:08:20Z"
+      },
+      {
+        "number": 8966,
+        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:08:21Z"
+      },
+      {
+        "number": 8967,
+        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:08:34Z"
+      },
+      {
+        "number": 8968,
+        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T16:10:58Z"
+      },
+      {
         "number": 8961,
         "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
@@ -268,6 +308,46 @@
         "requestedAt": "2026-12-16T12:59:25Z"
       },
       {
+        "number": 8965,
+        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:08:19Z"
+      },
+      {
+        "number": 8966,
+        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:08:20Z"
+      },
+      {
+        "number": 8967,
+        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:08:33Z"
+      },
+      {
+        "number": 8968,
+        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T16:10:57Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -358,6 +438,46 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T12:39:11Z"
+      },
+      {
+        "number": 8965,
+        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:08:18Z"
+      },
+      {
+        "number": 8966,
+        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:08:19Z"
+      },
+      {
+        "number": 8967,
+        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:08:32Z"
+      },
+      {
+        "number": 8968,
+        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T16:10:56Z"
       },
       {
         "number": 8961,
@@ -532,6 +652,46 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T12:39:10Z"
+      },
+      {
+        "number": 8965,
+        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T16:08:17Z"
+      },
+      {
+        "number": 8966,
+        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T16:08:18Z"
+      },
+      {
+        "number": 8967,
+        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T16:08:31Z"
+      },
+      {
+        "number": 8968,
+        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T16:10:54Z"
       },
       {
         "number": 3939,
@@ -1068,5 +1228,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T16:07:04.451Z"
+  "fetchedAt": "2026-12-16T16:12:04.960Z"
 }
