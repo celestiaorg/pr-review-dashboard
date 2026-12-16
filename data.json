@@ -134,16 +134,6 @@
         "requestedAt": "2026-12-09T10:08:26Z"
       },
       {
-        "number": 1423,
-        "title": "feat(iam): [high] scope Relay deploy roles to GitHub environments",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1423",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-14T09:32:46Z"
-      },
-      {
         "number": 1286,
         "title": "feat(monitoring): [medium] add traffic generator health panel",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
@@ -266,16 +256,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-10T14:19:58Z"
-      },
-      {
-        "number": 1199,
-        "title": "fix(types): [high] don't panic in NamespaceData::verify on an oversized DAH",
-        "url": "https://github.com/celestiaorg/lumina/pull/1199",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-11T10:49:07Z"
       },
       {
         "number": 8954,
@@ -702,16 +682,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:10:54Z"
-      },
-      {
-        "number": 1195,
-        "title": "feat(types): [high] add proof of all sequences of a namespace revealing only their first shares",
-        "url": "https://github.com/celestiaorg/lumina/pull/1195",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:33:19Z"
       },
       {
         "number": 3941,
@@ -1238,5 +1208,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T17:07:05.721Z"
+  "fetchedAt": "2026-12-16T17:12:05.513Z"
 }
