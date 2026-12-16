@@ -448,6 +448,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T17:05:22Z"
+      },
+      {
+        "number": 8890,
+        "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
+        "repo": "celestia-app",
+        "author": "ofri-peretz",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-08T08:14:16Z"
       }
     ],
     "renaynay": [
@@ -1118,5 +1128,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T21:22:31.157Z"
+  "fetchedAt": "2026-12-16T21:27:31.106Z"
 }
