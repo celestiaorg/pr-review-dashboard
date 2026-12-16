@@ -486,16 +486,6 @@
         "requestedAt": "2026-12-11T17:07:49Z"
       },
       {
-        "number": 71,
-        "title": "fix(server): [medium] log Fibre upload failures and count direct uploads",
-        "url": "https://github.com/celestiaorg/fibre-gateway/pull/71",
-        "repo": "fibre-gateway",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-16T10:05:22Z"
-      },
-      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -750,16 +740,6 @@
         "requestedAt": "2026-12-11T17:07:41Z"
       },
       {
-        "number": 71,
-        "title": "fix(server): [medium] log Fibre upload failures and count direct uploads",
-        "url": "https://github.com/celestiaorg/fibre-gateway/pull/71",
-        "repo": "fibre-gateway",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-16T10:05:21Z"
-      },
-      {
         "number": 1212,
         "title": "perf(client,rpc): [high] validate headers from RPC once",
         "url": "https://github.com/celestiaorg/lumina/pull/1212",
@@ -998,5 +978,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T13:16:35.750Z"
+  "fetchedAt": "2026-12-16T13:21:35.815Z"
 }
