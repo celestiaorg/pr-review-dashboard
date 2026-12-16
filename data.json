@@ -214,16 +214,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T16:38:53Z"
       }
     ],
     "ninabarbakadze": [
@@ -346,26 +336,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T16:38:52Z"
-      },
-      {
-        "number": 3939,
-        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.16.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T09:27:35Z"
       }
     ],
     "rach-id": [
@@ -468,26 +438,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-15T16:38:51Z"
-      },
-      {
-        "number": 3939,
-        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.16.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T09:27:34Z"
       }
     ],
     "renaynay": [
@@ -624,26 +574,6 @@
     ],
     "rootulp": [
       {
-        "number": 1442,
-        "title": "feat(websites): [high] codify the celestia.org Cloudflare WAF custom rules",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1442",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T10:10:06Z"
-      },
-      {
-        "number": 8956,
-        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T12:39:10Z"
-      },
-      {
         "number": 8965,
         "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
@@ -692,26 +622,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:33:19Z"
-      },
-      {
-        "number": 3939,
-        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.16.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T09:27:33Z"
-      },
-      {
-        "number": 8961,
-        "title": "fix(fibre): [medium] index object shards before the PUT so cancelled uploads are pruned (backport #8922)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8961",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T15:52:21Z"
       }
     ],
     "vgonkivs": [
@@ -1228,5 +1138,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T16:37:05.482Z"
+  "fetchedAt": "2026-12-16T16:42:05.053Z"
 }
