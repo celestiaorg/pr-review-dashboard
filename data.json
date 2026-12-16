@@ -178,6 +178,16 @@
         "requestedAt": "2026-12-15T16:57:40Z"
       },
       {
+        "number": 8956,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T12:39:12Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -258,6 +268,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-15T16:57:39Z"
+      },
+      {
+        "number": 8956,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T12:39:11Z"
       },
       {
         "number": 3935,
@@ -422,6 +442,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T10:10:06Z"
+      },
+      {
+        "number": 8956,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T12:39:10Z"
       },
       {
         "number": 3935,
@@ -978,5 +1008,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T12:36:35.504Z"
+  "fetchedAt": "2026-12-16T12:41:35.103Z"
 }
