@@ -216,16 +216,6 @@
         "requestedAt": "2026-12-16T17:05:24Z"
       },
       {
-        "number": 8970,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T23:02:25Z"
-      },
-      {
         "number": 8971,
         "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v11.x backport of #8936)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8971",
@@ -234,6 +224,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T23:02:45Z"
+      },
+      {
+        "number": 3949,
+        "title": "test(evidence): [low] allow gossip assertions to wait for rebroadcast (backport #3366)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3949",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T23:33:24Z"
+      },
+      {
+        "number": 3948,
+        "title": "fix(light/store/db): [high] close iterator before writing the prune batch (backport #3927)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3948",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T23:33:38Z"
       }
     ],
     "ninabarbakadze": [
@@ -348,16 +358,6 @@
         "requestedAt": "2026-12-16T17:05:23Z"
       },
       {
-        "number": 8970,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T23:02:24Z"
-      },
-      {
         "number": 8971,
         "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v11.x backport of #8936)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8971",
@@ -366,6 +366,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-16T23:02:44Z"
+      },
+      {
+        "number": 3949,
+        "title": "test(evidence): [low] allow gossip assertions to wait for rebroadcast (backport #3366)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3949",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T23:33:23Z"
+      },
+      {
+        "number": 3948,
+        "title": "fix(light/store/db): [high] close iterator before writing the prune batch (backport #3927)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3948",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T23:33:37Z"
       },
       {
         "number": 141,
@@ -490,16 +510,6 @@
         "requestedAt": "2026-12-16T17:05:22Z"
       },
       {
-        "number": 8970,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T23:02:23Z"
-      },
-      {
         "number": 8971,
         "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v11.x backport of #8936)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8971",
@@ -508,6 +518,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T23:02:43Z"
+      },
+      {
+        "number": 3949,
+        "title": "test(evidence): [low] allow gossip assertions to wait for rebroadcast (backport #3366)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3949",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T23:33:22Z"
+      },
+      {
+        "number": 3948,
+        "title": "fix(light/store/db): [high] close iterator before writing the prune batch (backport #3927)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3948",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T23:33:36Z"
       },
       {
         "number": 8890,
@@ -1188,5 +1218,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T23:32:32.833Z"
+  "fetchedAt": "2026-12-16T23:37:33.044Z"
 }
