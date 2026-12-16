@@ -52,14 +52,14 @@
         "requestedAt": "2026-12-15T20:43:49Z"
       },
       {
-        "number": 1440,
-        "title": "fix(monitoring): [medium] Alertmanager self-monitoring — scrape its metrics, alert on failed notifications, disable stray clustering",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1440",
+        "number": 1441,
+        "title": "fix(monitoring): [medium] fail closed — manual telemetry plays render the push credential by default",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1441",
         "repo": "infrastructure",
         "author": "pippokr",
         "authorCategory": "coworker",
         "reviewer": "chatton",
-        "requestedAt": "2026-12-16T09:49:57Z"
+        "requestedAt": "2026-12-16T09:52:00Z"
       },
       {
         "number": 226,
@@ -134,26 +134,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-15T15:59:43Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T15:59:45Z"
-      },
-      {
-        "number": 8964,
-        "title": "feat(fibre): [medium] download admission slot wait metric and shard-sized read buffer",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8964",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T16:57:41Z"
       },
       {
         "number": 22,
@@ -1161,7 +1141,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1440,
+      "title": "fix(monitoring): [medium] Alertmanager self-monitoring — scrape its metrics, alert on failed notifications, disable stray clustering",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1440",
+      "repo": "infrastructure",
+      "author": "pippokr",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-16T09:49:47Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1218,5 +1208,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T09:51:33.339Z"
+  "fetchedAt": "2026-12-16T09:56:32.563Z"
 }
