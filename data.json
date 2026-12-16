@@ -950,16 +950,6 @@
     ],
     "walldiss": [
       {
-        "number": 1195,
-        "title": "feat(types): [high] add proof of all sequences of a namespace revealing only their first shares",
-        "url": "https://github.com/celestiaorg/lumina/pull/1195",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-11T10:49:04Z"
-      },
-      {
         "number": 1199,
         "title": "fix(types): [high] don't panic in NamespaceData::verify on an oversized DAH",
         "url": "https://github.com/celestiaorg/lumina/pull/1199",
@@ -1208,5 +1198,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T18:07:06.540Z"
+  "fetchedAt": "2026-12-16T18:12:06.697Z"
 }
