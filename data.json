@@ -507,7 +507,7 @@
       },
       {
         "number": 71,
-        "title": "fix(server): [medium] log direct upload failures and count direct Put outcomes",
+        "title": "fix(server): [medium] log Fibre upload failures and count direct uploads",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/71",
         "repo": "fibre-gateway",
         "author": "renaynay",
@@ -771,7 +771,7 @@
       },
       {
         "number": 71,
-        "title": "fix(server): [medium] log direct upload failures and count direct Put outcomes",
+        "title": "fix(server): [medium] log Fibre upload failures and count direct uploads",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/71",
         "repo": "fibre-gateway",
         "author": "renaynay",
@@ -1008,5 +1008,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T12:41:35.103Z"
+  "fetchedAt": "2026-12-16T12:46:35.494Z"
 }
