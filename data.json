@@ -214,6 +214,36 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T09:26:01Z"
+      },
+      {
+        "number": 3938,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.7 to 1.21.9",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3938",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T09:27:11Z"
+      },
+      {
+        "number": 3939,
+        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.15.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T09:27:36Z"
+      },
+      {
+        "number": 3940,
+        "title": "build(deps): [high] bump go.opentelemetry.io/otel/exporters/stdout/stdouttrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3940",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T09:27:39Z"
       }
     ],
     "ninabarbakadze": [
@@ -346,6 +376,36 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-16T09:26:00Z"
+      },
+      {
+        "number": 3938,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.7 to 1.21.9",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3938",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T09:27:10Z"
+      },
+      {
+        "number": 3939,
+        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.15.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T09:27:35Z"
+      },
+      {
+        "number": 3940,
+        "title": "build(deps): [high] bump go.opentelemetry.io/otel/exporters/stdout/stdouttrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3940",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T09:27:38Z"
       }
     ],
     "rach-id": [
@@ -458,6 +518,36 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T09:25:59Z"
+      },
+      {
+        "number": 3938,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.7 to 1.21.9",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3938",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T09:27:09Z"
+      },
+      {
+        "number": 3939,
+        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.15.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T09:27:34Z"
+      },
+      {
+        "number": 3940,
+        "title": "build(deps): [high] bump go.opentelemetry.io/otel/exporters/stdout/stdouttrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3940",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T09:27:37Z"
       }
     ],
     "renaynay": [
@@ -652,6 +742,36 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T09:25:58Z"
+      },
+      {
+        "number": 3938,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.7 to 1.21.9",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3938",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T09:27:08Z"
+      },
+      {
+        "number": 3939,
+        "title": "build(deps): [high] bump github.com/golangci/golangci-lint/v2 from 2.9.0 to 2.15.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3939",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T09:27:33Z"
+      },
+      {
+        "number": 3940,
+        "title": "build(deps): [high] bump go.opentelemetry.io/otel/exporters/stdout/stdouttrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3940",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T09:27:36Z"
       }
     ],
     "vgonkivs": [
@@ -1168,5 +1288,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T09:26:03.379Z"
+  "fetchedAt": "2026-12-16T09:31:03.880Z"
 }
