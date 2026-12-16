@@ -206,16 +206,6 @@
         "requestedAt": "2026-12-16T16:10:58Z"
       },
       {
-        "number": 3931,
-        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T16:42:36Z"
-      },
-      {
         "number": 3942,
         "title": "build(deps): [high] bump golangci-lint from v2.9.0 to v2.16.0",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3942",
@@ -336,16 +326,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-16T16:10:57Z"
-      },
-      {
-        "number": 3931,
-        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T16:42:35Z"
       },
       {
         "number": 3942,
@@ -478,16 +458,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 3931,
-        "title": "feat(p2p): [low] advertise the app release after initial state sync on v0.42.x",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3931",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T16:42:34Z"
       },
       {
         "number": 3942,
@@ -682,16 +652,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:10:54Z"
-      },
-      {
-        "number": 3941,
-        "title": "fix(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (backport #3923)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3941",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:42:38Z"
       }
     ],
     "vgonkivs": [
@@ -1188,5 +1148,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T20:02:08.335Z"
+  "fetchedAt": "2026-12-16T20:07:08.477Z"
 }
