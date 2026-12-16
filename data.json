@@ -52,16 +52,6 @@
         "requestedAt": "2026-12-15T20:43:49Z"
       },
       {
-        "number": 1442,
-        "title": "feat(websites): [high] codify the celestia.org Cloudflare WAF custom rules",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1442",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-16T10:00:27Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -583,6 +573,16 @@
       }
     ],
     "rootulp": [
+      {
+        "number": 1442,
+        "title": "feat(websites): [high] codify the celestia.org Cloudflare WAF custom rules",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1442",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-16T10:10:06Z"
+      },
       {
         "number": 3932,
         "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.4",
@@ -1153,13 +1153,13 @@
   },
   "unassigned": [
     {
-      "number": 1441,
-      "title": "fix(monitoring): [medium] fail closed — manual telemetry plays render the push credential by default",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1441",
-      "repo": "infrastructure",
-      "author": "pippokr",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-16T09:51:51Z"
+      "number": 24,
+      "title": "chore(deps): bump the go_modules group across 2 directories with 4 updates",
+      "url": "https://github.com/celestiaorg/hyperlane-cosmos/pull/24",
+      "repo": "hyperlane-cosmos",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-16T10:06:41Z"
     }
   ],
   "teamMembers": [
@@ -1218,5 +1218,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T10:06:32.870Z"
+  "fetchedAt": "2026-12-16T10:11:33.854Z"
 }
