@@ -92,6 +92,26 @@
         "requestedAt": "2026-12-16T14:49:57Z"
       },
       {
+        "number": 1447,
+        "title": "fix(ansible): [high] reuse installed DA tokens during rolling updates",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-16T15:14:02Z"
+      },
+      {
+        "number": 1448,
+        "title": "feat(fibre-load): [high] configure Corto generator host access and monitoring",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1448",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-16T15:17:02Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -162,6 +182,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-16T13:25:05Z"
+      },
+      {
+        "number": 1447,
+        "title": "fix(ansible): [high] reuse installed DA tokens during rolling updates",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
+        "repo": "infrastructure",
+        "author": "auricom",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-16T15:14:03Z"
       }
     ],
     "damiannolan": [
@@ -1038,5 +1068,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T15:12:04.021Z"
+  "fetchedAt": "2026-12-16T15:17:04.080Z"
 }
