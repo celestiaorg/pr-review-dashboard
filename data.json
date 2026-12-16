@@ -302,16 +302,6 @@
         "requestedAt": "2026-12-15T20:43:38Z"
       },
       {
-        "number": 5470,
-        "title": "ci(fuzz): [low] retry module downloads before fuzzing",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5470",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-16T01:06:04Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -453,16 +443,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-11T17:07:49Z"
-      },
-      {
-        "number": 5470,
-        "title": "ci(fuzz): [low] retry module downloads before fuzzing",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5470",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-16T01:06:02Z"
       },
       {
         "number": 68,
@@ -729,16 +709,6 @@
         "requestedAt": "2026-12-15T00:14:23Z"
       },
       {
-        "number": 5470,
-        "title": "ci(fuzz): [low] retry module downloads before fuzzing",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5470",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-16T01:06:03Z"
-      },
-      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -967,5 +937,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T01:10:28.432Z"
+  "fetchedAt": "2026-12-16T01:15:28.423Z"
 }
