@@ -52,14 +52,14 @@
         "requestedAt": "2026-12-15T20:43:49Z"
       },
       {
-        "number": 1441,
-        "title": "fix(monitoring): [medium] fail closed — manual telemetry plays render the push credential by default",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1441",
+        "number": 1442,
+        "title": "feat(websites): [high] codify the celestia.org Cloudflare WAF custom rules",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1442",
         "repo": "infrastructure",
         "author": "pippokr",
         "authorCategory": "coworker",
         "reviewer": "chatton",
-        "requestedAt": "2026-12-16T09:52:00Z"
+        "requestedAt": "2026-12-16T10:00:27Z"
       },
       {
         "number": 226,
@@ -1143,13 +1143,13 @@
   },
   "unassigned": [
     {
-      "number": 1440,
-      "title": "fix(monitoring): [medium] Alertmanager self-monitoring — scrape its metrics, alert on failed notifications, disable stray clustering",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1440",
+      "number": 1441,
+      "title": "fix(monitoring): [medium] fail closed — manual telemetry plays render the push credential by default",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1441",
       "repo": "infrastructure",
       "author": "pippokr",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-16T09:49:47Z"
+      "waitingSince": "2026-12-16T09:51:51Z"
     }
   ],
   "teamMembers": [
@@ -1208,5 +1208,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T09:56:32.563Z"
+  "fetchedAt": "2026-12-16T10:01:33.160Z"
 }
