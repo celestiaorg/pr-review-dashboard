@@ -214,6 +214,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T17:05:24Z"
+      },
+      {
+        "number": 8970,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-16T23:02:25Z"
       }
     ],
     "ninabarbakadze": [
@@ -326,6 +336,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-16T17:05:23Z"
+      },
+      {
+        "number": 8970,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-16T23:02:24Z"
       },
       {
         "number": 141,
@@ -448,6 +468,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T17:05:22Z"
+      },
+      {
+        "number": 8970,
+        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v12.x backport of #8936)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8970",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-16T23:02:23Z"
       },
       {
         "number": 8890,
@@ -1071,7 +1101,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 8971,
+      "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v11.x backport of #8936)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8971",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-16T23:02:29Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1128,5 +1168,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-16T22:57:32.081Z"
+  "fetchedAt": "2026-12-16T23:02:35.406Z"
 }
