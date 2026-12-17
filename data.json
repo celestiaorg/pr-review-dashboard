@@ -444,16 +444,6 @@
     ],
     "rootulp": [
       {
-        "number": 8965,
-        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:08:17Z"
-      },
-      {
         "number": 8966,
         "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
@@ -958,5 +948,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:44:32.598Z"
+  "fetchedAt": "2026-12-17T23:45:13.597Z"
 }
