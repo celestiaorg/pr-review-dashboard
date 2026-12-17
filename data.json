@@ -126,16 +126,6 @@
     ],
     "damiannolan": [
       {
-        "number": 8966,
-        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T16:08:21Z"
-      },
-      {
         "number": 8967,
         "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
@@ -1158,5 +1148,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T10:18:22.821Z"
+  "fetchedAt": "2026-12-17T10:23:22.734Z"
 }
