@@ -134,6 +134,46 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
+      },
+      {
+        "number": 8976,
+        "title": "chore(deps): [high] bump rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8976",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T17:36:46Z"
+      },
+      {
+        "number": 8975,
+        "title": "chore(deps): [high] bump nmt to v0.24.6",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T17:37:03Z"
+      },
+      {
+        "number": 8974,
+        "title": "chore(deps): [high] bump celestia-core to v0.43.3",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8974",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T17:37:13Z"
+      },
+      {
+        "number": 8973,
+        "title": "chore(deps): [high] bump celestia-core to v0.42.13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8973",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T17:37:28Z"
       }
     ],
     "ninabarbakadze": [
@@ -226,6 +266,46 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
+      },
+      {
+        "number": 8976,
+        "title": "chore(deps): [high] bump rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8976",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T17:36:45Z"
+      },
+      {
+        "number": 8975,
+        "title": "chore(deps): [high] bump nmt to v0.24.6",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T17:37:02Z"
+      },
+      {
+        "number": 8974,
+        "title": "chore(deps): [high] bump celestia-core to v0.43.3",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8974",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T17:37:12Z"
+      },
+      {
+        "number": 8973,
+        "title": "chore(deps): [high] bump celestia-core to v0.42.13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8973",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T17:37:26Z"
       }
     ],
     "rach-id": [
@@ -298,6 +378,46 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
+      },
+      {
+        "number": 8976,
+        "title": "chore(deps): [high] bump rsmt2d to v0.15.5",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8976",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T17:36:44Z"
+      },
+      {
+        "number": 8975,
+        "title": "chore(deps): [high] bump nmt to v0.24.6",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T17:37:01Z"
+      },
+      {
+        "number": 8974,
+        "title": "chore(deps): [high] bump celestia-core to v0.43.3",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8974",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T17:37:11Z"
+      },
+      {
+        "number": 8973,
+        "title": "chore(deps): [high] bump celestia-core to v0.42.13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8973",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T17:37:25Z"
       },
       {
         "number": 8890,
@@ -958,5 +1078,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T17:33:57.846Z"
+  "fetchedAt": "2026-12-17T17:38:57.485Z"
 }
