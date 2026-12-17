@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-10T11:11:06Z"
       },
       {
-        "number": 1286,
-        "title": "feat(monitoring): [medium] add Corto traffic generator health panel and alert",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
-        "repo": "infrastructure",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-16T13:25:04Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -82,16 +72,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-09T10:08:26Z"
-      },
-      {
-        "number": 1286,
-        "title": "feat(monitoring): [medium] add Corto traffic generator health panel and alert",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
-        "repo": "infrastructure",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-16T13:25:05Z"
       }
     ],
     "damiannolan": [
@@ -236,6 +216,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
+      },
+      {
+        "number": 1216,
+        "title": "feat(rpc): [medium] release v1.4.0 with request-ID timeout logging",
+        "url": "https://github.com/celestiaorg/lumina/pull/1216",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T16:32:45Z"
       }
     ],
     "rach-id": [
@@ -360,6 +350,16 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-11T17:07:41Z"
+      },
+      {
+        "number": 1216,
+        "title": "feat(rpc): [medium] release v1.4.0 with request-ID timeout logging",
+        "url": "https://github.com/celestiaorg/lumina/pull/1216",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-17T16:32:27Z"
       },
       {
         "number": 66,
@@ -770,6 +770,16 @@
         "requestedAt": "2026-12-16T12:59:24Z"
       },
       {
+        "number": 1216,
+        "title": "feat(rpc): [medium] release v1.4.0 with request-ID timeout logging",
+        "url": "https://github.com/celestiaorg/lumina/pull/1216",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-17T16:32:43Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -998,5 +1008,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T16:28:56.888Z"
+  "fetchedAt": "2026-12-17T16:33:57.475Z"
 }
