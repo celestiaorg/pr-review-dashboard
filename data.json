@@ -42,16 +42,6 @@
         "requestedAt": "2026-12-16T13:25:04Z"
       },
       {
-        "number": 1449,
-        "title": "security(common): [high] deny the kTLS kernel module fleet-wide (CVE-2026-145930)",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1449",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-17T15:33:38Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -532,6 +522,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:10:54Z"
+      },
+      {
+        "number": 1449,
+        "title": "security(common): [high] deny the kTLS kernel module fleet-wide (CVE-2026-145930)",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1449",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-17T15:36:14Z"
       }
     ],
     "vgonkivs": [
@@ -1028,5 +1028,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T15:33:56.107Z"
+  "fetchedAt": "2026-12-17T15:38:56.195Z"
 }
