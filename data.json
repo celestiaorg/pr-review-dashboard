@@ -444,16 +444,6 @@
     ],
     "rootulp": [
       {
-        "number": 8966,
-        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:08:18Z"
-      },
-      {
         "number": 8968,
         "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
@@ -948,5 +938,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:45:13.597Z"
+  "fetchedAt": "2026-12-17T23:50:13.583Z"
 }
