@@ -122,29 +122,9 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-16T13:25:05Z"
-      },
-      {
-        "number": 1447,
-        "title": "fix(eden): [high] reuse installed DA tokens during rolling updates",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-16T15:14:03Z"
       }
     ],
     "damiannolan": [
-      {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-15T15:59:43Z"
-      },
       {
         "number": 8965,
         "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
@@ -1188,5 +1168,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T09:53:22.095Z"
+  "fetchedAt": "2026-12-17T09:58:22.187Z"
 }
