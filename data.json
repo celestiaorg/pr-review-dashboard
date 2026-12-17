@@ -148,26 +148,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-10T14:19:58Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-14T16:24:25Z"
-      },
-      {
         "number": 8964,
         "title": "feat(fibre): [medium] download admission slot wait metric and shard-sized read buffer",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8964",
@@ -278,26 +258,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T20:46:32Z"
-      },
-      {
-        "number": 8925,
-        "title": "chore(fibre): [low] build targets, Dockerfile, release archive and README for fibre-readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8925",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-10T14:19:57Z"
-      },
-      {
-        "number": 8954,
-        "title": "feat(fibre): [medium] readiness network check against a reference node",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8954",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-14T16:24:24Z"
       },
       {
         "number": 8946,
@@ -1058,5 +1018,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T13:28:54.347Z"
+  "fetchedAt": "2026-12-17T13:33:54.058Z"
 }
