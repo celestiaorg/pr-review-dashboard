@@ -299,7 +299,7 @@
       },
       {
         "number": 1212,
-        "title": "perf(client,rpc): [high] validate headers from RPC once",
+        "title": "perf(client,rpc): [high] validate headers from RPC once instead of several times",
         "url": "https://github.com/celestiaorg/lumina/pull/1212",
         "repo": "lumina",
         "author": "citizen-stig",
@@ -981,7 +981,7 @@
     "walldiss": [
       {
         "number": 1212,
-        "title": "perf(client,rpc): [high] validate headers from RPC once",
+        "title": "perf(client,rpc): [high] validate headers from RPC once instead of several times",
         "url": "https://github.com/celestiaorg/lumina/pull/1212",
         "repo": "lumina",
         "author": "citizen-stig",
@@ -1218,5 +1218,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T08:43:22.796Z"
+  "fetchedAt": "2026-12-17T08:48:22.021Z"
 }
