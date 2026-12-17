@@ -114,36 +114,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
-      },
-      {
-        "number": 8981,
-        "title": "fix(cmd): [medium] write the evidence params the param filter accepts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8981",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-17T22:53:19Z"
-      },
-      {
-        "number": 8980,
-        "title": "feat(cmd): [medium] create ML-DSA-65 consensus keys in init",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8980",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-17T22:53:56Z"
-      },
-      {
-        "number": 8979,
-        "title": "feat(cmd): [medium] create ML-DSA-65 account keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8979",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-17T22:54:54Z"
       }
     ],
     "ninabarbakadze": [
@@ -238,36 +208,6 @@
         "requestedAt": "2026-12-17T14:13:38Z"
       },
       {
-        "number": 8981,
-        "title": "fix(cmd): [medium] write the evidence params the param filter accepts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8981",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T22:53:18Z"
-      },
-      {
-        "number": 8980,
-        "title": "feat(cmd): [medium] create ML-DSA-65 consensus keys in init",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8980",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T22:53:56Z"
-      },
-      {
-        "number": 8979,
-        "title": "feat(cmd): [medium] create ML-DSA-65 account keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8979",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T22:54:53Z"
-      },
-      {
         "number": 1218,
         "title": "chore: [medium] release v1.5.0",
         "url": "https://github.com/celestiaorg/lumina/pull/1218",
@@ -348,36 +288,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8981,
-        "title": "fix(cmd): [medium] write the evidence params the param filter accepts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8981",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-17T22:53:17Z"
-      },
-      {
-        "number": 8980,
-        "title": "feat(cmd): [medium] create ML-DSA-65 consensus keys in init",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8980",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-17T22:53:55Z"
-      },
-      {
-        "number": 8979,
-        "title": "feat(cmd): [medium] create ML-DSA-65 account keys",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8979",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-17T22:54:53Z"
       },
       {
         "number": 8890,
@@ -532,16 +442,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:10:54Z"
-      },
-      {
-        "number": 1453,
-        "title": "fix(monitoring): [high] watch every loaded alert-rules file in the deploy filters",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1453",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-17T21:45:21Z"
       }
     ],
     "vgonkivs": [
@@ -1028,5 +928,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:04:32.378Z"
+  "fetchedAt": "2026-12-17T23:09:32.385Z"
 }
