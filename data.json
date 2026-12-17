@@ -104,16 +104,6 @@
     ],
     "pippokr": [
       {
-        "number": 1283,
-        "title": "feat(fibre-load): [high] prepare continuous write and E2E load services",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1283",
-        "repo": "infrastructure",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-02T16:49:58Z"
-      },
-      {
         "number": 1378,
         "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
@@ -1198,5 +1188,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T09:43:21.825Z"
+  "fetchedAt": "2026-12-17T09:48:22.197Z"
 }
