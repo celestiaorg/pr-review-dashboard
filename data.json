@@ -33,7 +33,7 @@
       },
       {
         "number": 1286,
-        "title": "feat(monitoring): [medium] add traffic generator health panel",
+        "title": "feat(monitoring): [medium] add Corto traffic generator health panel and alert",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
         "repo": "infrastructure",
         "author": "renaynay",
@@ -85,7 +85,7 @@
       },
       {
         "number": 1286,
-        "title": "feat(monitoring): [medium] add traffic generator health panel",
+        "title": "feat(monitoring): [medium] add Corto traffic generator health panel and alert",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
         "repo": "infrastructure",
         "author": "renaynay",
@@ -1018,5 +1018,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T14:58:55.626Z"
+  "fetchedAt": "2026-12-17T15:03:55.711Z"
 }
