@@ -313,7 +313,7 @@
     "renaynay": [
       {
         "number": 5464,
-        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bootstrapper bridge nodes",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -487,7 +487,7 @@
       },
       {
         "number": 5464,
-        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bridge nodes",
+        "title": "feat(nodebuilder/p2p): [high] enable AutoTLS Secure WebSockets on bootstrapper bridge nodes",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5464",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -948,5 +948,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T20:19:30.033Z"
+  "fetchedAt": "2026-12-17T20:24:29.653Z"
 }
