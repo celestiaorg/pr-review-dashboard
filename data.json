@@ -32,6 +32,16 @@
         "requestedAt": "2026-12-10T11:11:06Z"
       },
       {
+        "number": 1450,
+        "title": "feat(da-proxy): [high] run adapter evaluator v0.2.0 with bulk-sync reads on mainnet",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1450",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-17T17:04:43Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -72,6 +82,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-09T10:08:26Z"
+      },
+      {
+        "number": 1450,
+        "title": "feat(da-proxy): [high] run adapter evaluator v0.2.0 with bulk-sync reads on mainnet",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1450",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-17T17:04:30Z"
       }
     ],
     "damiannolan": [
@@ -918,5 +938,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T17:03:57.397Z"
+  "fetchedAt": "2026-12-17T17:08:57.571Z"
 }
