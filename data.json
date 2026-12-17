@@ -144,6 +144,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
+      },
+      {
+        "number": 8972,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks (backport #8956)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8972",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T10:45:44Z"
       }
     ],
     "ninabarbakadze": [
@@ -186,16 +196,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:57:40Z"
-      },
-      {
-        "number": 8956,
-        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-16T12:39:12Z"
       },
       {
         "number": 1212,
@@ -286,6 +286,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-15T16:26:37Z"
+      },
+      {
+        "number": 8972,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks (backport #8956)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8972",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T10:45:43Z"
       }
     ],
     "rach-id": [
@@ -338,16 +348,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-15T16:57:39Z"
-      },
-      {
-        "number": 8956,
-        "title": "test(hyperlane): [high] integrate and exercise composed hooks",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8956",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-16T12:39:11Z"
       },
       {
         "number": 8965,
@@ -418,6 +418,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T23:33:36Z"
+      },
+      {
+        "number": 8972,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks (backport #8956)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8972",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T10:45:42Z"
       },
       {
         "number": 8890,
@@ -592,6 +602,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:10:54Z"
+      },
+      {
+        "number": 8972,
+        "title": "test(hyperlane): [high] integrate and exercise composed hooks (backport #8956)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8972",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-17T10:45:41Z"
       }
     ],
     "vgonkivs": [
@@ -1088,5 +1108,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T10:43:22.688Z"
+  "fetchedAt": "2026-12-17T10:48:22.889Z"
 }
