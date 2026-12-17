@@ -206,16 +206,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 1217,
-        "title": "ci(release): [high] allow releasing main as v1.5.0",
-        "url": "https://github.com/celestiaorg/lumina/pull/1217",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T20:32:18Z"
       }
     ],
     "rach-id": [
@@ -700,16 +690,6 @@
         "requestedAt": "2026-12-16T12:59:24Z"
       },
       {
-        "number": 1217,
-        "title": "ci(release): [high] allow releasing main as v1.5.0",
-        "url": "https://github.com/celestiaorg/lumina/pull/1217",
-        "repo": "lumina",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-17T20:32:17Z"
-      },
-      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -938,5 +918,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T22:39:31.412Z"
+  "fetchedAt": "2026-12-17T22:44:31.784Z"
 }
