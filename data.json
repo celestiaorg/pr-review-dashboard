@@ -236,16 +236,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 141,
-        "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
-        "url": "https://github.com/celestiaorg/da-proxy/pull/141",
-        "repo": "da-proxy",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T16:26:37Z"
       }
     ],
     "rach-id": [
@@ -726,16 +716,6 @@
         "requestedAt": "2026-12-15T01:44:15Z"
       },
       {
-        "number": 141,
-        "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
-        "url": "https://github.com/celestiaorg/da-proxy/pull/141",
-        "repo": "da-proxy",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-15T16:26:36Z"
-      },
-      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -1028,5 +1008,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T15:53:56.074Z"
+  "fetchedAt": "2026-12-17T15:58:55.995Z"
 }
