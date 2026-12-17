@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-10T11:11:06Z"
       },
       {
-        "number": 1423,
-        "title": "feat(iam): [high] scope Relay deploy roles to GitHub environments",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1423",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-14T09:32:45Z"
-      },
-      {
         "number": 1286,
         "title": "feat(monitoring): [medium] add traffic generator health panel",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
@@ -50,16 +40,6 @@
         "authorCategory": "coworker",
         "reviewer": "chatton",
         "requestedAt": "2026-12-16T13:25:04Z"
-      },
-      {
-        "number": 1447,
-        "title": "fix(eden): [high] reuse installed DA tokens during rolling updates",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1447",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-16T15:14:02Z"
       },
       {
         "number": 226,
@@ -1038,5 +1018,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T14:33:54.665Z"
+  "fetchedAt": "2026-12-17T14:38:54.904Z"
 }
