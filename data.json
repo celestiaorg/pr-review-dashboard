@@ -114,6 +114,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
+      },
+      {
+        "number": 8982,
+        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T23:34:41Z"
       }
     ],
     "ninabarbakadze": [
@@ -208,6 +218,16 @@
         "requestedAt": "2026-12-17T14:13:38Z"
       },
       {
+        "number": 8982,
+        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T23:34:40Z"
+      },
+      {
         "number": 1218,
         "title": "chore: [medium] release v1.5.0",
         "url": "https://github.com/celestiaorg/lumina/pull/1218",
@@ -288,6 +308,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
+      },
+      {
+        "number": 8982,
+        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T23:34:39Z"
       },
       {
         "number": 8890,
@@ -871,17 +901,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 8982,
-      "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-17T23:34:26Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -938,5 +958,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:34:32.341Z"
+  "fetchedAt": "2026-12-17T23:39:32.219Z"
 }
