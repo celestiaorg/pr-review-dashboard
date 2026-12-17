@@ -134,16 +134,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T16:10:58Z"
-      },
-      {
-        "number": 8975,
-        "title": "chore(deps): [high] bump nmt to v0.24.6",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-17T17:37:03Z"
       }
     ],
     "ninabarbakadze": [
@@ -236,16 +226,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 8975,
-        "title": "chore(deps): [high] bump nmt to v0.24.6",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T17:37:02Z"
       }
     ],
     "rach-id": [
@@ -318,16 +298,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8975,
-        "title": "chore(deps): [high] bump nmt to v0.24.6",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8975",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-17T17:37:01Z"
       },
       {
         "number": 8890,
@@ -482,16 +452,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-16T16:08:18Z"
-      },
-      {
-        "number": 8967,
-        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:08:31Z"
       },
       {
         "number": 8968,
@@ -988,5 +948,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T19:49:28.957Z"
+  "fetchedAt": "2026-12-17T19:54:29.388Z"
 }
