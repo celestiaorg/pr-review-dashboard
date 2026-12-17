@@ -154,36 +154,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-16T17:05:24Z"
-      },
-      {
-        "number": 8971,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and golang.org/x/net to v0.64.0 (v11.x backport of #8936)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8971",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T23:02:45Z"
-      },
-      {
-        "number": 3949,
-        "title": "test(evidence): [low] allow gossip assertions to wait for rebroadcast (backport #3366)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3949",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T23:33:24Z"
-      },
-      {
-        "number": 3948,
-        "title": "fix(light/store/db): [high] close iterator before writing the prune batch (backport #3927)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3948",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T23:33:38Z"
       }
     ],
     "ninabarbakadze": [
@@ -1148,5 +1118,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T10:23:22.734Z"
+  "fetchedAt": "2026-12-17T10:28:22.989Z"
 }
