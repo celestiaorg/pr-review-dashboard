@@ -258,6 +258,16 @@
         "requestedAt": "2026-12-17T13:53:30Z"
       },
       {
+        "number": 1206,
+        "title": "chore(nmt-rs): [medium] move nmt-rs into the workspace with its history",
+        "url": "https://github.com/celestiaorg/lumina/pull/1206",
+        "repo": "lumina",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T14:13:38Z"
+      },
+      {
         "number": 141,
         "title": "build(deps): [medium] bump the go_modules group across 2 directories with 1 update",
         "url": "https://github.com/celestiaorg/da-proxy/pull/141",
@@ -1048,5 +1058,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T14:08:55.108Z"
+  "fetchedAt": "2026-12-17T14:13:55.209Z"
 }
