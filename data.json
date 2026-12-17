@@ -238,16 +238,6 @@
         "requestedAt": "2026-12-16T23:33:37Z"
       },
       {
-        "number": 1214,
-        "title": "feat(rpc): [medium] correlate HTTP timeouts with proxy logs by request ID",
-        "url": "https://github.com/celestiaorg/lumina/pull/1214",
-        "repo": "lumina",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T13:52:31Z"
-      },
-      {
         "number": 1215,
         "title": "ci: [low] post CI failures on main to #protocol-ci",
         "url": "https://github.com/celestiaorg/lumina/pull/1215",
@@ -820,16 +810,6 @@
         "requestedAt": "2026-12-16T12:59:24Z"
       },
       {
-        "number": 1214,
-        "title": "feat(rpc): [medium] correlate HTTP timeouts with proxy logs by request ID",
-        "url": "https://github.com/celestiaorg/lumina/pull/1214",
-        "repo": "lumina",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-17T13:52:30Z"
-      },
-      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -1058,5 +1038,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T14:18:54.580Z"
+  "fetchedAt": "2026-12-17T14:23:54.652Z"
 }
