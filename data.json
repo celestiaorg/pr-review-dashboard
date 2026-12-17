@@ -871,7 +871,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 8982,
+      "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-17T23:34:26Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -928,5 +938,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:29:32.249Z"
+  "fetchedAt": "2026-12-17T23:34:32.341Z"
 }
