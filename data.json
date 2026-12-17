@@ -52,16 +52,6 @@
         "requestedAt": "2026-12-14T09:32:45Z"
       },
       {
-        "number": 1439,
-        "title": "feat(da-proxy): [medium] adapter evaluator v0.2.0 with Relay-like bulk-sync reads",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1439",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-15T20:43:49Z"
-      },
-      {
         "number": 1286,
         "title": "feat(monitoring): [medium] add traffic generator health panel",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1286",
@@ -560,16 +550,6 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-11T17:07:41Z"
-      },
-      {
-        "number": 1439,
-        "title": "feat(da-proxy): [medium] adapter evaluator v0.2.0 with Relay-like bulk-sync reads",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1439",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-15T20:43:38Z"
       },
       {
         "number": 66,
@@ -1218,5 +1198,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T09:18:21.727Z"
+  "fetchedAt": "2026-12-17T09:23:21.700Z"
 }
