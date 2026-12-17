@@ -2,16 +2,6 @@
   "reviews": {
     "chatton": [
       {
-        "number": 1283,
-        "title": "feat(fibre-load): [high] prepare continuous write and E2E load services",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1283",
-        "repo": "infrastructure",
-        "author": "renaynay",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T16:49:57Z"
-      },
-      {
         "number": 1378,
         "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
@@ -1068,5 +1058,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T12:53:53.663Z"
+  "fetchedAt": "2026-12-17T12:58:54.187Z"
 }
