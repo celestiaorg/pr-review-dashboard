@@ -52,6 +52,16 @@
         "requestedAt": "2026-12-18T00:14:31Z"
       },
       {
+        "number": 1451,
+        "title": "feat(fibre-gateway): [high] route two testnets by hostname on the shared gateway",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1451",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T13:00:28Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -112,6 +122,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T00:14:31Z"
+      },
+      {
+        "number": 1451,
+        "title": "feat(fibre-gateway): [high] route two testnets by hostname on the shared gateway",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1451",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T13:00:29Z"
       }
     ],
     "damiannolan": [],
@@ -956,5 +976,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T12:56:16.963Z"
+  "fetchedAt": "2026-12-18T13:01:16.909Z"
 }
