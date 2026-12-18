@@ -441,18 +441,7 @@
         "requestedAt": "2026-12-18T11:35:34Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 1456,
-        "title": "feat(corto): [medium] auto-refill the fibre gateway escrow account",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1456",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-18T11:28:04Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -967,5 +956,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T12:41:16.107Z"
+  "fetchedAt": "2026-12-18T12:46:16.577Z"
 }
