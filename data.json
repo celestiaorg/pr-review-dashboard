@@ -52,6 +52,26 @@
         "requestedAt": "2026-12-18T23:07:54Z"
       },
       {
+        "number": 1464,
+        "title": "feat(da-proxy): [high] compress JSON-RPC responses on service vhosts",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1464",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T23:09:50Z"
+      },
+      {
+        "number": 1463,
+        "title": "feat(da-proxy): [high] enable BBR and fq on service nodes",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T23:10:07Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -112,6 +132,26 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T23:07:51Z"
+      },
+      {
+        "number": 1464,
+        "title": "feat(da-proxy): [high] compress JSON-RPC responses on service vhosts",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1464",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T23:09:04Z"
+      },
+      {
+        "number": 1463,
+        "title": "feat(da-proxy): [high] enable BBR and fq on service nodes",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T23:09:53Z"
       }
     ],
     "damiannolan": [],
@@ -215,6 +255,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-18T23:07:32Z"
+      },
+      {
+        "number": 1224,
+        "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
+        "url": "https://github.com/celestiaorg/lumina/pull/1224",
+        "repo": "lumina",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-18T23:10:50Z"
       }
     ],
     "rach-id": [
@@ -847,6 +897,16 @@
         "requestedAt": "2026-12-18T04:03:36Z"
       },
       {
+        "number": 1224,
+        "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
+        "url": "https://github.com/celestiaorg/lumina/pull/1224",
+        "repo": "lumina",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T23:10:49Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -945,5 +1005,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T23:08:01.326Z"
+  "fetchedAt": "2026-12-18T23:13:00.981Z"
 }
