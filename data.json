@@ -195,16 +195,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 8982,
-        "title": "feat!: [high] bump cosmos-sdk to main and test ML-DSA-65 activation end to end",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T23:34:40Z"
       }
     ],
     "rach-id": [
@@ -277,16 +267,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8982,
-        "title": "feat!: [high] bump cosmos-sdk to main and test ML-DSA-65 activation end to end",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-17T23:34:39Z"
       },
       {
         "number": 8890,
@@ -935,5 +915,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T15:06:18.497Z"
+  "fetchedAt": "2026-12-18T15:11:18.940Z"
 }
