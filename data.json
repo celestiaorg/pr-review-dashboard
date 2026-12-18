@@ -215,16 +215,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T23:34:40Z"
-      },
-      {
-        "number": 1218,
-        "title": "chore: [medium] release v1.5.0",
-        "url": "https://github.com/celestiaorg/lumina/pull/1218",
-        "repo": "lumina",
-        "author": "lumina-release-app",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-17T22:51:26Z"
       }
     ],
     "rach-id": [
@@ -818,16 +808,6 @@
         "requestedAt": "2026-12-17T20:49:20Z"
       },
       {
-        "number": 1218,
-        "title": "chore: [medium] release v1.5.0",
-        "url": "https://github.com/celestiaorg/lumina/pull/1218",
-        "repo": "lumina",
-        "author": "lumina-release-app",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-17T22:51:25Z"
-      },
-      {
         "number": 467,
         "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.61.0",
         "url": "https://github.com/celestiaorg/go-header/pull/467",
@@ -916,5 +896,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T09:15:52.348Z"
+  "fetchedAt": "2026-12-18T09:20:51.472Z"
 }
