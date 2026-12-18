@@ -137,7 +137,7 @@
       },
       {
         "number": 8982,
-        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -239,7 +239,7 @@
       },
       {
         "number": 8982,
-        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -331,7 +331,7 @@
       },
       {
         "number": 8982,
-        "title": "feat!: [high] activate ML-DSA-65 signatures behind the x/pqaccount gate",
+        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -947,5 +947,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T05:05:18.882Z"
+  "fetchedAt": "2026-12-18T05:10:18.314Z"
 }
