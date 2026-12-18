@@ -52,6 +52,16 @@
         "requestedAt": "2026-12-18T00:14:31Z"
       },
       {
+        "number": 1458,
+        "title": "feat(monitoring): [low] Kuma monitor for the mocha fibre gateway",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1458",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T13:25:03Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -956,5 +966,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T13:21:16.965Z"
+  "fetchedAt": "2026-12-18T13:26:17.223Z"
 }
