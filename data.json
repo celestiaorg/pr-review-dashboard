@@ -311,16 +311,6 @@
     ],
     "renaynay": [
       {
-        "number": 1456,
-        "title": "feat(corto): [medium] auto-refill the fibre gateway escrow account",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1456",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-18T11:27:55Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -977,5 +967,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T12:31:16.230Z"
+  "fetchedAt": "2026-12-18T12:36:16.316Z"
 }
