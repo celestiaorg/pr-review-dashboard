@@ -401,18 +401,7 @@
         "requestedAt": "2026-12-18T11:35:34Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 1462,
-        "title": "Prepare da-proxy-service v0.3.0 for corto [low]",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1462",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-18T15:35:44Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -916,5 +905,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T15:41:18.909Z"
+  "fetchedAt": "2026-12-18T15:46:20.505Z"
 }
