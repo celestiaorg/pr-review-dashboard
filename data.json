@@ -124,6 +124,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-17T23:34:41Z"
+      },
+      {
+        "number": 8978,
+        "title": "feat!: [high] charge gas for ML-DSA-65 signatures",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8978",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-17T23:58:50Z"
       }
     ],
     "ninabarbakadze": [
@@ -228,6 +238,16 @@
         "requestedAt": "2026-12-17T23:34:40Z"
       },
       {
+        "number": 8978,
+        "title": "feat!: [high] charge gas for ML-DSA-65 signatures",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8978",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-17T23:58:49Z"
+      },
+      {
         "number": 1218,
         "title": "chore: [medium] release v1.5.0",
         "url": "https://github.com/celestiaorg/lumina/pull/1218",
@@ -318,6 +338,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-17T23:34:39Z"
+      },
+      {
+        "number": 8978,
+        "title": "feat!: [high] charge gas for ML-DSA-65 signatures",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8978",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-17T23:58:48Z"
       },
       {
         "number": 8890,
@@ -442,18 +472,7 @@
         "requestedAt": "2026-12-02T07:34:44Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 8968,
-        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-16T16:10:54Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -938,5 +957,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-17T23:55:13.527Z"
+  "fetchedAt": "2026-12-18T00:00:14.333Z"
 }
