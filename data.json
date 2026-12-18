@@ -32,14 +32,14 @@
         "requestedAt": "2026-12-17T17:04:43Z"
       },
       {
-        "number": 1454,
-        "title": "Prepare da-proxy-service v0.3.0 for mocha [medium]",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1454",
+        "number": 1455,
+        "title": "Prepare da-proxy-service v0.3.0 for mainnet [high]",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1455",
         "repo": "infrastructure",
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "chatton",
-        "requestedAt": "2026-12-18T00:14:31Z"
+        "requestedAt": "2026-12-18T14:52:12Z"
       },
       {
         "number": 226,
@@ -92,6 +92,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T00:14:31Z"
+      },
+      {
+        "number": 1455,
+        "title": "Prepare da-proxy-service v0.3.0 for mainnet [high]",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1455",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T14:52:02Z"
       }
     ],
     "damiannolan": [],
@@ -925,5 +935,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T14:51:18.280Z"
+  "fetchedAt": "2026-12-18T14:56:18.775Z"
 }
