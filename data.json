@@ -208,7 +208,7 @@
       },
       {
         "number": 8982,
-        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
+        "title": "feat!: [high] bump cosmos-sdk to main and test ML-DSA-65 activation end to end",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -300,7 +300,7 @@
       },
       {
         "number": 8982,
-        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
+        "title": "feat!: [high] bump cosmos-sdk to main and test ML-DSA-65 activation end to end",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -916,5 +916,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T08:40:50.819Z"
+  "fetchedAt": "2026-12-18T08:45:50.997Z"
 }
