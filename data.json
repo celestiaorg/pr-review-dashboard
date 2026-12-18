@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-18T14:52:12Z"
       },
       {
+        "number": 1461,
+        "title": "feat(fibre-gateway): [high] supply signing keys through systemd credentials",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1461",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T15:21:04Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -84,16 +94,6 @@
         "requestedAt": "2026-12-17T17:04:30Z"
       },
       {
-        "number": 1454,
-        "title": "Prepare da-proxy-service v0.3.0 for mocha [medium]",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1454",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-18T00:14:31Z"
-      },
-      {
         "number": 1455,
         "title": "Prepare da-proxy-service v0.3.0 for mainnet [high]",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1455",
@@ -102,6 +102,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T14:52:02Z"
+      },
+      {
+        "number": 1461,
+        "title": "feat(fibre-gateway): [high] supply signing keys through systemd credentials",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1461",
+        "repo": "infrastructure",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T15:21:05Z"
       }
     ],
     "damiannolan": [],
@@ -434,6 +444,16 @@
         "requestedAt": "2026-12-10T11:11:05Z"
       },
       {
+        "number": 72,
+        "title": "feat(server)!: [high] load signing keys from a systemd credential",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/72",
+        "repo": "fibre-gateway",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T15:20:50Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -665,6 +685,16 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-16T12:59:24Z"
+      },
+      {
+        "number": 72,
+        "title": "feat(server)!: [high] load signing keys from a systemd credential",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/72",
+        "repo": "fibre-gateway",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T15:20:48Z"
       },
       {
         "number": 68,
@@ -915,5 +945,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T15:16:18.758Z"
+  "fetchedAt": "2026-12-18T15:21:18.623Z"
 }
