@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-18T14:52:12Z"
       },
       {
+        "number": 1459,
+        "title": "fix(pagerduty): [low] make the shift validations null-safe under terraform",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1459",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T15:01:10Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -935,5 +945,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T14:56:18.775Z"
+  "fetchedAt": "2026-12-18T15:01:20.225Z"
 }
