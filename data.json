@@ -402,16 +402,6 @@
         "requestedAt": "2026-12-11T04:03:34Z"
       },
       {
-        "number": 462,
-        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/462",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-11T04:03:38Z"
-      },
-      {
         "number": 463,
         "title": "chore(deps): [high] bump go.opentelemetry.io/otel/metric from 1.47.0 to 1.48.0",
         "url": "https://github.com/celestiaorg/go-header/pull/463",
@@ -460,6 +450,16 @@
         "authorCategory": "bot",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-17T20:49:20Z"
+      },
+      {
+        "number": 467,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.61.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/467",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-18T04:03:37Z"
       },
       {
         "number": 454,
@@ -553,16 +553,6 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-11T04:03:33Z"
-      },
-      {
-        "number": 462,
-        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/462",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-11T04:03:37Z"
       },
       {
         "number": 463,
@@ -675,6 +665,16 @@
         "requestedAt": "2026-12-17T20:49:19Z"
       },
       {
+        "number": 467,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.61.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/467",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T04:03:37Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -767,16 +767,6 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-11T04:03:32Z"
-      },
-      {
-        "number": 462,
-        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.60.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/462",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-11T04:03:36Z"
       },
       {
         "number": 463,
@@ -899,6 +889,16 @@
         "requestedAt": "2026-12-17T22:51:25Z"
       },
       {
+        "number": 467,
+        "title": "chore(deps): [high] bump golang.org/x/crypto from 0.59.0 to 0.61.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/467",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T04:03:36Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -977,5 +977,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T04:00:18.264Z"
+  "fetchedAt": "2026-12-18T04:05:17.006Z"
 }
