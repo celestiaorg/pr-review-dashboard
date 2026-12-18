@@ -94,18 +94,7 @@
         "requestedAt": "2026-12-18T14:52:02Z"
       }
     ],
-    "damiannolan": [
-      {
-        "number": 8986,
-        "title": "fix(scripts): [low] report the real app height when the export sync times out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8986",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-18T18:55:10Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 8893,
@@ -196,16 +185,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 8986,
-        "title": "fix(scripts): [low] report the real app height when the export sync times out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8986",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T18:55:09Z"
       }
     ],
     "rach-id": [
@@ -278,16 +257,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8986,
-        "title": "fix(scripts): [low] report the real app height when the export sync times out",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8986",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-18T18:55:07Z"
       },
       {
         "number": 8890,
@@ -936,5 +905,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T19:11:48.250Z"
+  "fetchedAt": "2026-12-18T19:16:48.569Z"
 }
