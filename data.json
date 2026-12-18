@@ -215,16 +215,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T23:34:40Z"
-      },
-      {
-        "number": 1222,
-        "title": "fix(utils): [low] suppress request warnings from failover recovery probes",
-        "url": "https://github.com/celestiaorg/lumina/pull/1222",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T09:29:22Z"
       }
     ],
     "rach-id": [
@@ -678,16 +668,6 @@
         "requestedAt": "2026-12-16T12:59:24Z"
       },
       {
-        "number": 1222,
-        "title": "fix(utils): [low] suppress request warnings from failover recovery probes",
-        "url": "https://github.com/celestiaorg/lumina/pull/1222",
-        "repo": "lumina",
-        "author": "citizen-stig",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-18T09:29:21Z"
-      },
-      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -916,5 +896,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T09:30:53.202Z"
+  "fetchedAt": "2026-12-18T09:35:51.342Z"
 }
