@@ -154,28 +154,7 @@
         "requestedAt": "2026-12-18T23:09:53Z"
       }
     ],
-    "damiannolan": [
-      {
-        "number": 341,
-        "title": "fix(x/auth)!: [high] bound multisig nesting depth (backport #335)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/341",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-18T23:37:35Z"
-      },
-      {
-        "number": 340,
-        "title": "fix(x/auth): [high] bound signature events of nested multisigs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/340",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-18T23:38:58Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 8893,
@@ -278,26 +257,6 @@
         "requestedAt": "2026-12-18T23:07:32Z"
       },
       {
-        "number": 341,
-        "title": "fix(x/auth)!: [high] bound multisig nesting depth (backport #335)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/341",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T23:37:34Z"
-      },
-      {
-        "number": 340,
-        "title": "fix(x/auth): [high] bound signature events of nested multisigs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/340",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T23:38:57Z"
-      },
-      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -378,26 +337,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 341,
-        "title": "fix(x/auth)!: [high] bound multisig nesting depth (backport #335)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/341",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-18T23:37:33Z"
-      },
-      {
-        "number": 340,
-        "title": "fix(x/auth): [high] bound signature events of nested multisigs",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/340",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-18T23:38:56Z"
       },
       {
         "number": 8890,
@@ -1066,5 +1005,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T23:48:01.535Z"
+  "fetchedAt": "2026-12-18T23:53:01.814Z"
 }
