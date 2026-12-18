@@ -94,18 +94,7 @@
         "requestedAt": "2026-12-18T14:52:02Z"
       }
     ],
-    "damiannolan": [
-      {
-        "number": 8985,
-        "title": "docs(adr): [medium] ADR-039 reduce the max validator set size",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8985",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-18T20:59:06Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 8893,
@@ -196,16 +185,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
-      },
-      {
-        "number": 8985,
-        "title": "docs(adr): [medium] ADR-039 reduce the max validator set size",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8985",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T20:59:05Z"
       }
     ],
     "rach-id": [
@@ -278,16 +257,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8985,
-        "title": "docs(adr): [medium] ADR-039 reduce the max validator set size",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8985",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-18T20:59:04Z"
       },
       {
         "number": 8890,
@@ -936,5 +905,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T21:06:51.871Z"
+  "fetchedAt": "2026-12-18T21:11:50.133Z"
 }
