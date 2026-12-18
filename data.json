@@ -114,7 +114,18 @@
         "requestedAt": "2026-12-18T00:14:31Z"
       }
     ],
-    "damiannolan": [],
+    "damiannolan": [
+      {
+        "number": 8984,
+        "title": "fix(test): [low] strip ML-DSA-65 auth param from pre-v13 test genesis",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8984",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-18T14:24:59Z"
+      }
+    ],
     "ninabarbakadze": [
       {
         "number": 8893,
@@ -215,6 +226,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T23:34:40Z"
+      },
+      {
+        "number": 8984,
+        "title": "fix(test): [low] strip ML-DSA-65 auth param from pre-v13 test genesis",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8984",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-18T14:24:58Z"
       }
     ],
     "rach-id": [
@@ -297,6 +318,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-17T23:34:39Z"
+      },
+      {
+        "number": 8984,
+        "title": "fix(test): [low] strip ML-DSA-65 auth param from pre-v13 test genesis",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8984",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-18T14:24:56Z"
       },
       {
         "number": 8890,
@@ -956,5 +987,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T14:21:18.316Z"
+  "fetchedAt": "2026-12-18T14:26:18.267Z"
 }
