@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-18T14:52:12Z"
       },
       {
+        "number": 1465,
+        "title": "fix(monitoring): [high] require a slow delivery rate in DAProxyEdgeStalledDelivery",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1465",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-18T23:07:54Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -92,6 +102,16 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T14:52:02Z"
+      },
+      {
+        "number": 1465,
+        "title": "fix(monitoring): [high] require a slow delivery rate in DAProxyEdgeStalledDelivery",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1465",
+        "repo": "infrastructure",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-18T23:07:51Z"
       }
     ],
     "damiannolan": [],
@@ -185,6 +205,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-17T14:13:38Z"
+      },
+      {
+        "number": 143,
+        "title": "docs: [low] tell clients to request compressed responses",
+        "url": "https://github.com/celestiaorg/da-proxy/pull/143",
+        "repo": "da-proxy",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-18T23:07:32Z"
       }
     ],
     "rach-id": [
@@ -422,6 +452,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-10T11:11:05Z"
+      },
+      {
+        "number": 143,
+        "title": "docs: [low] tell clients to request compressed responses",
+        "url": "https://github.com/celestiaorg/da-proxy/pull/143",
+        "repo": "da-proxy",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T23:07:31Z"
       },
       {
         "number": 68,
@@ -905,5 +945,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T23:03:01.229Z"
+  "fetchedAt": "2026-12-18T23:08:01.326Z"
 }
