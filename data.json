@@ -2,16 +2,6 @@
   "reviews": {
     "chatton": [
       {
-        "number": 1378,
-        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-09T10:08:24Z"
-      },
-      {
         "number": 1198,
         "title": "docs: [low] drop links to archived lumina-front and celestia-tendermint-rs",
         "url": "https://github.com/celestiaorg/lumina/pull/1198",
@@ -83,16 +73,6 @@
       }
     ],
     "pippokr": [
-      {
-        "number": 1378,
-        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-09T10:08:26Z"
-      },
       {
         "number": 1450,
         "title": "feat(da-proxy): [high] run adapter evaluator v0.2.0 with bulk-sync reads on mainnet",
@@ -684,18 +664,7 @@
         "requestedAt": "2026-12-18T11:35:33Z"
       }
     ],
-    "theodorebugnet": [
-      {
-        "number": 1378,
-        "title": "feat(pagerduty): [high] manage the Sovereign PagerDuty team with Terraform",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1378",
-        "repo": "infrastructure",
-        "author": "auricom",
-        "authorCategory": "coworker",
-        "reviewer": "theodorebugnet",
-        "requestedAt": "2026-12-09T10:08:08Z"
-      }
-    ],
+    "theodorebugnet": [],
     "walldiss": [
       {
         "number": 1212,
@@ -956,5 +925,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T14:46:18.401Z"
+  "fetchedAt": "2026-12-18T14:51:18.280Z"
 }
