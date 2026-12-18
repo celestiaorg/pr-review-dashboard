@@ -429,6 +429,26 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-02T07:34:44Z"
+      },
+      {
+        "number": 468,
+        "title": "test(sync): [low] cover tail estimation and cutoff comparison",
+        "url": "https://github.com/celestiaorg/go-header/pull/468",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-18T11:35:28Z"
+      },
+      {
+        "number": 469,
+        "title": "fix(sync): [medium] log block timestamps on network and store head updates",
+        "url": "https://github.com/celestiaorg/go-header/pull/469",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-18T11:35:34Z"
       }
     ],
     "rootulp": [
@@ -663,6 +683,26 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-02T07:34:42Z"
+      },
+      {
+        "number": 468,
+        "title": "test(sync): [low] cover tail estimation and cutoff comparison",
+        "url": "https://github.com/celestiaorg/go-header/pull/468",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T11:35:27Z"
+      },
+      {
+        "number": 469,
+        "title": "fix(sync): [medium] log block timestamps on network and store head updates",
+        "url": "https://github.com/celestiaorg/go-header/pull/469",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T11:35:33Z"
       }
     ],
     "theodorebugnet": [
@@ -857,6 +897,26 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-02T07:34:43Z"
+      },
+      {
+        "number": 468,
+        "title": "test(sync): [low] cover tail estimation and cutoff comparison",
+        "url": "https://github.com/celestiaorg/go-header/pull/468",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T11:35:26Z"
+      },
+      {
+        "number": 469,
+        "title": "fix(sync): [medium] log block timestamps on network and store head updates",
+        "url": "https://github.com/celestiaorg/go-header/pull/469",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T11:35:32Z"
       }
     ]
   },
@@ -917,5 +977,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T11:31:15.291Z"
+  "fetchedAt": "2026-12-18T11:36:15.915Z"
 }
