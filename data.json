@@ -114,38 +114,7 @@
         "requestedAt": "2026-12-18T00:14:31Z"
       }
     ],
-    "damiannolan": [
-      {
-        "number": 8967,
-        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T16:08:34Z"
-      },
-      {
-        "number": 8968,
-        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-16T16:10:58Z"
-      },
-      {
-        "number": 8982,
-        "title": "feat!: [high] bump cosmos-sdk and test ML-DSA-65 activation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8982",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-17T23:34:41Z"
-      }
-    ],
+    "damiannolan": [],
     "ninabarbakadze": [
       {
         "number": 8893,
@@ -947,5 +916,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T08:15:50.631Z"
+  "fetchedAt": "2026-12-18T08:20:51.043Z"
 }
