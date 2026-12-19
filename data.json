@@ -720,6 +720,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-18T11:35:34Z"
+      },
+      {
+        "number": 5473,
+        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
+        "repo": "celestia-node",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-19T04:36:52Z"
       }
     ],
     "rootulp": [
@@ -1004,6 +1014,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T11:35:33Z"
+      },
+      {
+        "number": 5473,
+        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
+        "repo": "celestia-node",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-19T04:36:50Z"
       }
     ],
     "theodorebugnet": [],
@@ -1217,6 +1237,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-18T11:35:32Z"
+      },
+      {
+        "number": 5473,
+        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
+        "repo": "celestia-node",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-19T04:36:51Z"
       }
     ]
   },
@@ -1277,5 +1307,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T04:33:33.550Z"
+  "fetchedAt": "2026-12-19T04:38:33.667Z"
 }
