@@ -840,6 +840,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-19T11:20:05Z"
+      },
+      {
+        "number": 472,
+        "title": "fix(store): [low] notify waiters at init height in heightSub.Init",
+        "url": "https://github.com/celestiaorg/go-header/pull/472",
+        "repo": "go-header",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-19T23:14:22Z"
       }
     ],
     "rootulp": [
@@ -1184,6 +1194,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-19T11:20:04Z"
+      },
+      {
+        "number": 472,
+        "title": "fix(store): [low] notify waiters at init height in heightSub.Init",
+        "url": "https://github.com/celestiaorg/go-header/pull/472",
+        "repo": "go-header",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-19T23:14:22Z"
       }
     ],
     "theodorebugnet": [],
@@ -1417,6 +1437,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-19T11:20:03Z"
+      },
+      {
+        "number": 472,
+        "title": "fix(store): [low] notify waiters at init height in heightSub.Init",
+        "url": "https://github.com/celestiaorg/go-header/pull/472",
+        "repo": "go-header",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-19T23:14:21Z"
       }
     ]
   },
@@ -1477,5 +1507,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T23:10:12.337Z"
+  "fetchedAt": "2026-12-19T23:15:12.064Z"
 }
