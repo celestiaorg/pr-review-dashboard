@@ -456,6 +456,16 @@
         "authorCategory": "external",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-19T08:23:52Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
+        "url": "https://github.com/celestiaorg/go-square/pull/353",
+        "repo": "go-square",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T11:49:25Z"
       }
     ],
     "rach-id": [
@@ -638,6 +648,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T08:23:51Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
+        "url": "https://github.com/celestiaorg/go-square/pull/353",
+        "repo": "go-square",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T11:49:23Z"
       }
     ],
     "renaynay": [
@@ -842,6 +862,16 @@
         "authorCategory": "external",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T08:23:53Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
+        "url": "https://github.com/celestiaorg/go-square/pull/353",
+        "repo": "go-square",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T11:49:24Z"
       }
     ],
     "vgonkivs": [
@@ -1350,17 +1380,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 353,
-      "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
-      "url": "https://github.com/celestiaorg/go-square/pull/353",
-      "repo": "go-square",
-      "author": "ridloabelian",
-      "authorCategory": "external",
-      "waitingSince": "2026-12-19T11:49:10Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1417,5 +1437,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T11:49:12.495Z"
+  "fetchedAt": "2026-12-19T11:54:12.204Z"
 }
