@@ -234,6 +234,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T04:32:35Z"
+      },
+      {
+        "number": 8998,
+        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
+        "repo": "celestia-app",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T05:27:00Z"
       }
     ],
     "ninabarbakadze": [
@@ -426,6 +436,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-18T23:10:50Z"
+      },
+      {
+        "number": 8998,
+        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
+        "repo": "celestia-app",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T05:26:59Z"
       }
     ],
     "rach-id": [
@@ -588,6 +608,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T08:14:16Z"
+      },
+      {
+        "number": 8998,
+        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
+        "repo": "celestia-app",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T05:26:58Z"
       }
     ],
     "renaynay": [
@@ -762,6 +792,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T04:32:32Z"
+      },
+      {
+        "number": 8998,
+        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
+        "repo": "celestia-app",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T05:26:58Z"
       }
     ],
     "vgonkivs": [
@@ -1307,5 +1347,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T05:23:34.617Z"
+  "fetchedAt": "2026-12-19T05:28:34.645Z"
 }
