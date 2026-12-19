@@ -237,7 +237,7 @@
       },
       {
         "number": 8998,
-        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
         "repo": "celestia-app",
         "author": "ridloabelian",
@@ -439,7 +439,7 @@
       },
       {
         "number": 8998,
-        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
         "repo": "celestia-app",
         "author": "ridloabelian",
@@ -611,7 +611,7 @@
       },
       {
         "number": 8998,
-        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
         "repo": "celestia-app",
         "author": "ridloabelian",
@@ -795,7 +795,7 @@
       },
       {
         "number": 8998,
-        "title": "fix(rsema1d): prevent int overflow in Config.Validate",
+        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
         "repo": "celestia-app",
         "author": "ridloabelian",
@@ -1347,5 +1347,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T05:33:34.226Z"
+  "fetchedAt": "2026-12-19T05:38:34.488Z"
 }
