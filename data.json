@@ -753,7 +753,7 @@
       },
       {
         "number": 5473,
-        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "title": "fix(store/cache): [low] evict closed accessor from cache even on close error",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
         "repo": "celestia-node",
         "author": "ridloabelian",
@@ -1057,7 +1057,7 @@
       },
       {
         "number": 5473,
-        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "title": "fix(store/cache): [low] evict closed accessor from cache even on close error",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
         "repo": "celestia-node",
         "author": "ridloabelian",
@@ -1280,7 +1280,7 @@
       },
       {
         "number": 5473,
-        "title": "fix(store/cache): evict closed accessor from cache even on close error",
+        "title": "fix(store/cache): [low] evict closed accessor from cache even on close error",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5473",
         "repo": "celestia-node",
         "author": "ridloabelian",
@@ -1347,5 +1347,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T05:38:34.488Z"
+  "fetchedAt": "2026-12-19T05:43:34.634Z"
 }
