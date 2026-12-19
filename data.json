@@ -204,6 +204,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T00:33:57Z"
+      },
+      {
+        "number": 8991,
+        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T00:52:21Z"
+      },
+      {
+        "number": 8992,
+        "title": "chore(deps)!: [medium] bump cosmos-sdk to v0.53.11",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8992",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T00:52:35Z"
       }
     ],
     "ninabarbakadze": [
@@ -358,6 +378,26 @@
         "requestedAt": "2026-12-19T00:33:55Z"
       },
       {
+        "number": 8991,
+        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T00:52:20Z"
+      },
+      {
+        "number": 8992,
+        "title": "chore(deps)!: [medium] bump cosmos-sdk to v0.53.11",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8992",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T00:52:34Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -488,6 +528,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:33:54Z"
+      },
+      {
+        "number": 8991,
+        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T00:52:19Z"
+      },
+      {
+        "number": 8992,
+        "title": "chore(deps)!: [medium] bump cosmos-sdk to v0.53.11",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8992",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T00:52:33Z"
       },
       {
         "number": 8890,
@@ -1156,5 +1216,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T00:48:02.339Z"
+  "fetchedAt": "2026-12-19T00:53:02.580Z"
 }
