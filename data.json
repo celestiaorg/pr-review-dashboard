@@ -156,16 +156,6 @@
     ],
     "damiannolan": [
       {
-        "number": 8988,
-        "title": "ci: [low] alert once per CI breakage, run upgrade e2e on risky PRs, report flaky tests",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8988",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:03:11Z"
-      },
-      {
         "number": 344,
         "title": "docs: [low] describe the fork's upstream base and changes",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/344",
@@ -318,16 +308,6 @@
         "requestedAt": "2026-12-18T23:07:32Z"
       },
       {
-        "number": 8988,
-        "title": "ci: [low] alert once per CI breakage, run upgrade e2e on risky PRs, report flaky tests",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8988",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:03:11Z"
-      },
-      {
         "number": 344,
         "title": "docs: [low] describe the fork's upstream base and changes",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/344",
@@ -458,16 +438,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-16T16:10:56Z"
-      },
-      {
-        "number": 8988,
-        "title": "ci: [low] alert once per CI breakage, run upgrade e2e on risky PRs, report flaky tests",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8988",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:03:10Z"
       },
       {
         "number": 344,
@@ -1186,5 +1156,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T00:43:02.706Z"
+  "fetchedAt": "2026-12-19T00:48:02.339Z"
 }
