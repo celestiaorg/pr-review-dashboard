@@ -184,6 +184,36 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T00:06:41Z"
+      },
+      {
+        "number": 8987,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T00:33:52Z"
+      },
+      {
+        "number": 8989,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T00:33:55Z"
+      },
+      {
+        "number": 8990,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T00:33:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -318,6 +348,36 @@
         "requestedAt": "2026-12-19T00:06:41Z"
       },
       {
+        "number": 8987,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T00:33:51Z"
+      },
+      {
+        "number": 8989,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T00:33:54Z"
+      },
+      {
+        "number": 8990,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T00:33:55Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -428,6 +488,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:06:40Z"
+      },
+      {
+        "number": 8987,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T00:33:50Z"
+      },
+      {
+        "number": 8989,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T00:33:53Z"
+      },
+      {
+        "number": 8990,
+        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T00:33:54Z"
       },
       {
         "number": 8890,
@@ -1096,5 +1186,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T00:33:02.334Z"
+  "fetchedAt": "2026-12-19T00:38:02.288Z"
 }
