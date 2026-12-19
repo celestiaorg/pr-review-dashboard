@@ -234,16 +234,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T04:32:35Z"
-      },
-      {
-        "number": 8996,
-        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce (backport #8963)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8996",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T04:55:46Z"
       }
     ],
     "ninabarbakadze": [
@@ -428,16 +418,6 @@
         "requestedAt": "2026-12-19T04:32:34Z"
       },
       {
-        "number": 8996,
-        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce (backport #8963)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8996",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T04:55:46Z"
-      },
-      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -598,16 +578,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T04:32:33Z"
-      },
-      {
-        "number": 8996,
-        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce (backport #8963)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8996",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T04:55:45Z"
       },
       {
         "number": 8890,
@@ -792,16 +762,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T04:32:32Z"
-      },
-      {
-        "number": 8996,
-        "title": "test(pkg/user): [low] wait for the balance in TestSequenceGapTxExecutesOnce (backport #8963)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8996",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T04:55:44Z"
       }
     ],
     "vgonkivs": [
@@ -1347,5 +1307,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T05:03:34.059Z"
+  "fetchedAt": "2026-12-19T05:08:34.366Z"
 }
