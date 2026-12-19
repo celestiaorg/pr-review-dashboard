@@ -236,6 +236,16 @@
         "requestedAt": "2026-12-19T04:32:35Z"
       },
       {
+        "number": 8999,
+        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T20:19:38Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -428,6 +438,16 @@
         "requestedAt": "2026-12-19T04:32:34Z"
       },
       {
+        "number": 8999,
+        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T20:19:37Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -618,6 +638,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T04:32:33Z"
+      },
+      {
+        "number": 8999,
+        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T20:19:36Z"
       },
       {
         "number": 8890,
@@ -842,6 +872,16 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T04:32:32Z"
+      },
+      {
+        "number": 8999,
+        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T20:19:36Z"
       },
       {
         "number": 8998,
@@ -1437,5 +1477,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T20:15:09.673Z"
+  "fetchedAt": "2026-12-19T20:20:09.426Z"
 }
