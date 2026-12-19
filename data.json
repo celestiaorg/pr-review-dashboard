@@ -948,7 +948,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 8988,
+      "title": "ci: [low] alert once per CI breakage, run upgrade e2e on risky PRs, report flaky tests",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/8988",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-19T00:02:56Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1005,5 +1015,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-18T23:58:01.723Z"
+  "fetchedAt": "2026-12-19T00:03:01.943Z"
 }
