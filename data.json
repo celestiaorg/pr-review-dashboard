@@ -780,6 +780,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-19T04:36:52Z"
+      },
+      {
+        "number": 470,
+        "title": "feat(sync): [high] measure outcomes of recency-triggered head requests",
+        "url": "https://github.com/celestiaorg/go-header/pull/470",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-19T11:20:05Z"
       }
     ],
     "rootulp": [
@@ -1094,6 +1104,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-19T04:36:50Z"
+      },
+      {
+        "number": 470,
+        "title": "feat(sync): [high] measure outcomes of recency-triggered head requests",
+        "url": "https://github.com/celestiaorg/go-header/pull/470",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-19T11:20:04Z"
       }
     ],
     "theodorebugnet": [],
@@ -1317,6 +1337,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-19T04:36:51Z"
+      },
+      {
+        "number": 470,
+        "title": "feat(sync): [high] measure outcomes of recency-triggered head requests",
+        "url": "https://github.com/celestiaorg/go-header/pull/470",
+        "repo": "go-header",
+        "author": "loglapa",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-19T11:20:03Z"
       }
     ]
   },
@@ -1377,5 +1407,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T11:19:11.716Z"
+  "fetchedAt": "2026-12-19T11:24:11.894Z"
 }
