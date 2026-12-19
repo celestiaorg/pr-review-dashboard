@@ -206,16 +206,6 @@
         "requestedAt": "2026-12-19T00:33:57Z"
       },
       {
-        "number": 8991,
-        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:52:21Z"
-      },
-      {
         "number": 8992,
         "title": "chore(deps)!: [medium] bump cosmos-sdk to v0.53.11",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8992",
@@ -378,16 +368,6 @@
         "requestedAt": "2026-12-19T00:33:55Z"
       },
       {
-        "number": 8991,
-        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:52:20Z"
-      },
-      {
         "number": 8992,
         "title": "chore(deps)!: [medium] bump cosmos-sdk to v0.53.11",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8992",
@@ -528,16 +508,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:33:54Z"
-      },
-      {
-        "number": 8991,
-        "title": "chore(deps): [medium] bump cosmos-sdk to v0.52.18",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8991",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:52:19Z"
       },
       {
         "number": 8992,
@@ -1216,5 +1186,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T00:58:02.483Z"
+  "fetchedAt": "2026-12-19T01:03:03.349Z"
 }
