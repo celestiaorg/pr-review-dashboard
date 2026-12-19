@@ -1350,7 +1350,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 353,
+      "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
+      "url": "https://github.com/celestiaorg/go-square/pull/353",
+      "repo": "go-square",
+      "author": "ridloabelian",
+      "authorCategory": "external",
+      "waitingSince": "2026-12-19T11:49:10Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1407,5 +1417,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T11:44:12.478Z"
+  "fetchedAt": "2026-12-19T11:49:12.495Z"
 }
