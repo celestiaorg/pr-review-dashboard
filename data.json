@@ -446,6 +446,16 @@
         "authorCategory": "external",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-19T05:26:59Z"
+      },
+      {
+        "number": 485,
+        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
+        "repo": "rsmt2d",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T08:23:52Z"
       }
     ],
     "rach-id": [
@@ -618,6 +628,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T05:26:58Z"
+      },
+      {
+        "number": 485,
+        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
+        "repo": "rsmt2d",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T08:23:51Z"
       }
     ],
     "renaynay": [
@@ -802,6 +822,16 @@
         "authorCategory": "external",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T05:26:58Z"
+      },
+      {
+        "number": 485,
+        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
+        "repo": "rsmt2d",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T08:23:53Z"
       }
     ],
     "vgonkivs": [
@@ -1347,5 +1377,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T08:19:09.396Z"
+  "fetchedAt": "2026-12-19T08:24:09.491Z"
 }
