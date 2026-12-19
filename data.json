@@ -214,6 +214,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T03:58:20Z"
+      },
+      {
+        "number": 8994,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T04:32:26Z"
+      },
+      {
+        "number": 8995,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T04:32:35Z"
       }
     ],
     "ninabarbakadze": [
@@ -378,6 +398,26 @@
         "requestedAt": "2026-12-19T03:58:19Z"
       },
       {
+        "number": 8994,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T04:32:25Z"
+      },
+      {
+        "number": 8995,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T04:32:34Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -518,6 +558,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T03:58:18Z"
+      },
+      {
+        "number": 8994,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T04:32:24Z"
+      },
+      {
+        "number": 8995,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T04:32:33Z"
       },
       {
         "number": 8890,
@@ -672,6 +732,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T03:58:17Z"
+      },
+      {
+        "number": 8994,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T04:32:23Z"
+      },
+      {
+        "number": 8995,
+        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T04:32:32Z"
       }
     ],
     "vgonkivs": [
@@ -1197,5 +1277,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T04:28:33.176Z"
+  "fetchedAt": "2026-12-19T04:33:33.550Z"
 }
