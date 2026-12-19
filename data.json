@@ -449,7 +449,7 @@
       },
       {
         "number": 485,
-        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "title": "fix: [low] avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
         "repo": "rsmt2d",
         "author": "ridloabelian",
@@ -631,7 +631,7 @@
       },
       {
         "number": 485,
-        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "title": "fix: [low] avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
         "repo": "rsmt2d",
         "author": "ridloabelian",
@@ -825,7 +825,7 @@
       },
       {
         "number": 485,
-        "title": "fix: avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
+        "title": "fix: [low] avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
         "repo": "rsmt2d",
         "author": "ridloabelian",
@@ -1377,5 +1377,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T10:49:11.571Z"
+  "fetchedAt": "2026-12-19T10:54:11.562Z"
 }
