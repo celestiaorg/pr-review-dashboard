@@ -204,6 +204,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T00:33:57Z"
+      },
+      {
+        "number": 8993,
+        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-19T03:58:20Z"
       }
     ],
     "ninabarbakadze": [
@@ -358,6 +368,16 @@
         "requestedAt": "2026-12-19T00:33:55Z"
       },
       {
+        "number": 8993,
+        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-19T03:58:19Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -488,6 +508,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:33:54Z"
+      },
+      {
+        "number": 8993,
+        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-19T03:58:18Z"
       },
       {
         "number": 8890,
@@ -632,7 +662,18 @@
         "requestedAt": "2026-12-18T11:35:34Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 8993,
+        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-19T03:58:17Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1156,5 +1197,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-19T03:53:32.880Z"
+  "fetchedAt": "2026-12-19T03:58:33.574Z"
 }
