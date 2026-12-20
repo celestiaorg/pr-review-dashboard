@@ -246,6 +246,16 @@
         "requestedAt": "2026-12-20T06:39:46Z"
       },
       {
+        "number": 9004,
+        "title": "test: [low] pin LegacyDec results in mint and min-fee checks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9004",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-20T06:46:08Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -448,6 +458,16 @@
         "requestedAt": "2026-12-20T06:39:45Z"
       },
       {
+        "number": 9004,
+        "title": "test: [low] pin LegacyDec results in mint and min-fee checks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9004",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T06:46:07Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -648,6 +668,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-20T06:39:44Z"
+      },
+      {
+        "number": 9004,
+        "title": "test: [low] pin LegacyDec results in mint and min-fee checks",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9004",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T06:46:06Z"
       },
       {
         "number": 8890,
@@ -1381,15 +1411,6 @@
   },
   "unassigned": [
     {
-      "number": 9004,
-      "title": "test: [low] pin LegacyDec results in mint and min-fee checks",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9004",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:40:29Z"
-    },
-    {
       "number": 5475,
       "title": "chore(deps): [low] replace archived golang/mock with go.uber.org/mock",
       "url": "https://github.com/celestiaorg/celestia-node/pull/5475",
@@ -1397,6 +1418,42 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-20T06:40:48Z"
+    },
+    {
+      "number": 3963,
+      "title": "test: [low] rename leakcheck.Check to CheckFn",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3963",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:41:56Z"
+    },
+    {
+      "number": 487,
+      "title": "test: [low] use non-repeating input in the reedsolomon CPU code path test",
+      "url": "https://github.com/celestiaorg/rsmt2d/pull/487",
+      "repo": "rsmt2d",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:42:26Z"
+    },
+    {
+      "number": 9002,
+      "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:42:29Z"
+    },
+    {
+      "number": 346,
+      "title": "test: [low] replace archived google/gofuzz with math/rand seeds",
+      "url": "https://github.com/celestiaorg/cosmos-sdk/pull/346",
+      "repo": "cosmos-sdk",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:42:46Z"
     }
   ],
   "teamMembers": [
@@ -1455,5 +1512,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:41:22.897Z"
+  "fetchedAt": "2026-12-20T06:46:22.721Z"
 }
