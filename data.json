@@ -854,16 +854,6 @@
     ],
     "rootulp": [
       {
-        "number": 8993,
-        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T03:58:17Z"
-      },
-      {
         "number": 8994,
         "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
@@ -872,16 +862,6 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-19T04:32:23Z"
-      },
-      {
-        "number": 8995,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T04:32:32Z"
       },
       {
         "number": 8999,
@@ -1507,5 +1487,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T05:45:46.568Z"
+  "fetchedAt": "2026-12-20T05:50:46.585Z"
 }
