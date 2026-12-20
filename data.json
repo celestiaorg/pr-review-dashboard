@@ -226,16 +226,6 @@
         "requestedAt": "2026-12-19T20:19:38Z"
       },
       {
-        "number": 9001,
-        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T06:13:55Z"
-      },
-      {
         "number": 9000,
         "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
@@ -244,6 +234,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-20T06:13:56Z"
+      },
+      {
+        "number": 9003,
+        "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-20T06:39:46Z"
       },
       {
         "number": 8998,
@@ -428,16 +428,6 @@
         "requestedAt": "2026-12-19T20:19:37Z"
       },
       {
-        "number": 9001,
-        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T06:13:54Z"
-      },
-      {
         "number": 9000,
         "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
@@ -446,6 +436,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-20T06:13:56Z"
+      },
+      {
+        "number": 9003,
+        "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T06:39:45Z"
       },
       {
         "number": 1224,
@@ -630,16 +630,6 @@
         "requestedAt": "2026-12-19T20:19:36Z"
       },
       {
-        "number": 9001,
-        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T06:13:53Z"
-      },
-      {
         "number": 9000,
         "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
@@ -648,6 +638,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-20T06:13:55Z"
+      },
+      {
+        "number": 9003,
+        "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T06:39:44Z"
       },
       {
         "number": 8890,
@@ -1381,22 +1381,22 @@
   },
   "unassigned": [
     {
-      "number": 3961,
-      "title": "test(psql): [low] move to ory/dockertest/v4",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3961",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:32:50Z"
-    },
-    {
-      "number": 9003,
-      "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
+      "number": 9004,
+      "title": "test: [low] pin LegacyDec results in mint and min-fee checks",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9004",
       "repo": "celestia-app",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:35:52Z"
+      "waitingSince": "2026-12-20T06:40:29Z"
+    },
+    {
+      "number": 5475,
+      "title": "chore(deps): [low] replace archived golang/mock with go.uber.org/mock",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5475",
+      "repo": "celestia-node",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:40:48Z"
     }
   ],
   "teamMembers": [
@@ -1455,5 +1455,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:36:22.422Z"
+  "fetchedAt": "2026-12-20T06:41:22.897Z"
 }
