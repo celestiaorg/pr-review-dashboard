@@ -176,16 +176,6 @@
         "requestedAt": "2026-12-19T00:06:41Z"
       },
       {
-        "number": 8987,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:33:52Z"
-      },
-      {
         "number": 8989,
         "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
@@ -378,16 +368,6 @@
         "requestedAt": "2026-12-19T00:06:41Z"
       },
       {
-        "number": 8987,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:33:51Z"
-      },
-      {
         "number": 8989,
         "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
@@ -578,16 +558,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:06:40Z"
-      },
-      {
-        "number": 8987,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8987",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:33:50Z"
       },
       {
         "number": 8989,
@@ -1436,5 +1406,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:06:22.128Z"
+  "fetchedAt": "2026-12-20T06:11:22.181Z"
 }
