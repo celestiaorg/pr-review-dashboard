@@ -772,16 +772,6 @@
     ],
     "renaynay": [
       {
-        "number": 5475,
-        "title": "chore(deps): [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5475",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-20T06:48:13Z"
-      },
-      {
         "number": 5476,
         "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
@@ -1013,16 +1003,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T23:07:31Z"
-      },
-      {
-        "number": 5475,
-        "title": "chore(deps): [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5475",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-20T06:48:12Z"
       },
       {
         "number": 5476,
@@ -1326,16 +1306,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-16T12:59:24Z"
-      },
-      {
-        "number": 5475,
-        "title": "chore(deps): [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5475",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-20T06:48:13Z"
       },
       {
         "number": 5476,
@@ -1666,5 +1636,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T08:01:24.163Z"
+  "fetchedAt": "2026-12-20T08:06:23.982Z"
 }
