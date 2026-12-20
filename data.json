@@ -854,26 +854,6 @@
     ],
     "rootulp": [
       {
-        "number": 8994,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T04:32:23Z"
-      },
-      {
-        "number": 8999,
-        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T20:19:36Z"
-      },
-      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -1487,5 +1467,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T05:50:46.585Z"
+  "fetchedAt": "2026-12-20T05:55:46.510Z"
 }
