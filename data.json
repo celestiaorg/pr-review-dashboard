@@ -286,16 +286,6 @@
         "requestedAt": "2026-12-20T07:05:29Z"
       },
       {
-        "number": 347,
-        "title": "refactor(client/input): [medium] read passwords with x/term instead of speakeasy",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/347",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T07:16:08Z"
-      },
-      {
         "number": 348,
         "title": "build: [low] replace archived golang/mock with go.uber.org/mock",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/348",
@@ -538,16 +528,6 @@
         "requestedAt": "2026-12-20T06:57:34Z"
       },
       {
-        "number": 347,
-        "title": "refactor(client/input): [medium] read passwords with x/term instead of speakeasy",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/347",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T07:16:08Z"
-      },
-      {
         "number": 348,
         "title": "build: [low] replace archived golang/mock with go.uber.org/mock",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/348",
@@ -788,16 +768,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-20T06:57:34Z"
-      },
-      {
-        "number": 347,
-        "title": "refactor(client/input): [medium] read passwords with x/term instead of speakeasy",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/347",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T07:16:07Z"
       },
       {
         "number": 348,
@@ -1648,6 +1618,15 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-20T07:16:47Z"
+    },
+    {
+      "number": 5478,
+      "title": "chore(deps): [medium] bump Go to 1.26.12 and the Docker builder to 1.27.5",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5478",
+      "repo": "celestia-node",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T07:36:05Z"
     }
   ],
   "teamMembers": [
@@ -1706,5 +1685,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T07:31:23.151Z"
+  "fetchedAt": "2026-12-20T07:36:23.245Z"
 }
