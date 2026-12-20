@@ -782,16 +782,6 @@
         "requestedAt": "2026-12-20T06:59:44Z"
       },
       {
-        "number": 5477,
-        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-20T07:00:11Z"
-      },
-      {
         "number": 5479,
         "title": "chore(deps): [medium] move from imdario/mergo to dario.cat/mergo",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5479",
@@ -1013,16 +1003,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-20T06:59:42Z"
-      },
-      {
-        "number": 5477,
-        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-20T07:00:09Z"
       },
       {
         "number": 5479,
@@ -1316,16 +1296,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-20T06:59:43Z"
-      },
-      {
-        "number": 5477,
-        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-20T07:00:10Z"
       },
       {
         "number": 5479,
@@ -1636,5 +1606,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T08:11:24.070Z"
+  "fetchedAt": "2026-12-20T08:16:24.771Z"
 }
