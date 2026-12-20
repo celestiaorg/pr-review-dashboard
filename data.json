@@ -852,18 +852,7 @@
         "requestedAt": "2026-12-19T23:14:22Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 353,
-        "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
-        "url": "https://github.com/celestiaorg/go-square/pull/353",
-        "repo": "go-square",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T11:49:24Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1447,5 +1436,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:01:21.834Z"
+  "fetchedAt": "2026-12-20T06:06:22.128Z"
 }
