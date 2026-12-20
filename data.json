@@ -1381,13 +1381,22 @@
   },
   "unassigned": [
     {
-      "number": 3962,
-      "title": "test(indexer): [low] assert errors from every key parser on malformed input",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3962",
+      "number": 3961,
+      "title": "test(psql): [low] move to ory/dockertest/v4",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3961",
       "repo": "celestia-core",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:27:52Z"
+      "waitingSince": "2026-12-20T06:32:50Z"
+    },
+    {
+      "number": 9003,
+      "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:35:52Z"
     }
   ],
   "teamMembers": [
@@ -1446,5 +1455,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:31:22.392Z"
+  "fetchedAt": "2026-12-20T06:36:22.422Z"
 }
