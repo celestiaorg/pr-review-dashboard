@@ -256,16 +256,6 @@
         "requestedAt": "2026-12-20T06:46:08Z"
       },
       {
-        "number": 9002,
-        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T06:55:07Z"
-      },
-      {
         "number": 9006,
         "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
@@ -488,16 +478,6 @@
         "requestedAt": "2026-12-20T06:46:07Z"
       },
       {
-        "number": 9002,
-        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T06:55:07Z"
-      },
-      {
         "number": 9006,
         "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
@@ -710,16 +690,6 @@
         "requestedAt": "2026-12-20T06:46:06Z"
       },
       {
-        "number": 9002,
-        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T06:55:06Z"
-      },
-      {
         "number": 9006,
         "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
@@ -780,16 +750,6 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-20T07:42:18Z"
-      },
-      {
-        "number": 5478,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and the Docker builder to 1.27.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5478",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-20T07:50:06Z"
       },
       {
         "number": 66,
@@ -993,16 +953,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-20T07:42:16Z"
-      },
-      {
-        "number": 5478,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and the Docker builder to 1.27.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5478",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-20T07:50:05Z"
       },
       {
         "number": 68,
@@ -1276,16 +1226,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-20T07:42:17Z"
-      },
-      {
-        "number": 5478,
-        "title": "chore(deps): [medium] bump Go to 1.26.12 and the Docker builder to 1.27.5",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5478",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-20T07:50:06Z"
       },
       {
         "number": 68,
@@ -1576,5 +1516,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T08:51:24.496Z"
+  "fetchedAt": "2026-12-20T08:56:24.631Z"
 }
