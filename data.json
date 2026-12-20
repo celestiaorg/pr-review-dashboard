@@ -196,16 +196,6 @@
         "requestedAt": "2026-12-19T00:33:57Z"
       },
       {
-        "number": 8993,
-        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T03:58:20Z"
-      },
-      {
         "number": 8994,
         "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
@@ -234,6 +224,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T20:19:38Z"
+      },
+      {
+        "number": 9001,
+        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-20T06:13:55Z"
+      },
+      {
+        "number": 9000,
+        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-20T06:13:56Z"
       },
       {
         "number": 8998,
@@ -388,16 +398,6 @@
         "requestedAt": "2026-12-19T00:33:55Z"
       },
       {
-        "number": 8993,
-        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T03:58:19Z"
-      },
-      {
         "number": 8994,
         "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
@@ -426,6 +426,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-19T20:19:37Z"
+      },
+      {
+        "number": 9001,
+        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T06:13:54Z"
+      },
+      {
+        "number": 9000,
+        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T06:13:56Z"
       },
       {
         "number": 1224,
@@ -580,16 +600,6 @@
         "requestedAt": "2026-12-19T00:33:54Z"
       },
       {
-        "number": 8993,
-        "title": "docs(adr): [low] compare measured Fibre throughput with ADR-039 size estimates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8993",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T03:58:18Z"
-      },
-      {
         "number": 8994,
         "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
@@ -618,6 +628,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T20:19:36Z"
+      },
+      {
+        "number": 9001,
+        "title": "chore(tools): [low] bump golang.org/x modules with known vulnerabilities",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9001",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T06:13:53Z"
+      },
+      {
+        "number": 9000,
+        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T06:13:55Z"
       },
       {
         "number": 8890,
@@ -661,6 +691,16 @@
       }
     ],
     "renaynay": [
+      {
+        "number": 5474,
+        "title": "refactor(share/peers): [medium] drop archived benbjohnson/clock",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5474",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-20T06:14:16Z"
+      },
       {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
@@ -853,6 +893,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T23:07:31Z"
+      },
+      {
+        "number": 5474,
+        "title": "refactor(share/peers): [medium] drop archived benbjohnson/clock",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5474",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-20T06:14:14Z"
       },
       {
         "number": 68,
@@ -1116,6 +1166,16 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-16T12:59:24Z"
+      },
+      {
+        "number": 5474,
+        "title": "refactor(share/peers): [medium] drop archived benbjohnson/clock",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5474",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-20T06:14:15Z"
       },
       {
         "number": 68,
@@ -1406,5 +1466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:11:22.181Z"
+  "fetchedAt": "2026-12-20T06:16:22.465Z"
 }
