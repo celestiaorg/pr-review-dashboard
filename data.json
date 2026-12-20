@@ -742,16 +742,6 @@
     ],
     "renaynay": [
       {
-        "number": 5479,
-        "title": "chore(deps): [medium] move from imdario/mergo to dario.cat/mergo",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5479",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-20T07:42:18Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -943,16 +933,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T23:07:31Z"
-      },
-      {
-        "number": 5479,
-        "title": "chore(deps): [medium] move from imdario/mergo to dario.cat/mergo",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5479",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-20T07:42:16Z"
       },
       {
         "number": 68,
@@ -1216,16 +1196,6 @@
         "authorCategory": "coworker",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-16T12:59:24Z"
-      },
-      {
-        "number": 5479,
-        "title": "chore(deps): [medium] move from imdario/mergo to dario.cat/mergo",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5479",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-20T07:42:17Z"
       },
       {
         "number": 68,
@@ -1516,5 +1486,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T08:56:24.631Z"
+  "fetchedAt": "2026-12-20T09:01:24.656Z"
 }
