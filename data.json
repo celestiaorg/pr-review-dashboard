@@ -256,6 +256,16 @@
         "requestedAt": "2026-12-20T06:55:07Z"
       },
       {
+        "number": 9006,
+        "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-20T06:57:35Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -466,6 +476,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-20T06:55:07Z"
+      },
+      {
+        "number": 9006,
+        "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T06:57:34Z"
       },
       {
         "number": 1224,
@@ -680,6 +700,16 @@
         "requestedAt": "2026-12-20T06:55:06Z"
       },
       {
+        "number": 9006,
+        "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T06:57:34Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -730,6 +760,26 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-20T06:48:13Z"
+      },
+      {
+        "number": 5476,
+        "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-20T06:59:44Z"
+      },
+      {
+        "number": 5477,
+        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-20T07:00:11Z"
       },
       {
         "number": 66,
@@ -933,6 +983,26 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-20T06:48:12Z"
+      },
+      {
+        "number": 5476,
+        "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-20T06:59:42Z"
+      },
+      {
+        "number": 5477,
+        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-20T07:00:09Z"
       },
       {
         "number": 68,
@@ -1208,6 +1278,26 @@
         "requestedAt": "2026-12-20T06:48:13Z"
       },
       {
+        "number": 5476,
+        "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-20T06:59:43Z"
+      },
+      {
+        "number": 5477,
+        "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-20T07:00:10Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -1439,35 +1529,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 5476,
-      "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
-      "repo": "celestia-node",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:47:24Z"
-    },
-    {
-      "number": 5477,
-      "title": "test(libs/authtoken): [low] pin JWT format and verification behavior",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5477",
-      "repo": "celestia-node",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:47:27Z"
-    },
-    {
-      "number": 9006,
-      "title": "chore(tools): [low] raise go directive of tool modules to 1.26.12",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9006",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:47:31Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1524,5 +1586,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:56:23.055Z"
+  "fetchedAt": "2026-12-20T07:01:23.145Z"
 }
