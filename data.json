@@ -1585,6 +1585,15 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-20T07:05:27Z"
+    },
+    {
+      "number": 474,
+      "title": "chore(deps): [low] build and test with Go 1.26.12",
+      "url": "https://github.com/celestiaorg/go-header/pull/474",
+      "repo": "go-header",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T07:09:25Z"
     }
   ],
   "teamMembers": [
@@ -1643,5 +1652,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T07:06:23.352Z"
+  "fetchedAt": "2026-12-20T07:11:22.977Z"
 }
