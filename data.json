@@ -466,6 +466,16 @@
         "authorCategory": "external",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-19T11:49:25Z"
+      },
+      {
+        "number": 385,
+        "title": "fix(hasher): initialize NmtHasher.tp to invalid sentinel matching Reset",
+        "url": "https://github.com/celestiaorg/nmt/pull/385",
+        "repo": "nmt",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-20T10:20:57Z"
       }
     ],
     "rach-id": [
@@ -648,6 +658,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T11:49:23Z"
+      },
+      {
+        "number": 385,
+        "title": "fix(hasher): initialize NmtHasher.tp to invalid sentinel matching Reset",
+        "url": "https://github.com/celestiaorg/nmt/pull/385",
+        "repo": "nmt",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-20T10:20:56Z"
       }
     ],
     "renaynay": [
@@ -812,7 +832,18 @@
         "requestedAt": "2026-12-19T23:14:22Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 385,
+        "title": "fix(hasher): initialize NmtHasher.tp to invalid sentinel matching Reset",
+        "url": "https://github.com/celestiaorg/nmt/pull/385",
+        "repo": "nmt",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-20T10:20:57Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1396,5 +1427,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T10:16:25.579Z"
+  "fetchedAt": "2026-12-20T10:21:25.358Z"
 }
