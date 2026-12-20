@@ -286,16 +286,6 @@
         "requestedAt": "2026-12-20T07:05:29Z"
       },
       {
-        "number": 348,
-        "title": "build: [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/348",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T07:18:16Z"
-      },
-      {
         "number": 349,
         "title": "build(deps): [low] bump klauspost/compress and go-jose in submodules",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/349",
@@ -528,16 +518,6 @@
         "requestedAt": "2026-12-20T06:57:34Z"
       },
       {
-        "number": 348,
-        "title": "build: [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/348",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T07:18:16Z"
-      },
-      {
         "number": 349,
         "title": "build(deps): [low] bump klauspost/compress and go-jose in submodules",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/349",
@@ -768,16 +748,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-20T06:57:34Z"
-      },
-      {
-        "number": 348,
-        "title": "build: [low] replace archived golang/mock with go.uber.org/mock",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/348",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T07:18:15Z"
       },
       {
         "number": 349,
@@ -1685,5 +1655,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T07:36:23.245Z"
+  "fetchedAt": "2026-12-20T07:41:23.510Z"
 }
