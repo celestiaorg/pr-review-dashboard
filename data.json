@@ -226,16 +226,6 @@
         "requestedAt": "2026-12-19T20:19:38Z"
       },
       {
-        "number": 9000,
-        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T06:13:56Z"
-      },
-      {
         "number": 9003,
         "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
@@ -256,14 +246,14 @@
         "requestedAt": "2026-12-20T06:46:08Z"
       },
       {
-        "number": 346,
-        "title": "test: [low] replace archived google/gofuzz with math/rand seeds",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/346",
-        "repo": "cosmos-sdk",
+        "number": 9002,
+        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
+        "repo": "celestia-app",
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-20T06:50:06Z"
+        "requestedAt": "2026-12-20T06:55:07Z"
       },
       {
         "number": 8998,
@@ -448,16 +438,6 @@
         "requestedAt": "2026-12-19T20:19:37Z"
       },
       {
-        "number": 9000,
-        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T06:13:56Z"
-      },
-      {
         "number": 9003,
         "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
@@ -478,14 +458,14 @@
         "requestedAt": "2026-12-20T06:46:07Z"
       },
       {
-        "number": 346,
-        "title": "test: [low] replace archived google/gofuzz with math/rand seeds",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/346",
-        "repo": "cosmos-sdk",
+        "number": 9002,
+        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
+        "repo": "celestia-app",
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-20T06:50:05Z"
+        "requestedAt": "2026-12-20T06:55:07Z"
       },
       {
         "number": 1224,
@@ -670,16 +650,6 @@
         "requestedAt": "2026-12-19T20:19:36Z"
       },
       {
-        "number": 9000,
-        "title": "test(rsema1d): [low] pin Leopard codec output and SPEC.md test vectors",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9000",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T06:13:55Z"
-      },
-      {
         "number": 9003,
         "title": "test(cmd): [low] pin go-bip39 with the BIP-39 reference vectors",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9003",
@@ -700,14 +670,14 @@
         "requestedAt": "2026-12-20T06:46:06Z"
       },
       {
-        "number": 346,
-        "title": "test: [low] replace archived google/gofuzz with math/rand seeds",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/346",
-        "repo": "cosmos-sdk",
+        "number": 9002,
+        "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
+        "repo": "celestia-app",
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-20T06:50:04Z"
+        "requestedAt": "2026-12-20T06:55:06Z"
       },
       {
         "number": 8890,
@@ -1471,15 +1441,6 @@
   },
   "unassigned": [
     {
-      "number": 9002,
-      "title": "chore(tools): [low] refresh Rust tool lockfiles to patched crate versions",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9002",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-20T06:42:29Z"
-    },
-    {
       "number": 5476,
       "title": "refactor(cmd): [medium] replace archived go-homedir with a stdlib helper",
       "url": "https://github.com/celestiaorg/celestia-node/pull/5476",
@@ -1563,5 +1524,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:51:23.514Z"
+  "fetchedAt": "2026-12-20T06:56:23.055Z"
 }
