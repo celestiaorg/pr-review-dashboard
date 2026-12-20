@@ -854,16 +854,6 @@
     ],
     "rootulp": [
       {
-        "number": 8998,
-        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
-        "repo": "celestia-app",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T05:26:58Z"
-      },
-      {
         "number": 485,
         "title": "fix: [low] avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
@@ -1467,5 +1457,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T05:55:46.510Z"
+  "fetchedAt": "2026-12-20T06:00:46.593Z"
 }
