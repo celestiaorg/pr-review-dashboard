@@ -1379,7 +1379,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 3962,
+      "title": "test(indexer): [low] assert errors from every key parser on malformed input",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3962",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-20T06:27:52Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1436,5 +1446,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:26:22.399Z"
+  "fetchedAt": "2026-12-20T06:31:22.392Z"
 }
