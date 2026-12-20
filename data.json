@@ -854,16 +854,6 @@
     ],
     "rootulp": [
       {
-        "number": 485,
-        "title": "fix: [low] avoid nil pointer dereference in ExtendedDataSquare.deepCopy",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/485",
-        "repo": "rsmt2d",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-19T08:23:53Z"
-      },
-      {
         "number": 353,
         "title": "fix(share): [low] only add SignerSize on sequence start in rawDataStartIndexUsingReserved",
         "url": "https://github.com/celestiaorg/go-square/pull/353",
@@ -1457,5 +1447,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-20T06:00:46.593Z"
+  "fetchedAt": "2026-12-20T06:01:21.834Z"
 }
