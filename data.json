@@ -954,6 +954,16 @@
         "requestedAt": "2026-12-21T12:27:32Z"
       },
       {
+        "number": 1474,
+        "title": "ci: [low] run the orphaned python test suites",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1474",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T15:42:51Z"
+      },
+      {
         "number": 9013,
         "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
@@ -1460,17 +1470,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 1474,
-      "title": "ci: [low] run the orphaned python test suites",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1474",
-      "repo": "infrastructure",
-      "author": "pippokr",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-21T15:17:58Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1527,5 +1527,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T15:39:48.864Z"
+  "fetchedAt": "2026-12-21T15:44:48.546Z"
 }
