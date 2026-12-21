@@ -1779,7 +1779,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1466,
+      "title": "Prepare app v11.0.3-corto for corto [medium]",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1466",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-21T08:16:04Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1836,5 +1846,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T08:13:33.055Z"
+  "fetchedAt": "2026-12-21T08:18:33.237Z"
 }
