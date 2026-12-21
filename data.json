@@ -885,6 +885,16 @@
         "requestedAt": "2026-12-21T17:17:47Z"
       },
       {
+        "number": 73,
+        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.19.1 to 1.20.2",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/73",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T19:00:29Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -1058,6 +1068,16 @@
         "requestedAt": "2026-12-21T17:17:46Z"
       },
       {
+        "number": 73,
+        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.19.1 to 1.20.2",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/73",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T19:00:28Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -1175,5 +1195,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T18:59:51.252Z"
+  "fetchedAt": "2026-12-21T19:04:50.990Z"
 }
