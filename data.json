@@ -276,6 +276,16 @@
         "requestedAt": "2026-12-21T03:11:49Z"
       },
       {
+        "number": 3959,
+        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T03:18:14Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -486,6 +496,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T03:11:48Z"
+      },
+      {
+        "number": 3959,
+        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T03:18:13Z"
       },
       {
         "number": 1224,
@@ -720,6 +740,16 @@
         "requestedAt": "2026-12-21T03:11:47Z"
       },
       {
+        "number": 3959,
+        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T03:18:13Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -771,6 +801,26 @@
       }
     ],
     "renaynay": [
+      {
+        "number": 5480,
+        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-21T03:21:46Z"
+      },
+      {
+        "number": 5483,
+        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-21T03:22:48Z"
+      },
       {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
@@ -942,18 +992,7 @@
         "requestedAt": "2026-12-21T02:06:46Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 385,
-        "title": "fix: [low] initialize NmtHasher.tp to invalid sentinel matching Reset",
-        "url": "https://github.com/celestiaorg/nmt/pull/385",
-        "repo": "nmt",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-20T10:20:57Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -984,6 +1023,26 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T23:07:31Z"
+      },
+      {
+        "number": 5480,
+        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T03:21:44Z"
+      },
+      {
+        "number": 5483,
+        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T03:22:46Z"
       },
       {
         "number": 68,
@@ -1259,6 +1318,26 @@
         "requestedAt": "2026-12-16T12:59:24Z"
       },
       {
+        "number": 5480,
+        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T03:21:45Z"
+      },
+      {
+        "number": 5483,
+        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T03:22:47Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -1492,31 +1571,31 @@
   },
   "unassigned": [
     {
-      "number": 5480,
-      "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
+      "number": 5482,
+      "title": "fix(api/rpc): [high] reject requests without an auth token when auth is enabled",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5482",
       "repo": "celestia-node",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-21T03:16:36Z"
+      "waitingSince": "2026-12-21T03:18:24Z"
     },
     {
-      "number": 5483,
-      "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
-      "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
+      "number": 5481,
+      "title": "fix(shwap/p2p/shrex): [high] bound shrex responses by the square before reading them",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5481",
       "repo": "celestia-node",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-21T03:17:16Z"
+      "waitingSince": "2026-12-21T03:19:52Z"
     },
     {
-      "number": 3959,
-      "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-21T03:17:29Z"
+      "number": 618,
+      "title": "chore(peers): [medium] refresh mocha-5 peers",
+      "url": "https://github.com/celestiaorg/networks/pull/618",
+      "repo": "networks",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-21T03:21:52Z"
     }
   ],
   "teamMembers": [
@@ -1575,5 +1654,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T03:18:02.306Z"
+  "fetchedAt": "2026-12-21T03:23:02.303Z"
 }
