@@ -1036,36 +1036,6 @@
         "requestedAt": "2026-12-14T01:01:30Z"
       },
       {
-        "number": 5465,
-        "title": "chore(deps): [medium] bump alpine from 3.24.4 to 3.25.0",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5465",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-14T11:02:44Z"
-      },
-      {
-        "number": 5467,
-        "title": "chore(deps): [medium] bump actions/upload-artifact from 6.0.0 to 7.0.2",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5467",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-14T11:04:20Z"
-      },
-      {
-        "number": 5468,
-        "title": "chore(deps): [medium] bump actions/setup-go from 6.5.0 to 7.1.0",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5468",
-        "repo": "celestia-node",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-14T11:04:31Z"
-      },
-      {
         "number": 58,
         "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 6 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/58",
@@ -1347,5 +1317,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T16:14:49.061Z"
+  "fetchedAt": "2026-12-21T16:19:49.174Z"
 }
