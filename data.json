@@ -72,16 +72,6 @@
         "requestedAt": "2026-12-18T23:10:07Z"
       },
       {
-        "number": 620,
-        "title": "ci(peers): [medium] request reviewers on peer refresh PRs",
-        "url": "https://github.com/celestiaorg/networks/pull/620",
-        "repo": "networks",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-21T03:57:59Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -192,16 +182,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T23:09:53Z"
-      },
-      {
-        "number": 620,
-        "title": "ci(peers): [medium] request reviewers on peer refresh PRs",
-        "url": "https://github.com/celestiaorg/networks/pull/620",
-        "repo": "networks",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-21T03:58:00Z"
       },
       {
         "number": 619,
@@ -334,6 +314,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-21T03:11:49Z"
+      },
+      {
+        "number": 9011,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9011",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T03:58:55Z"
       },
       {
         "number": 8998,
@@ -546,6 +536,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T03:11:48Z"
+      },
+      {
+        "number": 9011,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9011",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T03:58:54Z"
       },
       {
         "number": 1224,
@@ -778,6 +778,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T03:11:47Z"
+      },
+      {
+        "number": 9011,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9011",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T03:58:53Z"
       },
       {
         "number": 8890,
@@ -1716,5 +1726,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T03:58:31.267Z"
+  "fetchedAt": "2026-12-21T04:03:29.668Z"
 }
