@@ -378,16 +378,6 @@
         "requestedAt": "2026-12-19T04:32:25Z"
       },
       {
-        "number": 8995,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T04:32:34Z"
-      },
-      {
         "number": 8999,
         "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
@@ -648,16 +638,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T04:32:24Z"
-      },
-      {
-        "number": 8995,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T04:32:33Z"
       },
       {
         "number": 8999,
@@ -1727,5 +1707,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T14:59:48.880Z"
+  "fetchedAt": "2026-12-21T15:04:48.063Z"
 }
