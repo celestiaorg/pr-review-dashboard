@@ -336,6 +336,56 @@
         "requestedAt": "2026-12-21T04:16:03Z"
       },
       {
+        "number": 8965,
+        "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:38:13Z"
+      },
+      {
+        "number": 8966,
+        "title": "feat(fibre): [medium] sign validator receipts with the configured consensus key",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8966",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:38:14Z"
+      },
+      {
+        "number": 8967,
+        "title": "test(fibre): [medium] settle a mixed certificate across an ML-DSA key handover",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8967",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:38:14Z"
+      },
+      {
+        "number": 8968,
+        "title": "feat(tools): [medium] exercise ML-DSA validators in Talis and Fibre readiness",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8968",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:38:16Z"
+      },
+      {
+        "number": 8893,
+        "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
+        "repo": "celestia-app",
+        "author": "walldiss",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:38:17Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -1786,5 +1836,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T04:33:30.302Z"
+  "fetchedAt": "2026-12-21T04:38:30.341Z"
 }
