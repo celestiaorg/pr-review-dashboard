@@ -308,16 +308,6 @@
         "requestedAt": "2026-12-19T00:06:41Z"
       },
       {
-        "number": 8990,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:33:55Z"
-      },
-      {
         "number": 9009,
         "title": "fix(app): [high] tighten the packet-forward memo filter",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9009",
@@ -478,16 +468,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-19T00:06:40Z"
-      },
-      {
-        "number": 8990,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:33:54Z"
       },
       {
         "number": 9009,
@@ -782,18 +762,7 @@
         "requestedAt": "2026-12-21T02:06:46Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 9016,
-        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-21T16:07:19Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1220,17 +1189,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 1476,
-      "title": "Prepare app v11.0.3-mocha for mocha [medium]",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1476",
-      "repo": "infrastructure",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-21T17:39:34Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1287,5 +1246,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T17:44:50.362Z"
+  "fetchedAt": "2026-12-21T17:49:50.494Z"
 }
