@@ -326,6 +326,16 @@
         "requestedAt": "2026-12-21T03:58:55Z"
       },
       {
+        "number": 9012,
+        "title": "fix(app): [high] bound the nesting depth of query requests",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T04:16:03Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -546,6 +556,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T03:58:54Z"
+      },
+      {
+        "number": 9012,
+        "title": "fix(app): [high] bound the nesting depth of query requests",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T04:16:03Z"
       },
       {
         "number": 1224,
@@ -788,6 +808,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T03:58:53Z"
+      },
+      {
+        "number": 9012,
+        "title": "fix(app): [high] bound the nesting depth of query requests",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T04:16:02Z"
       },
       {
         "number": 8890,
@@ -1756,5 +1786,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T04:13:30.119Z"
+  "fetchedAt": "2026-12-21T04:18:29.693Z"
 }
