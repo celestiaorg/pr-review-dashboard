@@ -386,6 +386,16 @@
         "requestedAt": "2026-12-21T09:48:32Z"
       },
       {
+        "number": 9015,
+        "title": "chore(deps): [high] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T09:52:42Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -636,6 +646,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T09:48:32Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [high] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T09:52:41Z"
       },
       {
         "number": 8998,
@@ -898,6 +918,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T09:48:31Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [high] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T09:52:40Z"
       },
       {
         "number": 8890,
@@ -1192,6 +1222,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-21T09:48:30Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [high] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T09:52:40Z"
       }
     ],
     "vgonkivs": [
@@ -1877,5 +1917,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T09:49:04.926Z"
+  "fetchedAt": "2026-12-21T09:54:04.790Z"
 }
