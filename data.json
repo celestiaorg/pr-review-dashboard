@@ -238,16 +238,6 @@
         "requestedAt": "2026-12-08T20:46:33Z"
       },
       {
-        "number": 8964,
-        "title": "feat(fibre): [medium] download admission slot wait metric and shard-sized read buffer",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8964",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-15T16:57:40Z"
-      },
-      {
         "number": 8965,
         "title": "feat(fibre)!: [high] verify Ed25519 and ML-DSA-65 certificates against historical keys",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8965",
@@ -468,16 +458,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
-      },
-      {
-        "number": 8964,
-        "title": "feat(fibre): [medium] download admission slot wait metric and shard-sized read buffer",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8964",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-15T16:57:39Z"
       },
       {
         "number": 8965,
@@ -1367,5 +1347,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T16:09:49.441Z"
+  "fetchedAt": "2026-12-21T16:14:49.061Z"
 }
