@@ -882,6 +882,16 @@
         "requestedAt": "2026-12-21T03:25:25Z"
       },
       {
+        "number": 5484,
+        "title": "fix(nodebuilder/p2p): [high] resize bridge inbound stream limits",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5484",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-21T04:11:15Z"
+      },
+      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -1123,6 +1133,16 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-21T03:25:23Z"
+      },
+      {
+        "number": 5484,
+        "title": "fix(nodebuilder/p2p): [high] resize bridge inbound stream limits",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5484",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T04:11:14Z"
       },
       {
         "number": 68,
@@ -1438,6 +1458,16 @@
         "requestedAt": "2026-12-21T03:25:24Z"
       },
       {
+        "number": 5484,
+        "title": "fix(nodebuilder/p2p): [high] resize bridge inbound stream limits",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5484",
+        "repo": "celestia-node",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T04:11:15Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -1726,5 +1756,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T04:08:29.829Z"
+  "fetchedAt": "2026-12-21T04:13:30.119Z"
 }
