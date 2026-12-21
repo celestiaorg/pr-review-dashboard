@@ -1237,7 +1237,7 @@
       },
       {
         "number": 5466,
-        "title": "chore(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.4 in the patch-updates group",
+        "title": "chore(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.6 in the patch-updates group across 1 directory",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5466",
         "repo": "celestia-node",
         "author": "dependabot",
@@ -1540,7 +1540,7 @@
       },
       {
         "number": 5466,
-        "title": "chore(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.4 in the patch-updates group",
+        "title": "chore(deps): [medium] bump linear/linear-release-action from 0.18.3 to 0.18.6 in the patch-updates group across 1 directory",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5466",
         "repo": "celestia-node",
         "author": "dependabot",
@@ -1737,5 +1737,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T11:04:05.627Z"
+  "fetchedAt": "2026-12-21T11:09:05.454Z"
 }
