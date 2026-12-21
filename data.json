@@ -683,7 +683,7 @@
       },
       {
         "number": 5485,
-        "title": "refactor(store)!: [high] remove the unused Bitswap blockstore cache",
+        "title": "perf(shrex): [high] reuse disk-backed EDS accessors across requests",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5485",
         "repo": "celestia-node",
         "author": "walldiss",
@@ -937,7 +937,7 @@
       },
       {
         "number": 5485,
-        "title": "refactor(store)!: [high] remove the unused Bitswap blockstore cache",
+        "title": "perf(shrex): [high] reuse disk-backed EDS accessors across requests",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5485",
         "repo": "celestia-node",
         "author": "walldiss",
@@ -1357,5 +1357,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T15:59:48.562Z"
+  "fetchedAt": "2026-12-21T16:04:48.952Z"
 }
