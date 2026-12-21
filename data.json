@@ -23,7 +23,7 @@
       },
       {
         "number": 1464,
-        "title": "feat(da-proxy): [high] compress JSON-RPC responses on service vhosts",
+        "title": "feat(da-proxy): [high] compress JSON-RPC responses on mocha service vhosts",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1464",
         "repo": "infrastructure",
         "author": "rootulp",
@@ -115,7 +115,7 @@
     "pippokr": [
       {
         "number": 1464,
-        "title": "feat(da-proxy): [high] compress JSON-RPC responses on service vhosts",
+        "title": "feat(da-proxy): [high] compress JSON-RPC responses on mocha service vhosts",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1464",
         "repo": "infrastructure",
         "author": "rootulp",
@@ -1155,5 +1155,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T19:24:51.145Z"
+  "fetchedAt": "2026-12-21T19:29:51.226Z"
 }
