@@ -448,6 +448,16 @@
         "requestedAt": "2026-12-21T04:16:03Z"
       },
       {
+        "number": 1225,
+        "title": "perf(types): [high] verify commit signatures in parallel with Rayon",
+        "url": "https://github.com/celestiaorg/lumina/pull/1225",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T12:42:30Z"
+      },
+      {
         "number": 1224,
         "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
         "url": "https://github.com/celestiaorg/lumina/pull/1224",
@@ -1459,6 +1469,16 @@
         "requestedAt": "2026-12-21T04:11:15Z"
       },
       {
+        "number": 1225,
+        "title": "perf(types): [high] verify commit signatures in parallel with Rayon",
+        "url": "https://github.com/celestiaorg/lumina/pull/1225",
+        "repo": "lumina",
+        "author": "citizen-stig",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T12:42:29Z"
+      },
+      {
         "number": 68,
         "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
@@ -1757,5 +1777,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T12:39:07.058Z"
+  "fetchedAt": "2026-12-21T12:44:07.708Z"
 }
