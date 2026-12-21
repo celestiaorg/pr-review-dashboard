@@ -926,16 +926,6 @@
         "requestedAt": "2026-12-09T00:54:33Z"
       },
       {
-        "number": 56,
-        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/56",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-09T00:54:41Z"
-      },
-      {
         "number": 461,
         "title": "chore(deps): [high] bump go.opentelemetry.io/otel/sdk from 1.47.0 to 1.48.0",
         "url": "https://github.com/celestiaorg/go-header/pull/461",
@@ -996,16 +986,6 @@
         "requestedAt": "2026-12-14T01:01:30Z"
       },
       {
-        "number": 58,
-        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 6 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/58",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-15T01:44:15Z"
-      },
-      {
         "number": 5471,
         "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 21 updates",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5471",
@@ -1024,6 +1004,26 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-18T04:03:37Z"
+      },
+      {
+        "number": 59,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 7 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/59",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T17:17:34Z"
+      },
+      {
+        "number": 60,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/60",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T17:17:47Z"
       },
       {
         "number": 5190,
@@ -1179,6 +1179,26 @@
         "requestedAt": "2026-12-17T20:49:20Z"
       },
       {
+        "number": 59,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 7 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/59",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T17:17:33Z"
+      },
+      {
+        "number": 60,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/60",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-21T17:17:46Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -1277,5 +1297,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T17:14:49.482Z"
+  "fetchedAt": "2026-12-21T17:19:49.787Z"
 }
