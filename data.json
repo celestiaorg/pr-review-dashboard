@@ -156,46 +156,6 @@
     ],
     "damiannolan": [
       {
-        "number": 344,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/344",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:05:11Z"
-      },
-      {
-        "number": 3956,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3956",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:06:41Z"
-      },
-      {
-        "number": 8989,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize (backport #8987)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8989",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:33:55Z"
-      },
-      {
-        "number": 8990,
-        "title": "fix(app): [high] reject simulate txs larger than MaxTxSize",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8990",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T00:33:57Z"
-      },
-      {
         "number": 8994,
         "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
@@ -204,16 +164,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-19T04:32:26Z"
-      },
-      {
-        "number": 8995,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v12 (backport #8994)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8995",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T04:32:35Z"
       },
       {
         "number": 8999,
@@ -324,16 +274,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-21T04:38:17Z"
-      },
-      {
-        "number": 9013,
-        "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-21T09:46:52Z"
       },
       {
         "number": 9014,
@@ -1877,5 +1817,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T10:29:05.184Z"
+  "fetchedAt": "2026-12-21T10:34:05.997Z"
 }
