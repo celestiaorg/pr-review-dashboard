@@ -156,26 +156,6 @@
     ],
     "damiannolan": [
       {
-        "number": 9007,
-        "title": "fix(user): [high] keep signed txs tracked across sequence gaps and bound sequence retries (backport #8953)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9007",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-21T03:11:49Z"
-      },
-      {
-        "number": 9011,
-        "title": "fix(user): [high] keep pruned txs' sequences from being signed again",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9011",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-21T03:58:55Z"
-      },
-      {
         "number": 9012,
         "title": "fix(app): [high] bound the nesting depth of query requests",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
@@ -1717,5 +1697,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T15:19:50.469Z"
+  "fetchedAt": "2026-12-21T15:24:48.765Z"
 }
