@@ -156,26 +156,6 @@
     ],
     "damiannolan": [
       {
-        "number": 8994,
-        "title": "feat(fibre)!: [high] cap PayForFibre messages at 200 per block in v13",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8994",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T04:32:26Z"
-      },
-      {
-        "number": 8999,
-        "title": "chore(talis): [low] update the mainnet stake snapshot to Dec 19",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8999",
-        "repo": "celestia-app",
-        "author": "walldiss",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T20:19:38Z"
-      },
-      {
         "number": 9008,
         "title": "fix(app): [high] admit only utia deposits into the community pool and validator rewards pools",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9008",
@@ -294,16 +274,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-21T09:52:42Z"
-      },
-      {
-        "number": 8998,
-        "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
-        "repo": "celestia-app",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-19T05:27:00Z"
       }
     ],
     "ninabarbakadze": [
@@ -1817,5 +1787,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T10:34:05.997Z"
+  "fetchedAt": "2026-12-21T10:39:04.980Z"
 }
