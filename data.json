@@ -42,6 +42,16 @@
         "requestedAt": "2026-12-18T23:10:07Z"
       },
       {
+        "number": 1472,
+        "title": "docs(uptime-kuma): [low] correct the backup-pager escalation policy and note the reboot ack",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1472",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-21T12:51:48Z"
+      },
+      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -1044,6 +1054,16 @@
         "requestedAt": "2026-12-21T12:27:32Z"
       },
       {
+        "number": 1472,
+        "title": "docs(uptime-kuma): [low] correct the backup-pager escalation policy and note the reboot ack",
+        "url": "https://github.com/celestiaorg/infrastructure/pull/1472",
+        "repo": "infrastructure",
+        "author": "pippokr",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T12:52:02Z"
+      },
+      {
         "number": 9013,
         "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
@@ -1777,5 +1797,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T12:49:06.930Z"
+  "fetchedAt": "2026-12-21T12:54:06.837Z"
 }
