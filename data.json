@@ -33,7 +33,7 @@
       },
       {
         "number": 1463,
-        "title": "feat(da-proxy): [high] enable BBR and fq on service nodes",
+        "title": "feat(da-proxy): [high] enable BBR and fq on mocha service nodes",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
         "repo": "infrastructure",
         "author": "rootulp",
@@ -125,7 +125,7 @@
       },
       {
         "number": 1463,
-        "title": "feat(da-proxy): [high] enable BBR and fq on service nodes",
+        "title": "feat(da-proxy): [high] enable BBR and fq on mocha service nodes",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
         "repo": "infrastructure",
         "author": "rootulp",
@@ -226,26 +226,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-18T23:07:32Z"
-      },
-      {
-        "number": 344,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/344",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:05:10Z"
-      },
-      {
-        "number": 3956,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3956",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-19T00:06:41Z"
       },
       {
         "number": 9009,
@@ -358,26 +338,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
-      },
-      {
-        "number": 344,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/344",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:05:09Z"
-      },
-      {
-        "number": 3956,
-        "title": "docs: [low] describe the fork's upstream base and changes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3956",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-19T00:06:40Z"
       },
       {
         "number": 9009,
@@ -1195,5 +1155,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T19:19:51.401Z"
+  "fetchedAt": "2026-12-21T19:24:51.145Z"
 }
