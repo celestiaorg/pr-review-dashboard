@@ -1761,6 +1761,15 @@
   },
   "unassigned": [
     {
+      "number": 1468,
+      "title": "fix(ci): [medium] node and da-proxy prepare-version derive the base config from the live pin",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1468",
+      "repo": "infrastructure",
+      "author": "pippokr",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T08:35:16Z"
+    },
+    {
       "number": 1466,
       "title": "Prepare app v11.0.3-corto for corto [medium]",
       "url": "https://github.com/celestiaorg/infrastructure/pull/1466",
@@ -1826,5 +1835,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T08:33:33.507Z"
+  "fetchedAt": "2026-12-21T08:38:33.885Z"
 }
