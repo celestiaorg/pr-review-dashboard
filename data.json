@@ -256,16 +256,6 @@
         "requestedAt": "2026-12-21T03:11:49Z"
       },
       {
-        "number": 3959,
-        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-21T03:18:14Z"
-      },
-      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -476,16 +466,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T03:11:48Z"
-      },
-      {
-        "number": 3959,
-        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-21T03:18:13Z"
       },
       {
         "number": 1224,
@@ -718,16 +698,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T03:11:47Z"
-      },
-      {
-        "number": 3959,
-        "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-21T03:18:13Z"
       },
       {
         "number": 8890,
@@ -1685,5 +1655,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T03:33:02.357Z"
+  "fetchedAt": "2026-12-21T03:38:02.322Z"
 }
