@@ -1490,7 +1490,35 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 5480,
+      "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
+      "repo": "celestia-node",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T03:16:36Z"
+    },
+    {
+      "number": 5483,
+      "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+      "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
+      "repo": "celestia-node",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T03:17:16Z"
+    },
+    {
+      "number": 3959,
+      "title": "fix(rpc): [medium] deprecate PingPongLatencyTimer and fix ping latency timing",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3959",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T03:17:29Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1547,5 +1575,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T03:13:02.278Z"
+  "fetchedAt": "2026-12-21T03:18:02.306Z"
 }
