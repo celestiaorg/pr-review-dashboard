@@ -476,6 +476,16 @@
         "authorCategory": "external",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-20T10:20:57Z"
+      },
+      {
+        "number": 70,
+        "title": "fix(serde): guard Unmarshal against empty varint and truncated payloads",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/70",
+        "repo": "go-libp2p-messenger",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T02:06:45Z"
       }
     ],
     "rach-id": [
@@ -830,6 +840,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-19T23:14:22Z"
+      },
+      {
+        "number": 70,
+        "title": "fix(serde): guard Unmarshal against empty varint and truncated payloads",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/70",
+        "repo": "go-libp2p-messenger",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-21T02:06:46Z"
       }
     ],
     "rootulp": [
@@ -1124,6 +1144,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-19T23:14:22Z"
+      },
+      {
+        "number": 70,
+        "title": "fix(serde): guard Unmarshal against empty varint and truncated payloads",
+        "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/70",
+        "repo": "go-libp2p-messenger",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-21T02:06:44Z"
       }
     ],
     "theodorebugnet": [],
@@ -1427,5 +1457,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T02:03:01.269Z"
+  "fetchedAt": "2026-12-21T02:08:01.368Z"
 }
