@@ -1689,6 +1689,15 @@
       "author": "pippokr",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-21T11:43:06Z"
+    },
+    {
+      "number": 1471,
+      "title": "cleanup(da-proxy): [high] retire the service-sourced transitional ufw allows on mainnet backends",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1471",
+      "repo": "infrastructure",
+      "author": "pippokr",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T12:24:03Z"
     }
   ],
   "teamMembers": [
@@ -1747,5 +1756,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T12:19:06.875Z"
+  "fetchedAt": "2026-12-21T12:24:06.895Z"
 }
