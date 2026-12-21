@@ -468,16 +468,6 @@
         "requestedAt": "2026-12-21T09:46:52Z"
       },
       {
-        "number": 9014,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-21T09:48:32Z"
-      },
-      {
         "number": 9015,
         "title": "chore(deps): [high] bump the go-deps group with 19 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
@@ -728,16 +718,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T09:46:51Z"
-      },
-      {
-        "number": 9014,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-21T09:48:31Z"
       },
       {
         "number": 9015,
@@ -1042,16 +1022,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-21T09:46:50Z"
-      },
-      {
-        "number": 9014,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-21T09:48:30Z"
       },
       {
         "number": 9015,
@@ -1757,5 +1727,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T14:09:08.378Z"
+  "fetchedAt": "2026-12-21T14:14:08.672Z"
 }
