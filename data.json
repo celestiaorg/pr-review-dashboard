@@ -82,6 +82,26 @@
         "requestedAt": "2026-12-13T01:03:28Z"
       },
       {
+        "number": 619,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/619",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-21T03:48:12Z"
+      },
+      {
+        "number": 618,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/618",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-21T03:48:14Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -100,6 +120,16 @@
         "authorCategory": "external",
         "reviewer": "chatton",
         "requestedAt": "2026-12-09T00:54:43Z"
+      },
+      {
+        "number": 590,
+        "title": "chore(seeds): [high] add NODERS seeds for celestia and mocha-5",
+        "url": "https://github.com/celestiaorg/networks/pull/590",
+        "repo": "networks",
+        "author": "alexeymoskalev-devops",
+        "authorCategory": "external",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-21T03:48:15Z"
       }
     ],
     "pippokr": [
@@ -152,6 +182,36 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T23:09:53Z"
+      },
+      {
+        "number": 619,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/619",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-21T03:48:13Z"
+      },
+      {
+        "number": 618,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/618",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-21T03:48:14Z"
+      },
+      {
+        "number": 590,
+        "title": "chore(seeds): [high] add NODERS seeds for celestia and mocha-5",
+        "url": "https://github.com/celestiaorg/networks/pull/590",
+        "repo": "networks",
+        "author": "alexeymoskalev-devops",
+        "authorCategory": "external",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-21T03:48:15Z"
       }
     ],
     "damiannolan": [
@@ -1579,26 +1639,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 618,
-      "title": "chore(peers): [medium] refresh mocha-5 peers",
-      "url": "https://github.com/celestiaorg/networks/pull/618",
-      "repo": "networks",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-21T03:21:52Z"
-    },
-    {
-      "number": 619,
-      "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
-      "url": "https://github.com/celestiaorg/networks/pull/619",
-      "repo": "networks",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-21T03:23:20Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1655,5 +1696,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T03:43:29.802Z"
+  "fetchedAt": "2026-12-21T03:48:29.491Z"
 }
