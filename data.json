@@ -366,6 +366,26 @@
         "requestedAt": "2026-12-21T04:38:17Z"
       },
       {
+        "number": 9013,
+        "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T09:46:52Z"
+      },
+      {
+        "number": 9014,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T09:48:32Z"
+      },
+      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -596,6 +616,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-18T23:10:50Z"
+      },
+      {
+        "number": 9013,
+        "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T09:46:52Z"
+      },
+      {
+        "number": 9014,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T09:48:32Z"
       },
       {
         "number": 8998,
@@ -838,6 +878,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T04:16:02Z"
+      },
+      {
+        "number": 9013,
+        "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T09:46:51Z"
+      },
+      {
+        "number": 9014,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T09:48:31Z"
       },
       {
         "number": 8890,
@@ -1112,7 +1172,28 @@
         "requestedAt": "2026-12-21T02:06:46Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 9013,
+        "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9013",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T09:46:50Z"
+      },
+      {
+        "number": 9014,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9014",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T09:48:30Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1796,5 +1877,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T09:44:04.578Z"
+  "fetchedAt": "2026-12-21T09:49:04.926Z"
 }
