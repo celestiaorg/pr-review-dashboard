@@ -1220,7 +1220,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1476,
+      "title": "Prepare app v11.0.3-mocha for mocha [medium]",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1476",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-21T17:39:34Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1277,5 +1287,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T17:34:50.654Z"
+  "fetchedAt": "2026-12-21T17:39:52.033Z"
 }
