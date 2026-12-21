@@ -378,14 +378,14 @@
         "requestedAt": "2026-12-21T12:42:30Z"
       },
       {
-        "number": 1224,
-        "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory",
-        "url": "https://github.com/celestiaorg/lumina/pull/1224",
-        "repo": "lumina",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 9016,
+        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T23:10:50Z"
+        "requestedAt": "2026-12-21T16:07:21Z"
       },
       {
         "number": 9013,
@@ -568,6 +568,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T04:16:02Z"
+      },
+      {
+        "number": 9016,
+        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T16:07:20Z"
       },
       {
         "number": 9013,
@@ -843,6 +853,16 @@
       }
     ],
     "rootulp": [
+      {
+        "number": 9016,
+        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
+        "repo": "celestia-app",
+        "author": "damiannolan",
+        "authorCategory": "coworker",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T16:07:19Z"
+      },
       {
         "number": 9013,
         "title": "chore(deps): [medium] bump the go-deps-docker-e2e group in /test/docker-e2e with 3 updates",
@@ -1290,17 +1310,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 9016,
-      "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
-      "repo": "celestia-app",
-      "author": "damiannolan",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-21T15:56:14Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1357,5 +1367,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T16:04:48.952Z"
+  "fetchedAt": "2026-12-21T16:09:49.441Z"
 }
