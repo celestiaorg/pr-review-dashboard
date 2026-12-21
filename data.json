@@ -1759,7 +1759,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1469,
+      "title": "Prepare da-proxy-app v11.0.3-corto for corto [medium]",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1469",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-21T09:13:44Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1816,5 +1826,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T09:09:05.249Z"
+  "fetchedAt": "2026-12-21T09:14:04.473Z"
 }
