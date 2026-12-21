@@ -22,16 +22,6 @@
         "requestedAt": "2026-12-10T11:11:06Z"
       },
       {
-        "number": 1450,
-        "title": "feat(da-proxy): [high] run adapter evaluator v0.2.0 with bulk-sync reads on mainnet",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1450",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-17T17:04:43Z"
-      },
-      {
         "number": 1455,
         "title": "Prepare da-proxy-service v0.3.0 for mainnet [high]",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1455",
@@ -133,16 +123,6 @@
       }
     ],
     "pippokr": [
-      {
-        "number": 1450,
-        "title": "feat(da-proxy): [high] run adapter evaluator v0.2.0 with bulk-sync reads on mainnet",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1450",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-17T17:04:30Z"
-      },
       {
         "number": 1455,
         "title": "Prepare da-proxy-service v0.3.0 for mainnet [high]",
@@ -1816,5 +1796,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T09:29:04.159Z"
+  "fetchedAt": "2026-12-21T09:34:04.309Z"
 }
