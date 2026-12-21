@@ -42,16 +42,6 @@
         "requestedAt": "2026-12-18T23:10:07Z"
       },
       {
-        "number": 1474,
-        "title": "ci: [low] run the orphaned python test suites",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1474",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-21T15:27:04Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -1470,7 +1460,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1474,
+      "title": "ci: [low] run the orphaned python test suites",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1474",
+      "repo": "infrastructure",
+      "author": "pippokr",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-21T15:17:58Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1527,5 +1527,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-21T15:34:48.544Z"
+  "fetchedAt": "2026-12-21T15:39:48.864Z"
 }
