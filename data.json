@@ -184,6 +184,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-21T04:38:17Z"
+      },
+      {
+        "number": 3965,
+        "title": "fix(libs/bits): guard against negative index in BitArray getIndex and setIndex",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
+        "repo": "celestia-core",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T01:05:50Z"
       }
     ],
     "ninabarbakadze": [
@@ -316,6 +326,16 @@
         "authorCategory": "external",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-21T02:06:45Z"
+      },
+      {
+        "number": 3965,
+        "title": "fix(libs/bits): guard against negative index in BitArray getIndex and setIndex",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
+        "repo": "celestia-core",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T01:05:49Z"
       }
     ],
     "rach-id": [
@@ -418,6 +438,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-20T10:20:56Z"
+      },
+      {
+        "number": 3965,
+        "title": "fix(libs/bits): guard against negative index in BitArray getIndex and setIndex",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
+        "repo": "celestia-core",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T01:05:48Z"
       }
     ],
     "renaynay": [
@@ -642,7 +672,18 @@
         "requestedAt": "2026-12-22T00:41:31Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 3965,
+        "title": "fix(libs/bits): guard against negative index in BitArray getIndex and setIndex",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
+        "repo": "celestia-core",
+        "author": "ridloabelian",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-22T01:05:47Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1127,15 +1168,6 @@
       "author": "github-actions",
       "authorCategory": "bot",
       "waitingSince": "2026-12-21T18:47:39Z"
-    },
-    {
-      "number": 3965,
-      "title": "fix(libs/bits): guard against negative index in BitArray getIndex and setIndex",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
-      "repo": "celestia-core",
-      "author": "ridloabelian",
-      "authorCategory": "external",
-      "waitingSince": "2026-12-22T01:05:17Z"
     }
   ],
   "teamMembers": [
@@ -1194,5 +1226,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T01:05:24.712Z"
+  "fetchedAt": "2026-12-22T01:10:25.488Z"
 }
