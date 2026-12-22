@@ -42,16 +42,6 @@
         "requestedAt": "2026-12-18T23:09:50Z"
       },
       {
-        "number": 1463,
-        "title": "feat(da-proxy): [high] enable BBR and fq on mocha service nodes",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-18T23:10:07Z"
-      },
-      {
         "number": 1475,
         "title": "feat(monitoring): [high] ship the eden DA backlog alert left off #1435",
         "url": "https://github.com/celestiaorg/infrastructure/pull/1475",
@@ -132,16 +122,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-18T23:09:04Z"
-      },
-      {
-        "number": 1463,
-        "title": "feat(da-proxy): [high] enable BBR and fq on mocha service nodes",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1463",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-18T23:09:53Z"
       },
       {
         "number": 619,
@@ -1237,5 +1217,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T10:01:39.129Z"
+  "fetchedAt": "2026-12-22T10:06:39.179Z"
 }
