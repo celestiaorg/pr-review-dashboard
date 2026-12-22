@@ -154,6 +154,46 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-22T14:01:04Z"
+      },
+      {
+        "number": 9019,
+        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:05:22Z"
+      },
+      {
+        "number": 352,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:05:24Z"
+      },
+      {
+        "number": 9017,
+        "title": "fix(app)!: [high] tighten packet-forward handling",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9017",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:06:14Z"
+      },
+      {
+        "number": 9018,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:06:17Z"
       }
     ],
     "ninabarbakadze": [
@@ -198,16 +238,6 @@
         "requestedAt": "2026-12-17T14:13:38Z"
       },
       {
-        "number": 143,
-        "title": "docs: [low] tell clients to request compressed responses",
-        "url": "https://github.com/celestiaorg/da-proxy/pull/143",
-        "repo": "da-proxy",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-18T23:07:32Z"
-      },
-      {
         "number": 9009,
         "title": "fix(app): [high] tighten the packet-forward memo filter",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9009",
@@ -246,6 +276,56 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:01:03Z"
+      },
+      {
+        "number": 9019,
+        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:05:21Z"
+      },
+      {
+        "number": 352,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:05:23Z"
+      },
+      {
+        "number": 9017,
+        "title": "fix(app)!: [high] tighten packet-forward handling",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9017",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:06:13Z"
+      },
+      {
+        "number": 9018,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:06:16Z"
+      },
+      {
+        "number": 386,
+        "title": "fix(proof)!: [high] check the root of empty inclusion proofs",
+        "url": "https://github.com/celestiaorg/nmt/pull/386",
+        "repo": "nmt",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:06:41Z"
       },
       {
         "number": 8998,
@@ -358,6 +438,56 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:01:02Z"
+      },
+      {
+        "number": 9019,
+        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:05:20Z"
+      },
+      {
+        "number": 352,
+        "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:05:22Z"
+      },
+      {
+        "number": 9017,
+        "title": "fix(app)!: [high] tighten packet-forward handling",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9017",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:06:12Z"
+      },
+      {
+        "number": 9018,
+        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:06:15Z"
+      },
+      {
+        "number": 386,
+        "title": "fix(proof)!: [high] check the root of empty inclusion proofs",
+        "url": "https://github.com/celestiaorg/nmt/pull/386",
+        "repo": "nmt",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:06:40Z"
       },
       {
         "number": 8890,
@@ -684,16 +814,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-10T11:11:42Z"
-      },
-      {
-        "number": 143,
-        "title": "docs: [low] tell clients to request compressed responses",
-        "url": "https://github.com/celestiaorg/da-proxy/pull/143",
-        "repo": "da-proxy",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-18T23:07:31Z"
       },
       {
         "number": 5480,
@@ -1167,5 +1287,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:02:10.402Z"
+  "fetchedAt": "2026-12-22T14:07:09.885Z"
 }
