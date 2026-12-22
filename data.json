@@ -726,6 +726,16 @@
         "requestedAt": "2026-12-10T11:11:42Z"
       },
       {
+        "number": 72,
+        "title": "feat(server)!: [high] load signing keys from a systemd credential",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/72",
+        "repo": "fibre-gateway",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-18T15:20:50Z"
+      },
+      {
         "number": 5480,
         "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
@@ -999,6 +1009,16 @@
     "theodorebugnet": [],
     "walldiss": [
       {
+        "number": 72,
+        "title": "feat(server)!: [high] load signing keys from a systemd credential",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/72",
+        "repo": "fibre-gateway",
+        "author": "renaynay",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-18T15:20:48Z"
+      },
+      {
         "number": 5480,
         "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
@@ -1197,5 +1217,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T19:27:41.336Z"
+  "fetchedAt": "2026-12-22T19:32:41.244Z"
 }
