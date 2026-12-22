@@ -146,16 +146,6 @@
         "requestedAt": "2026-12-21T04:38:17Z"
       },
       {
-        "number": 351,
-        "title": "fix(x/auth): [high] decode nested multisignatures without copying",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/351",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:01:04Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -174,6 +164,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-22T14:15:40Z"
+      },
+      {
+        "number": 9023,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:18:04Z"
       }
     ],
     "ninabarbakadze": [
@@ -248,16 +248,6 @@
         "requestedAt": "2026-12-21T12:42:30Z"
       },
       {
-        "number": 351,
-        "title": "fix(x/auth): [high] decode nested multisignatures without copying",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/351",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-22T14:01:03Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -306,6 +296,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:15:39Z"
+      },
+      {
+        "number": 9023,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:18:03Z"
       },
       {
         "number": 8998,
@@ -410,16 +410,6 @@
         "requestedAt": "2026-12-21T04:16:02Z"
       },
       {
-        "number": 351,
-        "title": "fix(x/auth): [high] decode nested multisignatures without copying",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/351",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-22T14:01:02Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -468,6 +458,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:15:38Z"
+      },
+      {
+        "number": 9023,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:18:02Z"
       },
       {
         "number": 8890,
@@ -1199,17 +1199,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 9023,
-      "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-22T14:15:28Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1266,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:17:09.796Z"
+  "fetchedAt": "2026-12-22T14:22:10.282Z"
 }
