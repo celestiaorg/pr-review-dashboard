@@ -1149,7 +1149,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1483,
+      "title": "Prepare app v11.0.3 for mainnet [high]",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1483",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-22T14:33:47Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1206,5 +1216,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:32:10.127Z"
+  "fetchedAt": "2026-12-22T14:37:10.640Z"
 }
