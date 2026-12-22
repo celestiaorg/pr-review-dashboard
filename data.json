@@ -228,16 +228,6 @@
         "requestedAt": "2026-12-21T12:42:30Z"
       },
       {
-        "number": 9016,
-        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-21T16:07:21Z"
-      },
-      {
         "number": 8998,
         "title": "fix(rsema1d): [low] prevent int overflow in Config.Validate",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8998",
@@ -338,16 +328,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-21T04:16:02Z"
-      },
-      {
-        "number": 9016,
-        "title": "test(docker-e2e): [high] update an IBC client across an ML-DSA-65 rotation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9016",
-        "repo": "celestia-app",
-        "author": "damiannolan",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-21T16:07:20Z"
       },
       {
         "number": 8890,
@@ -1177,5 +1157,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T13:32:09.541Z"
+  "fetchedAt": "2026-12-22T13:37:09.579Z"
 }
