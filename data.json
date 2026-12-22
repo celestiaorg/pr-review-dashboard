@@ -194,6 +194,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-22T14:06:17Z"
+      },
+      {
+        "number": 9021,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:11:27Z"
       }
     ],
     "ninabarbakadze": [
@@ -326,6 +336,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:06:41Z"
+      },
+      {
+        "number": 9021,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:11:26Z"
       },
       {
         "number": 8998,
@@ -488,6 +508,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:06:40Z"
+      },
+      {
+        "number": 9021,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:11:25Z"
       },
       {
         "number": 8890,
@@ -772,18 +802,7 @@
         "requestedAt": "2026-12-22T00:41:31Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 3965,
-        "title": "fix(libs/bits): [low] guard against negative index in BitArray getIndex and setIndex",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3965",
-        "repo": "celestia-core",
-        "author": "ridloabelian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-22T01:05:47Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1287,5 +1306,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:07:09.885Z"
+  "fetchedAt": "2026-12-22T14:12:09.799Z"
 }
