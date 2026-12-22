@@ -156,6 +156,16 @@
         "requestedAt": "2026-12-22T14:05:24Z"
       },
       {
+        "number": 9021,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-22T14:23:54Z"
+      },
+      {
         "number": 9022,
         "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9022",
@@ -163,17 +173,7 @@
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:15:40Z"
-      },
-      {
-        "number": 9023,
-        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:18:04Z"
+        "requestedAt": "2026-12-22T14:23:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -1256,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:22:10.282Z"
+  "fetchedAt": "2026-12-22T14:27:10.244Z"
 }
