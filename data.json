@@ -156,16 +156,6 @@
         "requestedAt": "2026-12-22T14:01:04Z"
       },
       {
-        "number": 9019,
-        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:05:22Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -176,34 +166,14 @@
         "requestedAt": "2026-12-22T14:05:24Z"
       },
       {
-        "number": 9017,
-        "title": "fix(app)!: [high] tighten packet-forward handling",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9017",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:06:14Z"
-      },
-      {
-        "number": 9018,
-        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:06:17Z"
-      },
-      {
-        "number": 9021,
+        "number": 9022,
         "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9022",
         "repo": "celestia-app",
         "author": "rootulp",
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:11:27Z"
+        "requestedAt": "2026-12-22T14:15:40Z"
       }
     ],
     "ninabarbakadze": [
@@ -288,16 +258,6 @@
         "requestedAt": "2026-12-22T14:01:03Z"
       },
       {
-        "number": 9019,
-        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-22T14:05:21Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -318,16 +278,6 @@
         "requestedAt": "2026-12-22T14:06:13Z"
       },
       {
-        "number": 9018,
-        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-22T14:06:16Z"
-      },
-      {
         "number": 386,
         "title": "fix(proof)!: [high] check the root of empty inclusion proofs",
         "url": "https://github.com/celestiaorg/nmt/pull/386",
@@ -346,6 +296,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:11:26Z"
+      },
+      {
+        "number": 9022,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9022",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-22T14:15:39Z"
       },
       {
         "number": 8998,
@@ -460,16 +420,6 @@
         "requestedAt": "2026-12-22T14:01:02Z"
       },
       {
-        "number": 9019,
-        "title": "fix(app)!: [high] tighten packet-forward handling (backport #9017)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9019",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-22T14:05:20Z"
-      },
-      {
         "number": 352,
         "title": "perf(types): [high] make DecCoins truncate and scale helpers linear (backport #339 to v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/352",
@@ -490,16 +440,6 @@
         "requestedAt": "2026-12-22T14:06:12Z"
       },
       {
-        "number": 9018,
-        "title": "fix(user): [high] keep pruned txs' sequences from being signed again (backport #9011)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9018",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-22T14:06:15Z"
-      },
-      {
         "number": 386,
         "title": "fix(proof)!: [high] check the root of empty inclusion proofs",
         "url": "https://github.com/celestiaorg/nmt/pull/386",
@@ -518,6 +458,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:11:25Z"
+      },
+      {
+        "number": 9022,
+        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9022",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-22T14:15:38Z"
       },
       {
         "number": 8890,
@@ -1249,7 +1199,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 9023,
+      "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-22T14:15:28Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1306,5 +1266,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T14:12:09.799Z"
+  "fetchedAt": "2026-12-22T14:17:09.796Z"
 }
