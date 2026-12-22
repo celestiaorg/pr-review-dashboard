@@ -208,16 +208,6 @@
         "requestedAt": "2026-12-17T14:13:38Z"
       },
       {
-        "number": 9009,
-        "title": "fix(app): [high] tighten the packet-forward memo filter",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9009",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-21T03:10:59Z"
-      },
-      {
         "number": 9012,
         "title": "fix(app): [high] bound the nesting depth of query requests",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
@@ -358,16 +348,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-14T19:35:08Z"
-      },
-      {
-        "number": 9009,
-        "title": "fix(app): [high] tighten the packet-forward memo filter",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9009",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-21T03:10:58Z"
       },
       {
         "number": 9012,
@@ -1206,5 +1186,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-22T15:37:11.106Z"
+  "fetchedAt": "2026-12-22T15:42:11.276Z"
 }
