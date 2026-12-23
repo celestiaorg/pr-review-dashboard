@@ -204,6 +204,56 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-23T09:23:01Z"
+      },
+      {
+        "number": 3968,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.2 to 1.119.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3968",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:24:03Z"
+      },
+      {
+        "number": 3969,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.9 to 1.22.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3969",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:25:07Z"
+      },
+      {
+        "number": 3970,
+        "title": "build(deps): [high] bump golang.org/x/crypto from 0.60.0 to 0.62.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3970",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:25:23Z"
+      },
+      {
+        "number": 3971,
+        "title": "build(deps): [high] bump golang.org/x/net from 0.64.0 to 0.65.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3971",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:26:01Z"
+      },
+      {
+        "number": 3972,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.28 to 1.34.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3972",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:27:53Z"
       }
     ],
     "ninabarbakadze": [
@@ -326,6 +376,56 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-23T09:23:00Z"
+      },
+      {
+        "number": 3968,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.2 to 1.119.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3968",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:24:02Z"
+      },
+      {
+        "number": 3969,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.9 to 1.22.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3969",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:25:06Z"
+      },
+      {
+        "number": 3970,
+        "title": "build(deps): [high] bump golang.org/x/crypto from 0.60.0 to 0.62.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3970",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:25:22Z"
+      },
+      {
+        "number": 3971,
+        "title": "build(deps): [high] bump golang.org/x/net from 0.64.0 to 0.65.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3971",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:26:00Z"
+      },
+      {
+        "number": 3972,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.28 to 1.34.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3972",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:27:52Z"
       },
       {
         "number": 8998,
@@ -478,6 +578,56 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-23T09:22:59Z"
+      },
+      {
+        "number": 3968,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.2 to 1.119.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3968",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:24:01Z"
+      },
+      {
+        "number": 3969,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.9 to 1.22.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3969",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:25:05Z"
+      },
+      {
+        "number": 3970,
+        "title": "build(deps): [high] bump golang.org/x/crypto from 0.60.0 to 0.62.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3970",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:25:21Z"
+      },
+      {
+        "number": 3971,
+        "title": "build(deps): [high] bump golang.org/x/net from 0.64.0 to 0.65.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3971",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:25:59Z"
+      },
+      {
+        "number": 3972,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.28 to 1.34.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3972",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:27:51Z"
       },
       {
         "number": 8890,
@@ -802,6 +952,56 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-23T09:22:58Z"
+      },
+      {
+        "number": 3968,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.2 to 1.119.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3968",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:24:01Z"
+      },
+      {
+        "number": 3969,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.21.9 to 1.22.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3969",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:25:04Z"
+      },
+      {
+        "number": 3970,
+        "title": "build(deps): [high] bump golang.org/x/crypto from 0.60.0 to 0.62.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3970",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:25:20Z"
+      },
+      {
+        "number": 3971,
+        "title": "build(deps): [high] bump golang.org/x/net from 0.64.0 to 0.65.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3971",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:25:58Z"
+      },
+      {
+        "number": 3972,
+        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.33.28 to 1.34.1",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3972",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:27:50Z"
       }
     ],
     "vgonkivs": [
@@ -1270,7 +1470,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 3973,
+      "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.49.1 to 1.51.0",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3973",
+      "repo": "celestia-core",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-23T09:27:02Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1327,5 +1537,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T09:23:47.031Z"
+  "fetchedAt": "2026-12-23T09:28:47.659Z"
 }
