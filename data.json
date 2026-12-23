@@ -166,16 +166,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:06:41Z"
-      },
-      {
-        "number": 9023,
-        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-22T14:18:03Z"
       }
     ],
     "rach-id": [
@@ -218,16 +208,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:06:40Z"
-      },
-      {
-        "number": 9023,
-        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9023",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-22T14:18:02Z"
       },
       {
         "number": 8890,
@@ -946,5 +926,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T18:49:52.893Z"
+  "fetchedAt": "2026-12-23T18:54:52.102Z"
 }
