@@ -184,6 +184,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-22T14:23:57Z"
+      },
+      {
+        "number": 3967,
+        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.4 to 0.18.6",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3967",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:22:53Z"
+      },
+      {
+        "number": 3966,
+        "title": "build(deps): [high] bump gonum.org/v1/gonum from 0.17.0 to 0.18.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3966",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-23T09:23:01Z"
       }
     ],
     "ninabarbakadze": [
@@ -286,6 +306,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-22T14:18:03Z"
+      },
+      {
+        "number": 3967,
+        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.4 to 0.18.6",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3967",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:22:52Z"
+      },
+      {
+        "number": 3966,
+        "title": "build(deps): [high] bump gonum.org/v1/gonum from 0.17.0 to 0.18.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3966",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-23T09:23:00Z"
       },
       {
         "number": 8998,
@@ -418,6 +458,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-22T14:18:02Z"
+      },
+      {
+        "number": 3967,
+        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.4 to 0.18.6",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3967",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:22:51Z"
+      },
+      {
+        "number": 3966,
+        "title": "build(deps): [high] bump gonum.org/v1/gonum from 0.17.0 to 0.18.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3966",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-23T09:22:59Z"
       },
       {
         "number": 8890,
@@ -722,6 +782,26 @@
         "authorCategory": "coworker",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-22T15:50:33Z"
+      },
+      {
+        "number": 3967,
+        "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.4 to 0.18.6",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3967",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:22:50Z"
+      },
+      {
+        "number": 3966,
+        "title": "build(deps): [high] bump gonum.org/v1/gonum from 0.17.0 to 0.18.0",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3966",
+        "repo": "celestia-core",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-23T09:22:58Z"
       }
     ],
     "vgonkivs": [
@@ -1247,5 +1327,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T09:18:47.101Z"
+  "fetchedAt": "2026-12-23T09:23:47.031Z"
 }
