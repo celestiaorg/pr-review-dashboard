@@ -86,16 +86,6 @@
     ],
     "damiannolan": [
       {
-        "number": 9012,
-        "title": "fix(app): [high] bound the nesting depth of query requests",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-21T04:16:03Z"
-      },
-      {
         "number": 8893,
         "title": "docs(adr): [high] ADR-038 post-quantum Fibre attestations",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8893",
@@ -104,26 +94,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-21T04:38:17Z"
-      },
-      {
-        "number": 9021,
-        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9021",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:23:54Z"
-      },
-      {
-        "number": 9022,
-        "title": "fix(app): [medium] bound TxDecodeAmino input size and nesting depth",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9022",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-22T14:23:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -1016,5 +986,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T14:49:19.992Z"
+  "fetchedAt": "2026-12-23T14:54:19.590Z"
 }
