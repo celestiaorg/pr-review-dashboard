@@ -969,17 +969,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 1491,
-      "title": "Prepare fibre-gateway v0.2.0 for corto [medium]",
-      "url": "https://github.com/celestiaorg/infrastructure/pull/1491",
-      "repo": "infrastructure",
-      "author": "github-actions",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-23T15:41:48Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1036,5 +1026,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T15:44:49.291Z"
+  "fetchedAt": "2026-12-23T15:49:49.838Z"
 }
