@@ -423,7 +423,7 @@
       },
       {
         "number": 5488,
-        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "title": "fix(nodebuilder/core)!: [high] fail fast when bridge has no core endpoint",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
         "repo": "celestia-node",
         "author": "Ali-Karaki",
@@ -716,7 +716,7 @@
       },
       {
         "number": 5488,
-        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "title": "fix(nodebuilder/core)!: [high] fail fast when bridge has no core endpoint",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
         "repo": "celestia-node",
         "author": "Ali-Karaki",
@@ -859,7 +859,7 @@
       },
       {
         "number": 5488,
-        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "title": "fix(nodebuilder/core)!: [high] fail fast when bridge has no core endpoint",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
         "repo": "celestia-node",
         "author": "Ali-Karaki",
@@ -926,5 +926,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T21:35:29.028Z"
+  "fetchedAt": "2026-12-23T21:40:29.123Z"
 }
