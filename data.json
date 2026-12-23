@@ -824,16 +824,6 @@
     ],
     "rootulp": [
       {
-        "number": 1485,
-        "title": "fix(monitoring): [high] give Loki a writable tmp so retention prunes",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1485",
-        "repo": "infrastructure",
-        "author": "pippokr",
-        "authorCategory": "coworker",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-22T15:50:33Z"
-      },
-      {
         "number": 3967,
         "title": "build(deps): [medium] bump linear/linear-release-action from 0.18.4 to 0.18.6",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3967",
@@ -1407,5 +1397,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T10:34:15.794Z"
+  "fetchedAt": "2026-12-23T10:39:15.903Z"
 }
