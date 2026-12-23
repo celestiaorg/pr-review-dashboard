@@ -700,6 +700,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-22T00:41:31Z"
+      },
+      {
+        "number": 5488,
+        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
+        "repo": "celestia-node",
+        "author": "Ali-Karaki",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-23T02:46:25Z"
       }
     ],
     "rootulp": [
@@ -1024,6 +1034,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-22T00:41:29Z"
+      },
+      {
+        "number": 5488,
+        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
+        "repo": "celestia-node",
+        "author": "Ali-Karaki",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-23T02:46:23Z"
       }
     ],
     "theodorebugnet": [],
@@ -1177,6 +1197,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-22T00:41:30Z"
+      },
+      {
+        "number": 5488,
+        "title": "fix(nodebuilder/core): [medium] fail fast when bridge has no core endpoint",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5488",
+        "repo": "celestia-node",
+        "author": "Ali-Karaki",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-23T02:46:24Z"
       }
     ]
   },
@@ -1237,5 +1267,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-23T02:43:14.632Z"
+  "fetchedAt": "2026-12-23T02:48:14.601Z"
 }
