@@ -206,6 +206,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-24T19:32:31Z"
+      },
+      {
+        "number": 387,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/387",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-25T21:03:27Z"
       }
     ],
     "rach-id": [
@@ -278,6 +288,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-24T19:32:29Z"
+      },
+      {
+        "number": 387,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/387",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-25T21:03:25Z"
       },
       {
         "number": 8890,
@@ -572,6 +592,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-24T19:32:30Z"
+      },
+      {
+        "number": 387,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/387",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-25T21:03:26Z"
       }
     ],
     "vgonkivs": [
@@ -1167,5 +1197,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-25T20:59:38.716Z"
+  "fetchedAt": "2026-12-25T21:04:39.026Z"
 }
