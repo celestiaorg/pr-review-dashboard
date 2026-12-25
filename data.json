@@ -402,6 +402,46 @@
         "requestedAt": "2026-12-18T04:03:37Z"
       },
       {
+        "number": 476,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p-pubsub from 0.19.0 to 0.20.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/476",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-25T04:03:44Z"
+      },
+      {
+        "number": 475,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p from 0.52.0 to 0.55.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/475",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-25T04:03:45Z"
+      },
+      {
+        "number": 477,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/477",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-25T04:07:37Z"
+      },
+      {
+        "number": 478,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/478",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-25T04:07:47Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -706,6 +746,46 @@
         "requestedAt": "2026-12-21T19:00:29Z"
       },
       {
+        "number": 476,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p-pubsub from 0.19.0 to 0.20.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/476",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-25T04:03:43Z"
+      },
+      {
+        "number": 475,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p from 0.52.0 to 0.55.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/475",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-25T04:03:44Z"
+      },
+      {
+        "number": 477,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/477",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-25T04:07:36Z"
+      },
+      {
+        "number": 478,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/478",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-25T04:07:46Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -879,6 +959,46 @@
         "requestedAt": "2026-12-21T19:00:28Z"
       },
       {
+        "number": 476,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p-pubsub from 0.19.0 to 0.20.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/476",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-25T04:03:42Z"
+      },
+      {
+        "number": 475,
+        "title": "chore(deps): [high] bump github.com/libp2p/go-libp2p from 0.52.0 to 0.55.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/475",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-25T04:03:44Z"
+      },
+      {
+        "number": 477,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/477",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-25T04:07:36Z"
+      },
+      {
+        "number": 478,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/478",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-25T04:07:45Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -987,5 +1107,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-25T04:03:05.198Z"
+  "fetchedAt": "2026-12-25T04:08:05.337Z"
 }
