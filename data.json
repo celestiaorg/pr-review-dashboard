@@ -510,6 +510,16 @@
         "authorCategory": "external",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-23T02:46:25Z"
+      },
+      {
+        "number": 479,
+        "title": "fix(store): [high] treat missing headers as deleted in parallel delete",
+        "url": "https://github.com/celestiaorg/go-header/pull/479",
+        "repo": "go-header",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
     "rootulp": [
@@ -864,6 +874,16 @@
         "authorCategory": "external",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-23T02:46:23Z"
+      },
+      {
+        "number": 479,
+        "title": "fix(store): [high] treat missing headers as deleted in parallel delete",
+        "url": "https://github.com/celestiaorg/go-header/pull/479",
+        "repo": "go-header",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-25T13:59:38Z"
       }
     ],
     "theodorebugnet": [],
@@ -1047,6 +1067,16 @@
         "authorCategory": "external",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-23T02:46:24Z"
+      },
+      {
+        "number": 479,
+        "title": "fix(store): [high] treat missing headers as deleted in parallel delete",
+        "url": "https://github.com/celestiaorg/go-header/pull/479",
+        "repo": "go-header",
+        "author": "yash251",
+        "authorCategory": "external",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-25T13:59:37Z"
       }
     ]
   },
@@ -1107,5 +1137,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-25T13:58:57.950Z"
+  "fetchedAt": "2026-12-25T14:03:57.870Z"
 }
