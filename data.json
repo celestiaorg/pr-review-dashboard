@@ -196,16 +196,6 @@
         "requestedAt": "2026-12-26T04:25:17Z"
       },
       {
-        "number": 9060,
-        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T04:42:23Z"
-      },
-      {
         "number": 9063,
         "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
@@ -214,26 +204,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T04:45:57Z"
-      },
-      {
-        "number": 9064,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9064",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T04:48:43Z"
-      },
-      {
-        "number": 9089,
-        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T06:01:10Z"
       }
     ],
     "ninabarbakadze": [
@@ -408,16 +378,6 @@
         "requestedAt": "2026-12-26T04:25:16Z"
       },
       {
-        "number": 9060,
-        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T04:42:22Z"
-      },
-      {
         "number": 9063,
         "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
@@ -426,26 +386,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T04:45:56Z"
-      },
-      {
-        "number": 9064,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9064",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T04:48:42Z"
-      },
-      {
-        "number": 9089,
-        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T06:01:10Z"
       }
     ],
     "rach-id": [
@@ -590,16 +530,6 @@
         "requestedAt": "2026-12-26T04:25:15Z"
       },
       {
-        "number": 9060,
-        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T04:42:21Z"
-      },
-      {
         "number": 9063,
         "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
@@ -608,26 +538,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T04:45:55Z"
-      },
-      {
-        "number": 9064,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9064",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T04:48:41Z"
-      },
-      {
-        "number": 9089,
-        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T06:01:09Z"
       },
       {
         "number": 8890,
@@ -1466,5 +1376,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T06:31:05.425Z"
+  "fetchedAt": "2026-12-26T06:36:05.586Z"
 }
