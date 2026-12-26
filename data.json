@@ -126,16 +126,6 @@
         "requestedAt": "2026-12-26T02:11:09Z"
       },
       {
-        "number": 3978,
-        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:22:02Z"
-      },
-      {
         "number": 353,
         "title": "fix(server): [high] limit the open connections of the gRPC server",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
@@ -348,16 +338,6 @@
         "requestedAt": "2026-12-26T02:11:09Z"
       },
       {
-        "number": 3978,
-        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:22:01Z"
-      },
-      {
         "number": 353,
         "title": "fix(server): [high] limit the open connections of the gRPC server",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
@@ -538,16 +518,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:11:08Z"
-      },
-      {
-        "number": 3978,
-        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:22:00Z"
       },
       {
         "number": 353,
@@ -1496,5 +1466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:35:08.259Z"
+  "fetchedAt": "2026-12-26T02:40:08.098Z"
 }
