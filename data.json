@@ -156,16 +156,6 @@
         "requestedAt": "2026-12-26T02:25:25Z"
       },
       {
-        "number": 9039,
-        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:25:37Z"
-      },
-      {
         "number": 9038,
         "title": "fix(scripts): [medium] check bootstrap data against a second source",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9038",
@@ -358,16 +348,6 @@
         "requestedAt": "2026-12-26T02:25:24Z"
       },
       {
-        "number": 9039,
-        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:25:37Z"
-      },
-      {
         "number": 9038,
         "title": "fix(scripts): [medium] check bootstrap data against a second source",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9038",
@@ -528,16 +508,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:25:24Z"
-      },
-      {
-        "number": 9039,
-        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:25:36Z"
       },
       {
         "number": 9038,
@@ -1436,5 +1406,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T03:26:02.801Z"
+  "fetchedAt": "2026-12-26T03:31:02.908Z"
 }
