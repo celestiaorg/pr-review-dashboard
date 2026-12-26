@@ -32,36 +32,6 @@
         "requestedAt": "2026-12-10T11:11:43Z"
       },
       {
-        "number": 226,
-        "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
-        "url": "https://github.com/celestiaorg/tastora/pull/226",
-        "repo": "tastora",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-13T01:03:28Z"
-      },
-      {
-        "number": 222,
-        "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
-        "url": "https://github.com/celestiaorg/tastora/pull/222",
-        "repo": "tastora",
-        "author": "yash251",
-        "authorCategory": "external",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-02T01:56:04Z"
-      },
-      {
-        "number": 223,
-        "title": "feat(types): [high] support multiple p2p addresses in CELESTIA_CUSTOM",
-        "url": "https://github.com/celestiaorg/tastora/pull/223",
-        "repo": "tastora",
-        "author": "yash251",
-        "authorCategory": "external",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-09T00:54:43Z"
-      },
-      {
         "number": 590,
         "title": "chore(seeds): [high] add NODERS seeds for celestia and mocha-5",
         "url": "https://github.com/celestiaorg/networks/pull/590",
@@ -1166,5 +1136,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T18:57:22.305Z"
+  "fetchedAt": "2026-12-26T19:02:22.186Z"
 }
