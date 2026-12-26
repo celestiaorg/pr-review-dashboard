@@ -248,16 +248,6 @@
         "requestedAt": "2026-12-25T19:00:08Z"
       },
       {
-        "number": 9031,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:11:09Z"
-      },
-      {
         "number": 9043,
         "title": "fix(gov)!: [high] require bonded stake to vote",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
@@ -368,16 +358,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-25T19:00:07Z"
-      },
-      {
-        "number": 9031,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:11:08Z"
       },
       {
         "number": 9043,
@@ -1276,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T13:31:40.521Z"
+  "fetchedAt": "2026-12-26T13:36:40.588Z"
 }
