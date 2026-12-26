@@ -157,7 +157,7 @@
       },
       {
         "number": 4001,
-        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.42.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -299,7 +299,7 @@
       },
       {
         "number": 4001,
-        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.42.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -411,7 +411,7 @@
       },
       {
         "number": 4001,
-        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.42.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -1256,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T13:57:18.303Z"
+  "fetchedAt": "2026-12-26T14:02:18.611Z"
 }
