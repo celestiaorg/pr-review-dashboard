@@ -146,16 +146,6 @@
         "requestedAt": "2026-12-26T02:28:08Z"
       },
       {
-        "number": 9042,
-        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:28:13Z"
-      },
-      {
         "number": 4001,
         "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.42.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
@@ -288,16 +278,6 @@
         "requestedAt": "2026-12-26T02:28:07Z"
       },
       {
-        "number": 9042,
-        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:28:12Z"
-      },
-      {
         "number": 4001,
         "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.42.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
@@ -398,16 +378,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:06Z"
-      },
-      {
-        "number": 9042,
-        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:28:11Z"
       },
       {
         "number": 4001,
@@ -1256,5 +1226,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T14:22:18.517Z"
+  "fetchedAt": "2026-12-26T14:27:18.438Z"
 }
