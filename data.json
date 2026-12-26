@@ -124,6 +124,36 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:11:09Z"
+      },
+      {
+        "number": 3978,
+        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:22:02Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(server): [high] limit the open connections of the gRPC server",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:23:11Z"
+      },
+      {
+        "number": 9043,
+        "title": "fix(gov)!: [high] require bonded stake to vote",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:24:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -226,6 +256,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:11:09Z"
+      },
+      {
+        "number": 3978,
+        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:22:01Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(server): [high] limit the open connections of the gRPC server",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:23:10Z"
+      },
+      {
+        "number": 9043,
+        "title": "fix(gov)!: [high] require bonded stake to vote",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:24:56Z"
       }
     ],
     "rach-id": [
@@ -298,6 +358,46 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:11:08Z"
+      },
+      {
+        "number": 3978,
+        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:22:00Z"
+      },
+      {
+        "number": 353,
+        "title": "fix(server): [high] limit the open connections of the gRPC server",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:23:09Z"
+      },
+      {
+        "number": 9043,
+        "title": "fix(gov)!: [high] require bonded stake to vote",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:24:55Z"
+      },
+      {
+        "number": 3997,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:25:06Z"
       },
       {
         "number": 8890,
@@ -480,16 +580,6 @@
         "authorCategory": "bot",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-25T04:07:37Z"
-      },
-      {
-        "number": 478,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/478",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-25T04:07:47Z"
       },
       {
         "number": 454,
@@ -815,16 +905,6 @@
         "requestedAt": "2026-12-25T04:07:36Z"
       },
       {
-        "number": 478,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/478",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-25T04:07:46Z"
-      },
-      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -1038,16 +1118,6 @@
         "requestedAt": "2026-12-25T04:07:36Z"
       },
       {
-        "number": 478,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-header/pull/478",
-        "repo": "go-header",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-25T04:07:45Z"
-      },
-      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -1111,13 +1181,13 @@
   },
   "unassigned": [
     {
-      "number": 3978,
-      "title": "fix(p2p): [high] drain deferred replies while the peer has room",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
+      "number": 3996,
+      "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
       "repo": "celestia-core",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T02:19:00Z"
+      "waitingSince": "2026-12-26T02:24:33Z"
     }
   ],
   "teamMembers": [
@@ -1176,5 +1246,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:20:08.075Z"
+  "fetchedAt": "2026-12-26T02:25:08.320Z"
 }
