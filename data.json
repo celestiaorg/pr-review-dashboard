@@ -234,16 +234,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T04:48:43Z"
-      },
-      {
-        "number": 9065,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9065",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T04:48:53Z"
       }
     ],
     "ninabarbakadze": [
@@ -456,16 +446,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T04:48:42Z"
-      },
-      {
-        "number": 9065,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9065",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T04:48:52Z"
       }
     ],
     "rach-id": [
@@ -648,16 +628,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T04:48:41Z"
-      },
-      {
-        "number": 9065,
-        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9065",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T04:48:51Z"
       },
       {
         "number": 8890,
@@ -1496,5 +1466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T05:21:04.919Z"
+  "fetchedAt": "2026-12-26T05:26:04.524Z"
 }
