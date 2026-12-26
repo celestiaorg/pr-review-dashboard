@@ -1289,7 +1289,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 9055,
+      "title": "docs(adr): [low] correct the multisig address formula in ADR-036",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9055",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:03:32Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1346,5 +1356,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T04:01:03.313Z"
+  "fetchedAt": "2026-12-26T04:06:03.249Z"
 }
