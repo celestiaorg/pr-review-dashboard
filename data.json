@@ -114,6 +114,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T00:07:46Z"
+      },
+      {
+        "number": 9031,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:11:09Z"
       }
     ],
     "ninabarbakadze": [
@@ -206,6 +216,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T00:07:45Z"
+      },
+      {
+        "number": 9031,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:11:09Z"
       }
     ],
     "rach-id": [
@@ -268,6 +288,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T00:07:44Z"
+      },
+      {
+        "number": 9031,
+        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:11:08Z"
       },
       {
         "number": 8890,
@@ -1079,17 +1109,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 9031,
-      "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T02:03:15Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1146,5 +1166,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:10:07.384Z"
+  "fetchedAt": "2026-12-26T02:15:07.546Z"
 }
