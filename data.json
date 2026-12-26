@@ -97,7 +97,7 @@
       },
       {
         "number": 9024,
-        "title": "chore(deps): [high] bump cosmos-sdk to include the DecCoins fix",
+        "title": "chore(deps): [high] bump cosmos-sdk to v0.53.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9024",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -309,7 +309,7 @@
       },
       {
         "number": 9024,
-        "title": "chore(deps): [high] bump cosmos-sdk to include the DecCoins fix",
+        "title": "chore(deps): [high] bump cosmos-sdk to v0.53.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9024",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -491,7 +491,7 @@
       },
       {
         "number": 9024,
-        "title": "chore(deps): [high] bump cosmos-sdk to include the DecCoins fix",
+        "title": "chore(deps): [high] bump cosmos-sdk to v0.53.12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9024",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1466,5 +1466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:40:08.098Z"
+  "fetchedAt": "2026-12-26T02:45:07.917Z"
 }
