@@ -1298,6 +1298,33 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-26T04:03:32Z"
+    },
+    {
+      "number": 9060,
+      "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:15:21Z"
+    },
+    {
+      "number": 9061,
+      "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v12.x)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9061",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:15:23Z"
+    },
+    {
+      "number": 9062,
+      "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v11.x)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9062",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:15:25Z"
     }
   ],
   "teamMembers": [
@@ -1356,5 +1383,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T04:11:03.368Z"
+  "fetchedAt": "2026-12-26T04:16:03.703Z"
 }
