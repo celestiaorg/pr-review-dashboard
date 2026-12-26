@@ -1379,7 +1379,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 9089,
+      "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T05:36:39Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1436,5 +1446,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T05:36:04.721Z"
+  "fetchedAt": "2026-12-26T05:41:04.775Z"
 }
