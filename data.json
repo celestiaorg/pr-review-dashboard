@@ -144,6 +144,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:28:19Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [medium] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-21T09:52:42Z"
       }
     ],
     "ninabarbakadze": [
@@ -266,6 +276,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:28:18Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [medium] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-21T09:52:41Z"
       }
     ],
     "rach-id": [
@@ -358,6 +378,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:17Z"
+      },
+      {
+        "number": 9015,
+        "title": "chore(deps): [medium] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-21T09:52:40Z"
       },
       {
         "number": 8890,
@@ -622,7 +652,18 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 9015,
+        "title": "chore(deps): [medium] bump the go-deps group with 19 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9015",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-21T09:52:40Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1196,5 +1237,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T17:42:20.948Z"
+  "fetchedAt": "2026-12-26T17:47:20.854Z"
 }
