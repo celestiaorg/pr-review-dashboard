@@ -224,6 +224,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T04:48:43Z"
+      },
+      {
+        "number": 9089,
+        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T06:01:10Z"
       }
     ],
     "ninabarbakadze": [
@@ -426,6 +436,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T04:48:42Z"
+      },
+      {
+        "number": 9089,
+        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T06:01:10Z"
       }
     ],
     "rach-id": [
@@ -598,6 +618,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T04:48:41Z"
+      },
+      {
+        "number": 9089,
+        "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T06:01:09Z"
       },
       {
         "number": 8890,
@@ -1379,17 +1409,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 9089,
-      "title": "fix(talis): [medium] set the mode of an existing file on copy (v11.x)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9089",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T05:36:39Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1446,5 +1466,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T06:01:05.756Z"
+  "fetchedAt": "2026-12-26T06:06:05.685Z"
 }
