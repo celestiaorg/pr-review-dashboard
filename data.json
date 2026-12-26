@@ -194,6 +194,46 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T04:25:17Z"
+      },
+      {
+        "number": 9060,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T04:42:23Z"
+      },
+      {
+        "number": 9061,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9061",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T04:44:52Z"
+      },
+      {
+        "number": 9062,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9062",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T04:45:51Z"
+      },
+      {
+        "number": 9063,
+        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T04:45:57Z"
       }
     ],
     "ninabarbakadze": [
@@ -366,6 +406,46 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T04:25:16Z"
+      },
+      {
+        "number": 9060,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T04:42:22Z"
+      },
+      {
+        "number": 9061,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9061",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T04:44:51Z"
+      },
+      {
+        "number": 9062,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9062",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T04:45:50Z"
+      },
+      {
+        "number": 9063,
+        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T04:45:56Z"
       }
     ],
     "rach-id": [
@@ -508,6 +588,46 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T04:25:15Z"
+      },
+      {
+        "number": 9060,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T04:42:21Z"
+      },
+      {
+        "number": 9061,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9061",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T04:44:50Z"
+      },
+      {
+        "number": 9062,
+        "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9062",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T04:45:49Z"
+      },
+      {
+        "number": 9063,
+        "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T04:45:55Z"
       },
       {
         "number": 8890,
@@ -1291,42 +1411,6 @@
   },
   "unassigned": [
     {
-      "number": 9060,
-      "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T04:15:21Z"
-    },
-    {
-      "number": 9061,
-      "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v12.x)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9061",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T04:15:23Z"
-    },
-    {
-      "number": 9062,
-      "title": "fix(cmd): [medium] find the passthrough subcommand after flags (v11.x)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9062",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T04:15:25Z"
-    },
-    {
-      "number": 9063,
-      "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T04:20:32Z"
-    },
-    {
       "number": 9064,
       "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v12.x)",
       "url": "https://github.com/celestiaorg/celestia-app/pull/9064",
@@ -1401,5 +1485,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T04:41:03.986Z"
+  "fetchedAt": "2026-12-26T04:46:03.965Z"
 }
