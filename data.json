@@ -1079,7 +1079,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 9031,
+      "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T02:03:15Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1136,5 +1146,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:00:07.741Z"
+  "fetchedAt": "2026-12-26T02:05:08.399Z"
 }
