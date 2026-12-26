@@ -106,26 +106,6 @@
         "requestedAt": "2026-12-25T19:00:09Z"
       },
       {
-        "number": 9031,
-        "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:11:09Z"
-      },
-      {
-        "number": 353,
-        "title": "fix(server): [high] limit the open connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:23:11Z"
-      },
-      {
         "number": 9043,
         "title": "fix(gov)!: [high] require bonded stake to vote",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
@@ -278,16 +258,6 @@
         "requestedAt": "2026-12-26T02:11:09Z"
       },
       {
-        "number": 353,
-        "title": "fix(server): [high] limit the open connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:23:10Z"
-      },
-      {
         "number": 9043,
         "title": "fix(gov)!: [high] require bonded stake to vote",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9043",
@@ -408,16 +378,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:11:08Z"
-      },
-      {
-        "number": 353,
-        "title": "fix(server): [high] limit the open connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/353",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:23:09Z"
       },
       {
         "number": 9043,
@@ -1316,5 +1276,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T12:51:39.883Z"
+  "fetchedAt": "2026-12-26T12:56:40.044Z"
 }
