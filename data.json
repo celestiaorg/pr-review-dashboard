@@ -114,16 +114,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T00:07:46Z"
-      },
-      {
-        "number": 9028,
-        "title": "ci: [medium] check the release tag and action references",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T00:08:09Z"
       }
     ],
     "ninabarbakadze": [
@@ -216,16 +206,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T00:07:45Z"
-      },
-      {
-        "number": 9028,
-        "title": "ci: [medium] check the release tag and action references",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T00:08:08Z"
       }
     ],
     "rach-id": [
@@ -288,16 +268,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T00:07:44Z"
-      },
-      {
-        "number": 9028,
-        "title": "ci: [medium] check the release tag and action references",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T00:08:08Z"
       },
       {
         "number": 8890,
@@ -1166,5 +1136,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T01:05:06.873Z"
+  "fetchedAt": "2026-12-26T01:10:06.874Z"
 }
