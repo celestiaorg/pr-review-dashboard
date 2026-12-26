@@ -164,26 +164,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:28:19Z"
-      },
-      {
-        "number": 4008,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4008",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T14:04:09Z"
-      },
-      {
-        "number": 4009,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4009",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T14:04:20Z"
       }
     ],
     "ninabarbakadze": [
@@ -326,26 +306,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:28:18Z"
-      },
-      {
-        "number": 4008,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4008",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T14:04:08Z"
-      },
-      {
-        "number": 4009,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4009",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T14:04:19Z"
       }
     ],
     "rach-id": [
@@ -458,26 +418,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:17Z"
-      },
-      {
-        "number": 4008,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4008",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T14:04:07Z"
-      },
-      {
-        "number": 4009,
-        "title": "fix(rpc/grpc): [medium] count subscriptions for each IP address (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4009",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T14:04:18Z"
       },
       {
         "number": 8890,
@@ -1316,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T14:07:18.204Z"
+  "fetchedAt": "2026-12-26T14:12:18.348Z"
 }
