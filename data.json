@@ -164,6 +164,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:28:19Z"
+      },
+      {
+        "number": 9047,
+        "title": "test: [medium] pin dependency behaviour that consensus relies on",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9047",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T13:37:08Z"
       }
     ],
     "ninabarbakadze": [
@@ -306,6 +316,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:28:18Z"
+      },
+      {
+        "number": 9047,
+        "title": "test: [medium] pin dependency behaviour that consensus relies on",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9047",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T13:37:08Z"
       }
     ],
     "rach-id": [
@@ -418,6 +438,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:17Z"
+      },
+      {
+        "number": 9047,
+        "title": "test: [medium] pin dependency behaviour that consensus relies on",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9047",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T13:37:07Z"
       },
       {
         "number": 8890,
@@ -1256,5 +1286,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T13:36:40.588Z"
+  "fetchedAt": "2026-12-26T13:41:40.543Z"
 }
