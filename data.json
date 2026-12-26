@@ -127,7 +127,7 @@
       },
       {
         "number": 3978,
-        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -349,7 +349,7 @@
       },
       {
         "number": 3978,
-        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -541,7 +541,7 @@
       },
       {
         "number": 3978,
-        "title": "fix(p2p): [high] drain deferred replies while the peer has room",
+        "title": "fix(p2p): [medium] drain deferred replies while the peer has room",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3978",
         "repo": "celestia-core",
         "author": "rootulp",
@@ -1496,5 +1496,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:30:07.953Z"
+  "fetchedAt": "2026-12-26T02:35:08.259Z"
 }
