@@ -154,6 +154,96 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:24:57Z"
+      },
+      {
+        "number": 3997,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:25:07Z"
+      },
+      {
+        "number": 3996,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:25:25Z"
+      },
+      {
+        "number": 9039,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:25:37Z"
+      },
+      {
+        "number": 9038,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9038",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:27:43Z"
+      },
+      {
+        "number": 9040,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9040",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:28:00Z"
+      },
+      {
+        "number": 9041,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9041",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:28:08Z"
+      },
+      {
+        "number": 9042,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:28:13Z"
+      },
+      {
+        "number": 4001,
+        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:28:19Z"
+      },
+      {
+        "number": 8882,
+        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T02:28:28Z"
       }
     ],
     "ninabarbakadze": [
@@ -286,6 +376,96 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:24:56Z"
+      },
+      {
+        "number": 3997,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:25:07Z"
+      },
+      {
+        "number": 3996,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:25:24Z"
+      },
+      {
+        "number": 9039,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:25:37Z"
+      },
+      {
+        "number": 9038,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9038",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:27:43Z"
+      },
+      {
+        "number": 9040,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9040",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:27:59Z"
+      },
+      {
+        "number": 9041,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9041",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:28:07Z"
+      },
+      {
+        "number": 9042,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:28:12Z"
+      },
+      {
+        "number": 4001,
+        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:28:18Z"
+      },
+      {
+        "number": 8882,
+        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T02:28:27Z"
       }
     ],
     "rach-id": [
@@ -398,6 +578,86 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:25:06Z"
+      },
+      {
+        "number": 3996,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:25:24Z"
+      },
+      {
+        "number": 9039,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9039",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:25:36Z"
+      },
+      {
+        "number": 9038,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9038",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:27:42Z"
+      },
+      {
+        "number": 9040,
+        "title": "fix(scripts): [medium] check bootstrap data against a second source (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9040",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:27:58Z"
+      },
+      {
+        "number": 9041,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9041",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:28:06Z"
+      },
+      {
+        "number": 9042,
+        "title": "docs(hardfork): [medium] add a validator catch-up step to the export runbook (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9042",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:28:11Z"
+      },
+      {
+        "number": 4001,
+        "title": "fix(rpc/grpc): [medium] limit subscriptions for each connection (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4001",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:28:17Z"
+      },
+      {
+        "number": 8882,
+        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T02:28:26Z"
       },
       {
         "number": 8890,
@@ -1179,17 +1439,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 3996,
-      "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T02:24:33Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -1246,5 +1496,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T02:25:08.320Z"
+  "fetchedAt": "2026-12-26T02:30:07.953Z"
 }
