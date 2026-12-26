@@ -106,16 +106,6 @@
         "requestedAt": "2026-12-25T19:00:09Z"
       },
       {
-        "number": 9030,
-        "title": "ci: [medium] check the release tag and action references (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T00:07:46Z"
-      },
-      {
         "number": 9031,
         "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
@@ -318,16 +308,6 @@
         "requestedAt": "2026-12-25T19:00:08Z"
       },
       {
-        "number": 9030,
-        "title": "ci: [medium] check the release tag and action references (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T00:07:45Z"
-      },
-      {
         "number": 9031,
         "title": "feat!: [high] remove the 06-solomachine IBC client in v12 (backport #8938)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9031",
@@ -498,16 +478,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-25T19:00:07Z"
-      },
-      {
-        "number": 9030,
-        "title": "ci: [medium] check the release tag and action references (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T00:07:44Z"
       },
       {
         "number": 9031,
@@ -1466,5 +1436,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T03:21:02.783Z"
+  "fetchedAt": "2026-12-26T03:26:02.801Z"
 }
