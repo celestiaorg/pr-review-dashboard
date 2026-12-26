@@ -194,16 +194,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:28:19Z"
-      },
-      {
-        "number": 8882,
-        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:28:28Z"
       }
     ],
     "ninabarbakadze": [
@@ -376,16 +366,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:28:18Z"
-      },
-      {
-        "number": 8882,
-        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:28:27Z"
       }
     ],
     "rach-id": [
@@ -528,16 +508,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:17Z"
-      },
-      {
-        "number": 8882,
-        "title": "docs(adr): [low] ADR-036 ZK recovery of frozen ECDSA accounts",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/8882",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:28:26Z"
       },
       {
         "number": 8890,
@@ -1376,5 +1346,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T03:41:03.113Z"
+  "fetchedAt": "2026-12-26T03:46:03.040Z"
 }
