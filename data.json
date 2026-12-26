@@ -1325,6 +1325,33 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-26T04:15:25Z"
+    },
+    {
+      "number": 9063,
+      "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9063",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:20:32Z"
+    },
+    {
+      "number": 9064,
+      "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v12.x)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9064",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:20:34Z"
+    },
+    {
+      "number": 9065,
+      "title": "fix(talis): [medium] keep downloads in the target directory and protect secrets (v11.x)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9065",
+      "repo": "celestia-app",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-26T04:20:37Z"
     }
   ],
   "teamMembers": [
@@ -1383,5 +1410,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T04:16:03.703Z"
+  "fetchedAt": "2026-12-26T04:21:03.677Z"
 }
