@@ -124,16 +124,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T00:08:09Z"
-      },
-      {
-        "number": 3977,
-        "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3977",
-        "repo": "celestia-core",
-        "author": "zmanian",
-        "authorCategory": "external",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-25T21:42:15Z"
       }
     ],
     "ninabarbakadze": [
@@ -236,16 +226,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T00:08:08Z"
-      },
-      {
-        "number": 3977,
-        "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3977",
-        "repo": "celestia-core",
-        "author": "zmanian",
-        "authorCategory": "external",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-25T21:42:14Z"
       }
     ],
     "rach-id": [
@@ -328,16 +308,6 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T08:14:16Z"
-      },
-      {
-        "number": 3977,
-        "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3977",
-        "repo": "celestia-core",
-        "author": "zmanian",
-        "authorCategory": "external",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-25T21:42:13Z"
       }
     ],
     "renaynay": [
@@ -602,18 +572,7 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 3977,
-        "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3977",
-        "repo": "celestia-core",
-        "author": "zmanian",
-        "authorCategory": "external",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-25T21:42:12Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1207,5 +1166,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T00:15:05.672Z"
+  "fetchedAt": "2026-12-26T00:20:06.241Z"
 }
