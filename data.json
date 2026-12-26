@@ -194,6 +194,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:28:19Z"
+      },
+      {
+        "number": 9055,
+        "title": "docs(adr): [low] correct the multisig address formula in ADR-036",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9055",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T04:25:17Z"
       }
     ],
     "ninabarbakadze": [
@@ -366,6 +376,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:28:18Z"
+      },
+      {
+        "number": 9055,
+        "title": "docs(adr): [low] correct the multisig address formula in ADR-036",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9055",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-26T04:25:16Z"
       }
     ],
     "rach-id": [
@@ -508,6 +528,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:28:17Z"
+      },
+      {
+        "number": 9055,
+        "title": "docs(adr): [low] correct the multisig address formula in ADR-036",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9055",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-26T04:25:15Z"
       },
       {
         "number": 8890,
@@ -1291,15 +1321,6 @@
   },
   "unassigned": [
     {
-      "number": 9055,
-      "title": "docs(adr): [low] correct the multisig address formula in ADR-036",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9055",
-      "repo": "celestia-app",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-26T04:03:32Z"
-    },
-    {
       "number": 9060,
       "title": "fix(cmd): [medium] find the passthrough subcommand after flags",
       "url": "https://github.com/celestiaorg/celestia-app/pull/9060",
@@ -1410,5 +1431,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T04:21:03.677Z"
+  "fetchedAt": "2026-12-26T04:26:03.703Z"
 }
