@@ -106,6 +106,26 @@
         "requestedAt": "2026-12-25T19:00:09Z"
       },
       {
+        "number": 9030,
+        "title": "ci: [medium] check the release tag and action references (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T00:07:46Z"
+      },
+      {
+        "number": 9028,
+        "title": "ci: [medium] check the release tag and action references",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-26T00:08:09Z"
+      },
+      {
         "number": 3977,
         "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3977",
@@ -198,34 +218,24 @@
         "requestedAt": "2026-12-25T19:00:08Z"
       },
       {
-        "number": 356,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/356",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 9030,
+        "title": "ci: [medium] check the release tag and action references (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-24T19:32:28Z"
+        "requestedAt": "2026-12-26T00:07:45Z"
       },
       {
-        "number": 355,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/355",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 9028,
+        "title": "ci: [medium] check the release tag and action references",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-24T19:32:31Z"
-      },
-      {
-        "number": 387,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/387",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-25T21:03:27Z"
+        "requestedAt": "2026-12-26T00:08:08Z"
       },
       {
         "number": 3977,
@@ -290,34 +300,24 @@
         "requestedAt": "2026-12-25T19:00:07Z"
       },
       {
-        "number": 356,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/356",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 9030,
+        "title": "ci: [medium] check the release tag and action references (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9030",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-24T19:32:26Z"
+        "requestedAt": "2026-12-26T00:07:44Z"
       },
       {
-        "number": 355,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/355",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
+        "number": 9028,
+        "title": "ci: [medium] check the release tag and action references",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9028",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-24T19:32:29Z"
-      },
-      {
-        "number": 387,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/387",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-25T21:03:25Z"
+        "requestedAt": "2026-12-26T00:08:08Z"
       },
       {
         "number": 8890,
@@ -603,36 +603,6 @@
       }
     ],
     "rootulp": [
-      {
-        "number": 356,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/356",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-24T19:32:27Z"
-      },
-      {
-        "number": 355,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/go-square/pull/355",
-        "repo": "go-square",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-24T19:32:30Z"
-      },
-      {
-        "number": 387,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/387",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-25T21:03:26Z"
-      },
       {
         "number": 3977,
         "title": "fix(p2p): [high] bound blocksync and CAT send queues by bytes",
@@ -1237,5 +1207,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-26T00:05:06.044Z"
+  "fetchedAt": "2026-12-26T00:10:05.796Z"
 }
