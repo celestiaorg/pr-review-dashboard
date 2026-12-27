@@ -366,16 +366,6 @@
         "requestedAt": "2026-12-27T19:16:52Z"
       },
       {
-        "number": 9078,
-        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:16:52Z"
-      },
-      {
         "number": 9077,
         "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
@@ -406,16 +396,6 @@
         "requestedAt": "2026-12-27T19:16:54Z"
       },
       {
-        "number": 9080,
-        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:16:55Z"
-      },
-      {
         "number": 9075,
         "title": "fix(fibre): [high] count packed objects until they are deleted",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
@@ -424,16 +404,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:17:05Z"
-      },
-      {
-        "number": 9074,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:17:10Z"
       },
       {
         "number": 9071,
@@ -1128,16 +1098,6 @@
         "requestedAt": "2026-12-27T19:16:51Z"
       },
       {
-        "number": 9078,
-        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:16:51Z"
-      },
-      {
         "number": 9077,
         "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
@@ -1168,16 +1128,6 @@
         "requestedAt": "2026-12-27T19:16:53Z"
       },
       {
-        "number": 9080,
-        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:16:54Z"
-      },
-      {
         "number": 9075,
         "title": "fix(fibre): [high] count packed objects until they are deleted",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
@@ -1186,16 +1136,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:17:04Z"
-      },
-      {
-        "number": 9074,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:17:09Z"
       },
       {
         "number": 9071,
@@ -1870,16 +1810,6 @@
         "requestedAt": "2026-12-27T19:16:50Z"
       },
       {
-        "number": 9078,
-        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:16:50Z"
-      },
-      {
         "number": 9076,
         "title": "fix(fibre): [high] count packed objects until they are deleted (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9076",
@@ -1910,16 +1840,6 @@
         "requestedAt": "2026-12-27T19:16:52Z"
       },
       {
-        "number": 9080,
-        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:16:53Z"
-      },
-      {
         "number": 9075,
         "title": "fix(fibre): [high] count packed objects until they are deleted",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
@@ -1928,16 +1848,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:17:03Z"
-      },
-      {
-        "number": 9074,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:17:08Z"
       },
       {
         "number": 9071,
@@ -3267,5 +3177,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:35:08.053Z"
+  "fetchedAt": "2026-12-27T20:40:08.445Z"
 }
