@@ -516,6 +516,16 @@
         "requestedAt": "2026-12-27T19:37:25Z"
       },
       {
+        "number": 4017,
+        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:56:37Z"
+      },
+      {
         "number": 4014,
         "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
@@ -1038,6 +1048,16 @@
         "requestedAt": "2026-12-27T19:37:24Z"
       },
       {
+        "number": 4017,
+        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:56:36Z"
+      },
+      {
         "number": 4014,
         "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
@@ -1518,6 +1538,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:37:23Z"
+      },
+      {
+        "number": 4017,
+        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:56:35Z"
       },
       {
         "number": 4014,
@@ -2402,13 +2432,13 @@
   },
   "unassigned": [
     {
-      "number": 4017,
-      "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
-      "repo": "celestia-core",
+      "number": 363,
+      "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
+      "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
+      "repo": "cosmos-sdk",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T19:52:28Z"
+      "waitingSince": "2026-12-27T19:59:44Z"
     }
   ],
   "teamMembers": [
@@ -2467,5 +2497,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:55:07.239Z"
+  "fetchedAt": "2026-12-27T20:00:07.803Z"
 }
