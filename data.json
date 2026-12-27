@@ -194,6 +194,106 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T15:42:58Z"
+      },
+      {
+        "number": 9050,
+        "title": "fix(fibre): [high] limit pending withdrawals per escrow account (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9050",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:29Z"
+      },
+      {
+        "number": 9044,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9044",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:30Z"
+      },
+      {
+        "number": 9054,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9054",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:31Z"
+      },
+      {
+        "number": 9083,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9083",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:33Z"
+      },
+      {
+        "number": 9084,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9084",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:33Z"
+      },
+      {
+        "number": 9085,
+        "title": "fix(blob): [high] check the minimum gas at the end of the ante handler (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9085",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:03:34Z"
+      },
+      {
+        "number": 4011,
+        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:04:10Z"
+      },
+      {
+        "number": 4012,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:04:28Z"
+      },
+      {
+        "number": 4013,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:04:47Z"
+      },
+      {
+        "number": 9094,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:05:02Z"
       }
     ],
     "ninabarbakadze": [
@@ -366,6 +466,106 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T15:42:57Z"
+      },
+      {
+        "number": 9050,
+        "title": "fix(fibre): [high] limit pending withdrawals per escrow account (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9050",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:28Z"
+      },
+      {
+        "number": 9044,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9044",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:29Z"
+      },
+      {
+        "number": 9054,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9054",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:30Z"
+      },
+      {
+        "number": 9083,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9083",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:32Z"
+      },
+      {
+        "number": 9084,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9084",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:32Z"
+      },
+      {
+        "number": 9085,
+        "title": "fix(blob): [high] check the minimum gas at the end of the ante handler (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9085",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:03:33Z"
+      },
+      {
+        "number": 4011,
+        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:04:09Z"
+      },
+      {
+        "number": 4012,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:04:27Z"
+      },
+      {
+        "number": 4013,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:04:46Z"
+      },
+      {
+        "number": 9094,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:05:02Z"
       }
     ],
     "rach-id": [
@@ -498,6 +698,106 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T15:42:56Z"
+      },
+      {
+        "number": 9050,
+        "title": "fix(fibre): [high] limit pending withdrawals per escrow account (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9050",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:27Z"
+      },
+      {
+        "number": 9044,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9044",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:29Z"
+      },
+      {
+        "number": 9054,
+        "title": "fix(fibre)!: [high] limit pending withdrawals per escrow account (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9054",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:29Z"
+      },
+      {
+        "number": 9083,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9083",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:31Z"
+      },
+      {
+        "number": 9084,
+        "title": "fix(blob)!: [high] check the minimum gas at the end of the ante handler (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9084",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:31Z"
+      },
+      {
+        "number": 9085,
+        "title": "fix(blob): [high] check the minimum gas at the end of the ante handler (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9085",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:03:32Z"
+      },
+      {
+        "number": 4011,
+        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:04:08Z"
+      },
+      {
+        "number": 4012,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:04:26Z"
+      },
+      {
+        "number": 4013,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:04:45Z"
+      },
+      {
+        "number": 9094,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:05:01Z"
       },
       {
         "number": 8890,
@@ -1346,5 +1646,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:00:06.232Z"
+  "fetchedAt": "2026-12-27T19:05:06.625Z"
 }
