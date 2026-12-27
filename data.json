@@ -416,16 +416,6 @@
         "requestedAt": "2026-12-27T19:16:55Z"
       },
       {
-        "number": 9073,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:17:03Z"
-      },
-      {
         "number": 9075,
         "title": "fix(fibre): [high] count packed objects until they are deleted",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
@@ -1188,16 +1178,6 @@
         "requestedAt": "2026-12-27T19:16:54Z"
       },
       {
-        "number": 9073,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:17:02Z"
-      },
-      {
         "number": 9075,
         "title": "fix(fibre): [high] count packed objects until they are deleted",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
@@ -1938,16 +1918,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:16:53Z"
-      },
-      {
-        "number": 9073,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:17:02Z"
       },
       {
         "number": 9075,
@@ -3297,5 +3267,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:30:08.362Z"
+  "fetchedAt": "2026-12-27T20:35:08.053Z"
 }
