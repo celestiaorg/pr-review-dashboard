@@ -526,34 +526,14 @@
         "requestedAt": "2026-12-27T19:56:37Z"
       },
       {
-        "number": 4014,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
+        "number": 363,
+        "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:49:21Z"
-      },
-      {
-        "number": 4015,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:49:33Z"
-      },
-      {
-        "number": 4016,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:53:38Z"
+        "requestedAt": "2026-12-27T20:00:36Z"
       }
     ],
     "ninabarbakadze": [
@@ -1058,34 +1038,14 @@
         "requestedAt": "2026-12-27T19:56:36Z"
       },
       {
-        "number": 4014,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
+        "number": 363,
+        "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:49:20Z"
-      },
-      {
-        "number": 4015,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:49:32Z"
-      },
-      {
-        "number": 4016,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:53:37Z"
+        "requestedAt": "2026-12-27T20:00:35Z"
       }
     ],
     "rach-id": [
@@ -1550,34 +1510,14 @@
         "requestedAt": "2026-12-27T19:56:35Z"
       },
       {
-        "number": 4014,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
+        "number": 363,
+        "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
         "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:49:19Z"
-      },
-      {
-        "number": 4015,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:49:31Z"
-      },
-      {
-        "number": 4016,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:53:37Z"
+        "requestedAt": "2026-12-27T20:00:34Z"
       },
       {
         "number": 8890,
@@ -1852,38 +1792,7 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 4014,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T19:49:18Z"
-      },
-      {
-        "number": 4015,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T19:49:30Z"
-      },
-      {
-        "number": 4016,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
-        "repo": "celestia-core",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T19:53:36Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -2432,13 +2341,202 @@
   },
   "unassigned": [
     {
-      "number": 363,
-      "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
-      "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
-      "repo": "cosmos-sdk",
+      "number": 3974,
+      "title": "fix(consensus): [high] limit how far a nil vote follows the block time",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3974",
+      "repo": "celestia-core",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T19:59:44Z"
+      "waitingSince": "2026-12-27T20:03:49Z"
+    },
+    {
+      "number": 3980,
+      "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3980",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:49Z"
+    },
+    {
+      "number": 3979,
+      "title": "fix(cat): [high] request a tx from another peer after a rejected delivery",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3979",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:50Z"
+    },
+    {
+      "number": 3981,
+      "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3981",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:50Z"
+    },
+    {
+      "number": 3982,
+      "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3982",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:52Z"
+    },
+    {
+      "number": 3983,
+      "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3983",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:53Z"
+    },
+    {
+      "number": 3984,
+      "title": "fix(statesync): [high] confirm consensus params with the witnesses",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:54Z"
+    },
+    {
+      "number": 3985,
+      "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:54Z"
+    },
+    {
+      "number": 3986,
+      "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:54Z"
+    },
+    {
+      "number": 3987,
+      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:56Z"
+    },
+    {
+      "number": 3988,
+      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:56Z"
+    },
+    {
+      "number": 3990,
+      "title": "fix(pex): [high] let a peer correct its own address book entry",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:57Z"
+    },
+    {
+      "number": 3991,
+      "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:57Z"
+    },
+    {
+      "number": 3989,
+      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:03:58Z"
+    },
+    {
+      "number": 3992,
+      "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:00Z"
+    },
+    {
+      "number": 3998,
+      "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:00Z"
+    },
+    {
+      "number": 4002,
+      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:01Z"
+    },
+    {
+      "number": 4003,
+      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:01Z"
+    },
+    {
+      "number": 4004,
+      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:03Z"
+    },
+    {
+      "number": 4005,
+      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:04Z"
+    },
+    {
+      "number": 4006,
+      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:04Z"
+    },
+    {
+      "number": 4007,
+      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:04:04Z"
     }
   ],
   "teamMembers": [
@@ -2497,5 +2595,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:00:07.803Z"
+  "fetchedAt": "2026-12-27T20:05:07.807Z"
 }
