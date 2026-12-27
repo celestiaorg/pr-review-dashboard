@@ -374,6 +374,156 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:13:44Z"
+      },
+      {
+        "number": 9032,
+        "title": "fix(app): [high] bound the nesting depth of query requests (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9032",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9033,
+        "title": "fix(app): [high] bound the nesting depth of query requests (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9033",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9053,
+        "title": "fix(gov)!: [high] require bonded stake to vote (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9053",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9069,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9069",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9070,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9070",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9072,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9049,
+        "title": "fix(ante): [high] require bonded stake to vote (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9049",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9078,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9077,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:53Z"
+      },
+      {
+        "number": 9079,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:53Z"
+      },
+      {
+        "number": 9076,
+        "title": "fix(fibre): [high] count packed objects until they are deleted (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9076",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:54Z"
+      },
+      {
+        "number": 9080,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:16:55Z"
+      },
+      {
+        "number": 9073,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:17:03Z"
+      },
+      {
+        "number": 9075,
+        "title": "fix(fibre): [high] count packed objects until they are deleted",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:17:05Z"
+      },
+      {
+        "number": 9074,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:17:10Z"
       }
     ],
     "ninabarbakadze": [
@@ -726,6 +876,156 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:13:43Z"
+      },
+      {
+        "number": 9032,
+        "title": "fix(app): [high] bound the nesting depth of query requests (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9032",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9033,
+        "title": "fix(app): [high] bound the nesting depth of query requests (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9033",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9053,
+        "title": "fix(gov)!: [high] require bonded stake to vote (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9053",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9069,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9069",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9070,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9070",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9072,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9049,
+        "title": "fix(ante): [high] require bonded stake to vote (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9049",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9078,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:51Z"
+      },
+      {
+        "number": 9077,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9079,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9076,
+        "title": "fix(fibre): [high] count packed objects until they are deleted (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9076",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:53Z"
+      },
+      {
+        "number": 9080,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:16:54Z"
+      },
+      {
+        "number": 9073,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:17:02Z"
+      },
+      {
+        "number": 9075,
+        "title": "fix(fibre): [high] count packed objects until they are deleted",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:17:04Z"
+      },
+      {
+        "number": 9074,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:17:09Z"
       }
     ],
     "rach-id": [
@@ -1038,6 +1338,156 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:13:42Z"
+      },
+      {
+        "number": 9032,
+        "title": "fix(app): [high] bound the nesting depth of query requests (main)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9032",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:49Z"
+      },
+      {
+        "number": 9033,
+        "title": "fix(app): [high] bound the nesting depth of query requests (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9033",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:49Z"
+      },
+      {
+        "number": 9069,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9069",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:49Z"
+      },
+      {
+        "number": 9070,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9070",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:49Z"
+      },
+      {
+        "number": 9049,
+        "title": "fix(ante): [high] require bonded stake to vote (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9049",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9053,
+        "title": "fix(gov)!: [high] require bonded stake to vote (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9053",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9072,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9078,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:50Z"
+      },
+      {
+        "number": 9076,
+        "title": "fix(fibre): [high] count packed objects until they are deleted (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9076",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9077,
+        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9079,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:52Z"
+      },
+      {
+        "number": 9080,
+        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:16:53Z"
+      },
+      {
+        "number": 9073,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:17:02Z"
+      },
+      {
+        "number": 9075,
+        "title": "fix(fibre): [high] count packed objects until they are deleted",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9075",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:17:03Z"
+      },
+      {
+        "number": 9074,
+        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:17:08Z"
       },
       {
         "number": 8890,
@@ -1946,5 +2396,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:15:06.720Z"
+  "fetchedAt": "2026-12-27T19:20:07.253Z"
 }
