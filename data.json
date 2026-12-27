@@ -286,16 +286,6 @@
         "requestedAt": "2026-12-27T19:11:56Z"
       },
       {
-        "number": 362,
-        "title": "fix(server): [medium] close idle connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:13:05Z"
-      },
-      {
         "number": 361,
         "title": "fix(x/auth): [high] do not panic in simulation on a pubkey without amino registration",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/361",
@@ -696,16 +686,6 @@
         "requestedAt": "2026-12-27T20:16:01Z"
       },
       {
-        "number": 354,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:04Z"
-      },
-      {
         "number": 4005,
         "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
@@ -734,16 +714,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:16:36Z"
-      },
-      {
-        "number": 355,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:17:56Z"
       },
       {
         "number": 9101,
@@ -1086,16 +1056,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:11:55Z"
-      },
-      {
-        "number": 362,
-        "title": "fix(server): [medium] close idle connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:13:04Z"
       },
       {
         "number": 361,
@@ -1498,16 +1458,6 @@
         "requestedAt": "2026-12-27T20:16:00Z"
       },
       {
-        "number": 354,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:03Z"
-      },
-      {
         "number": 4005,
         "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
@@ -1556,16 +1506,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:17:07Z"
-      },
-      {
-        "number": 355,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:17:55Z"
       },
       {
         "number": 9101,
@@ -1868,16 +1808,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:11:54Z"
-      },
-      {
-        "number": 362,
-        "title": "fix(server): [medium] close idle connections of the gRPC server",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:13:03Z"
       },
       {
         "number": 361,
@@ -2280,16 +2210,6 @@
         "requestedAt": "2026-12-27T20:16:00Z"
       },
       {
-        "number": 354,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:02Z"
-      },
-      {
         "number": 4005,
         "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
@@ -2318,16 +2238,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:16:35Z"
-      },
-      {
-        "number": 355,
-        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:17:54Z"
       },
       {
         "number": 9101,
@@ -3387,5 +3297,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:25:08.123Z"
+  "fetchedAt": "2026-12-27T20:30:08.362Z"
 }
