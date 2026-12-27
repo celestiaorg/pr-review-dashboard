@@ -164,6 +164,36 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T03:25:24Z"
+      },
+      {
+        "number": 358,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/358",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T15:42:57Z"
+      },
+      {
+        "number": 359,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/359",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T15:42:57Z"
+      },
+      {
+        "number": 360,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/360",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T15:42:58Z"
       }
     ],
     "ninabarbakadze": [
@@ -306,6 +336,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T03:12:19Z"
+      },
+      {
+        "number": 358,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/358",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T15:42:56Z"
+      },
+      {
+        "number": 359,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/359",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T15:42:56Z"
+      },
+      {
+        "number": 360,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/360",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T15:42:57Z"
       }
     ],
     "rach-id": [
@@ -408,6 +468,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T02:34:34Z"
+      },
+      {
+        "number": 358,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/358",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T15:42:55Z"
+      },
+      {
+        "number": 359,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/359",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T15:42:55Z"
+      },
+      {
+        "number": 360,
+        "title": "perf(x/gov): [high] limit the delegation reads of the tally",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/360",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T15:42:56Z"
       },
       {
         "number": 8890,
@@ -1256,5 +1346,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T15:39:37.380Z"
+  "fetchedAt": "2026-12-27T15:44:37.448Z"
 }
