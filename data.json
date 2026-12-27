@@ -266,26 +266,6 @@
         "requestedAt": "2026-12-27T19:04:10Z"
       },
       {
-        "number": 9094,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:05:02Z"
-      },
-      {
-        "number": 9095,
-        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9095",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:05:35Z"
-      },
-      {
         "number": 9096,
         "title": "fix(talis): [low] write the Grafana .env file with mode 0600",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9096",
@@ -586,6 +566,116 @@
         "requestedAt": "2026-12-27T20:08:03Z"
       },
       {
+        "number": 3986,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:10:44Z"
+      },
+      {
+        "number": 3985,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:11:06Z"
+      },
+      {
+        "number": 3984,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:11:11Z"
+      },
+      {
+        "number": 3988,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:11:36Z"
+      },
+      {
+        "number": 3987,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:13:07Z"
+      },
+      {
+        "number": 364,
+        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:13:31Z"
+      },
+      {
+        "number": 3991,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:13:40Z"
+      },
+      {
+        "number": 3990,
+        "title": "fix(pex): [high] let a peer correct its own address book entry",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:13:42Z"
+      },
+      {
+        "number": 3989,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:13:55Z"
+      },
+      {
+        "number": 3998,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:14:12Z"
+      },
+      {
+        "number": 3992,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:15:04Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -594,6 +684,26 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:07:35Z"
+      },
+      {
+        "number": 9102,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:14:50Z"
+      },
+      {
+        "number": 9103,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:14:58Z"
       }
     ],
     "ninabarbakadze": [
@@ -836,26 +946,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:04:09Z"
-      },
-      {
-        "number": 9094,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:05:02Z"
-      },
-      {
-        "number": 9095,
-        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9095",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:05:34Z"
       },
       {
         "number": 9096,
@@ -1158,6 +1248,116 @@
         "requestedAt": "2026-12-27T20:08:03Z"
       },
       {
+        "number": 3986,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:10:43Z"
+      },
+      {
+        "number": 3985,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:11:05Z"
+      },
+      {
+        "number": 3984,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:11:10Z"
+      },
+      {
+        "number": 3988,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:11:36Z"
+      },
+      {
+        "number": 3987,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:13:06Z"
+      },
+      {
+        "number": 364,
+        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:13:30Z"
+      },
+      {
+        "number": 3991,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:13:39Z"
+      },
+      {
+        "number": 3990,
+        "title": "fix(pex): [high] let a peer correct its own address book entry",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:13:41Z"
+      },
+      {
+        "number": 3989,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:13:54Z"
+      },
+      {
+        "number": 3998,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:14:11Z"
+      },
+      {
+        "number": 3992,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:15:04Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -1166,6 +1366,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:07:35Z"
+      },
+      {
+        "number": 9102,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:14:50Z"
+      },
+      {
+        "number": 9103,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:14:57Z"
       }
     ],
     "rach-id": [
@@ -1368,26 +1588,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:04:08Z"
-      },
-      {
-        "number": 9094,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:05:01Z"
-      },
-      {
-        "number": 9095,
-        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9095",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:05:33Z"
       },
       {
         "number": 9096,
@@ -1690,6 +1890,116 @@
         "requestedAt": "2026-12-27T20:08:02Z"
       },
       {
+        "number": 3986,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:10:42Z"
+      },
+      {
+        "number": 3985,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:11:04Z"
+      },
+      {
+        "number": 3984,
+        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:11:09Z"
+      },
+      {
+        "number": 3988,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:11:35Z"
+      },
+      {
+        "number": 3987,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:13:05Z"
+      },
+      {
+        "number": 364,
+        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:13:29Z"
+      },
+      {
+        "number": 3991,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:13:38Z"
+      },
+      {
+        "number": 3990,
+        "title": "fix(pex): [high] let a peer correct its own address book entry",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:13:40Z"
+      },
+      {
+        "number": 3989,
+        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:13:53Z"
+      },
+      {
+        "number": 3998,
+        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:14:10Z"
+      },
+      {
+        "number": 3992,
+        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:15:03Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -1698,6 +2008,26 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:07:34Z"
+      },
+      {
+        "number": 9102,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:14:49Z"
+      },
+      {
+        "number": 9103,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:14:56Z"
       },
       {
         "number": 8890,
@@ -1982,6 +2312,26 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T20:07:33Z"
+      },
+      {
+        "number": 9102,
+        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:14:48Z"
+      },
+      {
+        "number": 9103,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:14:56Z"
       }
     ],
     "vgonkivs": [
@@ -2532,96 +2882,6 @@
   },
   "unassigned": [
     {
-      "number": 3984,
-      "title": "fix(statesync): [high] confirm consensus params with the witnesses",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:54Z"
-    },
-    {
-      "number": 3985,
-      "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:54Z"
-    },
-    {
-      "number": 3986,
-      "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:54Z"
-    },
-    {
-      "number": 3987,
-      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:56Z"
-    },
-    {
-      "number": 3988,
-      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:56Z"
-    },
-    {
-      "number": 3990,
-      "title": "fix(pex): [high] let a peer correct its own address book entry",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:57Z"
-    },
-    {
-      "number": 3991,
-      "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:57Z"
-    },
-    {
-      "number": 3989,
-      "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:03:58Z"
-    },
-    {
-      "number": 3992,
-      "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:00Z"
-    },
-    {
-      "number": 3998,
-      "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:00Z"
-    },
-    {
       "number": 4002,
       "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
       "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
@@ -2674,6 +2934,24 @@
       "author": "rootulp",
       "authorCategory": "coworker",
       "waitingSince": "2026-12-27T20:04:04Z"
+    },
+    {
+      "number": 4018,
+      "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T20:10:27Z"
+    },
+    {
+      "number": 9104,
+      "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+      "repo": "celestia-app",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-27T20:11:46Z"
     }
   ],
   "teamMembers": [
@@ -2732,5 +3010,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:10:08.162Z"
+  "fetchedAt": "2026-12-27T20:15:07.899Z"
 }
