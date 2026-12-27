@@ -266,26 +266,6 @@
         "requestedAt": "2026-12-27T19:04:10Z"
       },
       {
-        "number": 4012,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:04:28Z"
-      },
-      {
-        "number": 4013,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:04:47Z"
-      },
-      {
         "number": 9094,
         "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
@@ -788,26 +768,6 @@
         "requestedAt": "2026-12-27T19:04:09Z"
       },
       {
-        "number": 4012,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:04:27Z"
-      },
-      {
-        "number": 4013,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:04:46Z"
-      },
-      {
         "number": 9094,
         "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9094",
@@ -1268,26 +1228,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:04:08Z"
-      },
-      {
-        "number": 4012,
-        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4012",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:04:26Z"
-      },
-      {
-        "number": 4013,
-        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4013",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:04:45Z"
       },
       {
         "number": 9094,
@@ -2399,7 +2339,44 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 3975,
+      "title": "fix(consensus): [high] limit how far a nil vote follows the block time (v0.43.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/3975",
+      "repo": "celestia-core",
+      "author": "rootulp",
+      "authorCategory": "coworker",
+      "waitingSince": "2026-12-27T19:44:45Z"
+    },
+    {
+      "number": 4014,
+      "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
+      "repo": "celestia-core",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-27T19:42:20Z"
+    },
+    {
+      "number": 4015,
+      "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
+      "repo": "celestia-core",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-27T19:42:25Z"
+    },
+    {
+      "number": 4016,
+      "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
+      "repo": "celestia-core",
+      "author": "mergify",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-27T19:42:35Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -2456,5 +2433,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:40:07.218Z"
+  "fetchedAt": "2026-12-27T19:45:08.213Z"
 }
