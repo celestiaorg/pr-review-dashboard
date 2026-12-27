@@ -524,6 +524,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:17:10Z"
+      },
+      {
+        "number": 9071,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9071",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:23:32Z"
       }
     ],
     "ninabarbakadze": [
@@ -1026,6 +1036,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:17:09Z"
+      },
+      {
+        "number": 9071,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9071",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:23:32Z"
       }
     ],
     "rach-id": [
@@ -1488,6 +1508,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:17:08Z"
+      },
+      {
+        "number": 9071,
+        "title": "fix(app): [high] limit the gas and nesting of simulated transactions (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9071",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:23:31Z"
       },
       {
         "number": 8890,
@@ -2396,5 +2426,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:20:07.253Z"
+  "fetchedAt": "2026-12-27T19:25:06.946Z"
 }
