@@ -346,16 +346,6 @@
         "requestedAt": "2026-12-27T19:16:51Z"
       },
       {
-        "number": 9072,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:16:51Z"
-      },
-      {
         "number": 9049,
         "title": "fix(ante): [high] require bonded stake to vote (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9049",
@@ -1078,16 +1068,6 @@
         "requestedAt": "2026-12-27T19:16:50Z"
       },
       {
-        "number": 9072,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:16:50Z"
-      },
-      {
         "number": 9049,
         "title": "fix(ante): [high] require bonded stake to vote (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9049",
@@ -1793,16 +1773,6 @@
         "number": 9053,
         "title": "fix(gov)!: [high] require bonded stake to vote (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9053",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:16:50Z"
-      },
-      {
-        "number": 9072,
-        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
         "repo": "celestia-app",
         "author": "rootulp",
         "authorCategory": "coworker",
@@ -3177,5 +3147,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:55:08.701Z"
+  "fetchedAt": "2026-12-27T21:00:08.539Z"
 }
