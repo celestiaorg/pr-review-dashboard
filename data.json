@@ -287,7 +287,7 @@
       },
       {
         "number": 362,
-        "title": "fix(server): [high] close idle connections of the gRPC server",
+        "title": "fix(server): [medium] close idle connections of the gRPC server",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -357,7 +357,7 @@
       },
       {
         "number": 9072,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -377,7 +377,7 @@
       },
       {
         "number": 9078,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -387,7 +387,7 @@
       },
       {
         "number": 9077,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -397,7 +397,7 @@
       },
       {
         "number": 9079,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -417,7 +417,7 @@
       },
       {
         "number": 9080,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -427,7 +427,7 @@
       },
       {
         "number": 9073,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -447,7 +447,7 @@
       },
       {
         "number": 9074,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -697,7 +697,7 @@
       },
       {
         "number": 354,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -737,7 +737,7 @@
       },
       {
         "number": 355,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -814,6 +814,16 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:20:04Z"
+      },
+      {
+        "number": 9108,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:21:08Z"
       }
     ],
     "ninabarbakadze": [
@@ -1079,7 +1089,7 @@
       },
       {
         "number": 362,
-        "title": "fix(server): [high] close idle connections of the gRPC server",
+        "title": "fix(server): [medium] close idle connections of the gRPC server",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -1149,7 +1159,7 @@
       },
       {
         "number": 9072,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1169,7 +1179,7 @@
       },
       {
         "number": 9078,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1179,7 +1189,7 @@
       },
       {
         "number": 9077,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1189,7 +1199,7 @@
       },
       {
         "number": 9079,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1209,7 +1219,7 @@
       },
       {
         "number": 9080,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1219,7 +1229,7 @@
       },
       {
         "number": 9073,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1239,7 +1249,7 @@
       },
       {
         "number": 9074,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1489,7 +1499,7 @@
       },
       {
         "number": 354,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -1549,7 +1559,7 @@
       },
       {
         "number": 355,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -1626,6 +1636,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:20:03Z"
+      },
+      {
+        "number": 9108,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:21:07Z"
       }
     ],
     "rach-id": [
@@ -1851,7 +1871,7 @@
       },
       {
         "number": 362,
-        "title": "fix(server): [high] close idle connections of the gRPC server",
+        "title": "fix(server): [medium] close idle connections of the gRPC server",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/362",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -1931,7 +1951,7 @@
       },
       {
         "number": 9072,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9072",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1941,7 +1961,7 @@
       },
       {
         "number": 9078,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard (v12.x)",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9078",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1961,7 +1981,7 @@
       },
       {
         "number": 9077,
-        "title": "fix(fibre): [high] reject repeated rows in a downloaded shard",
+        "title": "fix(fibre): [medium] reject repeated rows in a downloaded shard",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9077",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1971,7 +1991,7 @@
       },
       {
         "number": 9079,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9079",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1981,7 +2001,7 @@
       },
       {
         "number": 9080,
-        "title": "fix(fibre): [high] use automatic escrow funding only from app version 12 (v12.x)",
+        "title": "fix(fibre): [medium] use automatic escrow funding only from app version 12 (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9080",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1991,7 +2011,7 @@
       },
       {
         "number": 9073,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v12.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v12.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9073",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -2011,7 +2031,7 @@
       },
       {
         "number": 9074,
-        "title": "fix(fibre): [high] reject uploads until the server has a storage budget (v11.x)",
+        "title": "fix(fibre): [medium] reject uploads until the server has a storage budget (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9074",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -2261,7 +2281,7 @@
       },
       {
         "number": 354,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.53.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -2301,7 +2321,7 @@
       },
       {
         "number": 355,
-        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "title": "fix(server): [medium] limit the open connections of the gRPC server (v0.52.x)",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
         "repo": "cosmos-sdk",
         "author": "rootulp",
@@ -2378,6 +2398,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:20:03Z"
+      },
+      {
+        "number": 9108,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:21:06Z"
       },
       {
         "number": 8890,
@@ -2722,6 +2752,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T20:20:02Z"
+      },
+      {
+        "number": 9108,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:21:06Z"
       }
     ],
     "vgonkivs": [
@@ -3290,17 +3330,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 9108,
-      "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
-      "repo": "celestia-app",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-27T20:16:45Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -3357,5 +3387,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:20:08.149Z"
+  "fetchedAt": "2026-12-27T20:25:08.123Z"
 }
