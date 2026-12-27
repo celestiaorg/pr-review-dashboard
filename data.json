@@ -266,16 +266,6 @@
         "requestedAt": "2026-12-27T19:04:10Z"
       },
       {
-        "number": 9096,
-        "title": "fix(talis): [low] write the Grafana .env file with mode 0600",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9096",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:05:44Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -284,16 +274,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:06:42Z"
-      },
-      {
-        "number": 9098,
-        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9098",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:06:56Z"
       },
       {
         "number": 9099,
@@ -676,6 +656,96 @@
         "requestedAt": "2026-12-27T20:15:04Z"
       },
       {
+        "number": 4003,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:15:17Z"
+      },
+      {
+        "number": 4002,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:15:20Z"
+      },
+      {
+        "number": 4004,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:15:46Z"
+      },
+      {
+        "number": 4006,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:16:01Z"
+      },
+      {
+        "number": 354,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:16:04Z"
+      },
+      {
+        "number": 4005,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:16:25Z"
+      },
+      {
+        "number": 4007,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:16:28Z"
+      },
+      {
+        "number": 4018,
+        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:16:36Z"
+      },
+      {
+        "number": 355,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:17:56Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -704,6 +774,46 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:14:58Z"
+      },
+      {
+        "number": 9104,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:15:56Z"
+      },
+      {
+        "number": 9106,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9106",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:17:10Z"
+      },
+      {
+        "number": 9105,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9105",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:17:12Z"
+      },
+      {
+        "number": 9107,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9107",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T20:20:04Z"
       }
     ],
     "ninabarbakadze": [
@@ -948,16 +1058,6 @@
         "requestedAt": "2026-12-27T19:04:09Z"
       },
       {
-        "number": 9096,
-        "title": "fix(talis): [low] write the Grafana .env file with mode 0600",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9096",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:05:43Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -966,16 +1066,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:06:41Z"
-      },
-      {
-        "number": 9098,
-        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9098",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:06:55Z"
       },
       {
         "number": 9099,
@@ -1358,6 +1448,116 @@
         "requestedAt": "2026-12-27T20:15:04Z"
       },
       {
+        "number": 4003,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:15:16Z"
+      },
+      {
+        "number": 4002,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:15:19Z"
+      },
+      {
+        "number": 4004,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:15:45Z"
+      },
+      {
+        "number": 4006,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:00Z"
+      },
+      {
+        "number": 354,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:03Z"
+      },
+      {
+        "number": 4005,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:24Z"
+      },
+      {
+        "number": 4007,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:27Z"
+      },
+      {
+        "number": 1229,
+        "title": "fix(node,types): [high] bound the work of the header-ex server",
+        "url": "https://github.com/celestiaorg/lumina/pull/1229",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:34Z"
+      },
+      {
+        "number": 4018,
+        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:16:35Z"
+      },
+      {
+        "number": 1230,
+        "title": "fix(node): [high] bound shrex-sub tracking and expire blacklisted peers",
+        "url": "https://github.com/celestiaorg/lumina/pull/1230",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:17:07Z"
+      },
+      {
+        "number": 355,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:17:55Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -1386,6 +1586,46 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:14:57Z"
+      },
+      {
+        "number": 9104,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:15:55Z"
+      },
+      {
+        "number": 9106,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9106",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:17:09Z"
+      },
+      {
+        "number": 9105,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9105",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:17:11Z"
+      },
+      {
+        "number": 9107,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9107",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T20:20:03Z"
       }
     ],
     "rach-id": [
@@ -1590,16 +1830,6 @@
         "requestedAt": "2026-12-27T19:04:08Z"
       },
       {
-        "number": 9096,
-        "title": "fix(talis): [low] write the Grafana .env file with mode 0600",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9096",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:05:42Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -1608,16 +1838,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:06:40Z"
-      },
-      {
-        "number": 9098,
-        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9098",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:06:55Z"
       },
       {
         "number": 9099,
@@ -2000,6 +2220,96 @@
         "requestedAt": "2026-12-27T20:15:03Z"
       },
       {
+        "number": 4003,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:15:15Z"
+      },
+      {
+        "number": 4002,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:15:18Z"
+      },
+      {
+        "number": 4004,
+        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:15:44Z"
+      },
+      {
+        "number": 4006,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:16:00Z"
+      },
+      {
+        "number": 354,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.53.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/354",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:16:02Z"
+      },
+      {
+        "number": 4005,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:16:24Z"
+      },
+      {
+        "number": 4007,
+        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:16:27Z"
+      },
+      {
+        "number": 4018,
+        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:16:35Z"
+      },
+      {
+        "number": 355,
+        "title": "fix(server): [high] limit the open connections of the gRPC server (v0.52.x)",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/355",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:17:54Z"
+      },
+      {
         "number": 9101,
         "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
@@ -2028,6 +2338,46 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:14:56Z"
+      },
+      {
+        "number": 9104,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:15:55Z"
+      },
+      {
+        "number": 9106,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9106",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:17:09Z"
+      },
+      {
+        "number": 9105,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9105",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:17:10Z"
+      },
+      {
+        "number": 9107,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9107",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T20:20:03Z"
       },
       {
         "number": 8890,
@@ -2332,6 +2682,46 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T20:14:56Z"
+      },
+      {
+        "number": 9104,
+        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:15:54Z"
+      },
+      {
+        "number": 9106,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9106",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:17:08Z"
+      },
+      {
+        "number": 9105,
+        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9105",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:17:09Z"
+      },
+      {
+        "number": 9107,
+        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9107",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T20:20:02Z"
       }
     ],
     "vgonkivs": [
@@ -2759,6 +3149,26 @@
         "requestedAt": "2026-12-27T19:10:47Z"
       },
       {
+        "number": 1229,
+        "title": "fix(node,types): [high] bound the work of the header-ex server",
+        "url": "https://github.com/celestiaorg/lumina/pull/1229",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-27T20:16:33Z"
+      },
+      {
+        "number": 1230,
+        "title": "fix(node): [high] bound shrex-sub tracking and expire blacklisted peers",
+        "url": "https://github.com/celestiaorg/lumina/pull/1230",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-27T20:17:06Z"
+      },
+      {
         "number": 5471,
         "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 21 updates",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5471",
@@ -2882,76 +3292,13 @@
   },
   "unassigned": [
     {
-      "number": 4002,
-      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:01Z"
-    },
-    {
-      "number": 4003,
-      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:01Z"
-    },
-    {
-      "number": 4004,
-      "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:03Z"
-    },
-    {
-      "number": 4005,
-      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:04Z"
-    },
-    {
-      "number": 4006,
-      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:04Z"
-    },
-    {
-      "number": 4007,
-      "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:04:04Z"
-    },
-    {
-      "number": 4018,
-      "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-      "repo": "celestia-core",
-      "author": "rootulp",
-      "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T20:10:27Z"
-    },
-    {
-      "number": 9104,
-      "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
-      "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
+      "number": 9108,
+      "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
+      "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
       "repo": "celestia-app",
       "author": "mergify",
       "authorCategory": "bot",
-      "waitingSince": "2026-12-27T20:11:46Z"
+      "waitingSince": "2026-12-27T20:16:45Z"
     }
   ],
   "teamMembers": [
@@ -3010,5 +3357,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T20:15:07.899Z"
+  "fetchedAt": "2026-12-27T20:20:08.149Z"
 }
