@@ -156,16 +156,6 @@
         "requestedAt": "2026-12-27T02:34:35Z"
       },
       {
-        "number": 9093,
-        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T03:08:57Z"
-      },
-      {
         "number": 9092,
         "title": "test: [low] fix the app state determinism simulation",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
@@ -318,16 +308,6 @@
         "requestedAt": "2026-12-27T02:34:34Z"
       },
       {
-        "number": 9093,
-        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T03:08:56Z"
-      },
-      {
         "number": 9092,
         "title": "test: [low] fix the app state determinism simulation",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
@@ -448,16 +428,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T02:34:34Z"
-      },
-      {
-        "number": 9093,
-        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T03:08:55Z"
       },
       {
         "number": 9092,
@@ -1316,5 +1286,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T03:28:24.653Z"
+  "fetchedAt": "2026-12-27T03:33:24.438Z"
 }
