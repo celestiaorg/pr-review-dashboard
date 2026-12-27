@@ -164,6 +164,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T02:34:35Z"
+      },
+      {
+        "number": 9093,
+        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T03:08:57Z"
+      },
+      {
+        "number": 9092,
+        "title": "test: [low] fix the app state determinism simulation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T03:09:36Z"
       }
     ],
     "ninabarbakadze": [
@@ -306,6 +326,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T02:34:34Z"
+      },
+      {
+        "number": 9093,
+        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T03:08:56Z"
+      },
+      {
+        "number": 9092,
+        "title": "test: [low] fix the app state determinism simulation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T03:09:35Z"
+      },
+      {
+        "number": 1231,
+        "title": "fix(grpc)!: [high] limit the estimated gas price and transaction fee",
+        "url": "https://github.com/celestiaorg/lumina/pull/1231",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T03:12:19Z"
       }
     ],
     "rach-id": [
@@ -418,6 +468,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T02:34:34Z"
+      },
+      {
+        "number": 9093,
+        "title": "test(docker-e2e): [low] retry the simapp and Hermes image pulls",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9093",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T03:08:55Z"
+      },
+      {
+        "number": 9092,
+        "title": "test: [low] fix the app state determinism simulation",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T03:09:34Z"
       },
       {
         "number": 8890,
@@ -1078,6 +1148,16 @@
         "requestedAt": "2026-12-21T12:42:29Z"
       },
       {
+        "number": 1231,
+        "title": "fix(grpc)!: [high] limit the estimated gas price and transaction fee",
+        "url": "https://github.com/celestiaorg/lumina/pull/1231",
+        "repo": "lumina",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-27T03:12:18Z"
+      },
+      {
         "number": 5471,
         "title": "chore(deps): [medium] bump the go-deps group across 2 directories with 21 updates",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5471",
@@ -1256,5 +1336,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T03:08:25.330Z"
+  "fetchedAt": "2026-12-27T03:13:24.451Z"
 }
