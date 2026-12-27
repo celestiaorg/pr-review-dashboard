@@ -524,6 +524,26 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:37:25Z"
+      },
+      {
+        "number": 4014,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:49:21Z"
+      },
+      {
+        "number": 4015,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:49:33Z"
       }
     ],
     "ninabarbakadze": [
@@ -1026,6 +1046,26 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:37:24Z"
+      },
+      {
+        "number": 4014,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:49:20Z"
+      },
+      {
+        "number": 4015,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:49:32Z"
       }
     ],
     "rach-id": [
@@ -1490,6 +1530,26 @@
         "requestedAt": "2026-12-27T19:37:23Z"
       },
       {
+        "number": 4014,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:49:19Z"
+      },
+      {
+        "number": 4015,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:49:31Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -1573,7 +1633,7 @@
       },
       {
         "number": 5489,
-        "title": "fix(header): [high] make message IDs consistent with header validation",
+        "title": "fix(header): [high] make message IDs consistent and limit repeated header fields",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5489",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -1772,7 +1832,28 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 4014,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T19:49:18Z"
+      },
+      {
+        "number": 4015,
+        "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T19:49:30Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -1876,7 +1957,7 @@
       },
       {
         "number": 5489,
-        "title": "fix(header): [high] make message IDs consistent with header validation",
+        "title": "fix(header): [high] make message IDs consistent and limit repeated header fields",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5489",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2209,7 +2290,7 @@
       },
       {
         "number": 5489,
-        "title": "fix(header): [high] make message IDs consistent with header validation",
+        "title": "fix(header): [high] make message IDs consistent and limit repeated header fields",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5489",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2350,24 +2431,6 @@
       "waitingSince": "2026-12-27T19:44:45Z"
     },
     {
-      "number": 4014,
-      "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4014",
-      "repo": "celestia-core",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-27T19:42:20Z"
-    },
-    {
-      "number": 4015,
-      "title": "fix(rpc): [medium] release the BroadcastTx subscription when the client cancels (backport #4012)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4015",
-      "repo": "celestia-core",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-27T19:42:25Z"
-    },
-    {
       "number": 4016,
       "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
       "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
@@ -2433,5 +2496,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:45:08.213Z"
+  "fetchedAt": "2026-12-27T19:50:07.504Z"
 }
