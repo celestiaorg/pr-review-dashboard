@@ -534,6 +534,16 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:23:32Z"
+      },
+      {
+        "number": 9100,
+        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9100",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:37:25Z"
       }
     ],
     "ninabarbakadze": [
@@ -1046,6 +1056,16 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:23:32Z"
+      },
+      {
+        "number": 9100,
+        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9100",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:37:24Z"
       }
     ],
     "rach-id": [
@@ -1518,6 +1538,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:23:31Z"
+      },
+      {
+        "number": 9100,
+        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9100",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:37:23Z"
       },
       {
         "number": 8890,
@@ -2426,5 +2456,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:35:07.346Z"
+  "fetchedAt": "2026-12-27T19:40:07.218Z"
 }
