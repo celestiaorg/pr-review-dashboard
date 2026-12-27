@@ -156,16 +156,6 @@
         "requestedAt": "2026-12-27T02:34:35Z"
       },
       {
-        "number": 9092,
-        "title": "test: [low] fix the app state determinism simulation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T03:09:36Z"
-      },
-      {
         "number": 9012,
         "title": "fix(app): [high] bound the nesting depth of query requests",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9012",
@@ -308,16 +298,6 @@
         "requestedAt": "2026-12-27T02:34:34Z"
       },
       {
-        "number": 9092,
-        "title": "test: [low] fix the app state determinism simulation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T03:09:35Z"
-      },
-      {
         "number": 1231,
         "title": "fix(grpc)!: [high] limit the estimated gas price and transaction fee",
         "url": "https://github.com/celestiaorg/lumina/pull/1231",
@@ -428,16 +408,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T02:34:34Z"
-      },
-      {
-        "number": 9092,
-        "title": "test: [low] fix the app state determinism simulation",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9092",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T03:09:34Z"
       },
       {
         "number": 8890,
@@ -1286,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T03:38:24.693Z"
+  "fetchedAt": "2026-12-27T03:43:24.864Z"
 }
