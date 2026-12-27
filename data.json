@@ -134,6 +134,36 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-26T02:25:25Z"
+      },
+      {
+        "number": 9066,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9066",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T02:34:28Z"
+      },
+      {
+        "number": 9067,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9067",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T02:34:32Z"
+      },
+      {
+        "number": 9068,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9068",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T02:34:35Z"
       }
     ],
     "ninabarbakadze": [
@@ -246,6 +276,36 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:25:24Z"
+      },
+      {
+        "number": 9066,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9066",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T02:34:28Z"
+      },
+      {
+        "number": 9067,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9067",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T02:34:31Z"
+      },
+      {
+        "number": 9068,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9068",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T02:34:34Z"
       }
     ],
     "rach-id": [
@@ -328,6 +388,36 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:25:24Z"
+      },
+      {
+        "number": 9066,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9066",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T02:34:27Z"
+      },
+      {
+        "number": 9067,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v12.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9067",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T02:34:30Z"
+      },
+      {
+        "number": 9068,
+        "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx (v11.x)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9068",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T02:34:34Z"
       },
       {
         "number": 8890,
@@ -1166,5 +1256,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T02:33:24.000Z"
+  "fetchedAt": "2026-12-27T02:38:23.890Z"
 }
