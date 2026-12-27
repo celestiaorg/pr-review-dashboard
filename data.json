@@ -316,16 +316,6 @@
         "requestedAt": "2026-12-27T19:06:56Z"
       },
       {
-        "number": 3976,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3976",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:08:43Z"
-      },
-      {
         "number": 9099,
         "title": "fix(app): [high] read ICA packet deposits the way the host decodes them",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9099",
@@ -544,6 +534,16 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:49:33Z"
+      },
+      {
+        "number": 4016,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-27T19:53:38Z"
       }
     ],
     "ninabarbakadze": [
@@ -838,16 +838,6 @@
         "requestedAt": "2026-12-27T19:06:55Z"
       },
       {
-        "number": 3976,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3976",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:08:42Z"
-      },
-      {
         "number": 9099,
         "title": "fix(app): [high] read ICA packet deposits the way the host decodes them",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9099",
@@ -1066,6 +1056,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:49:32Z"
+      },
+      {
+        "number": 4016,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-27T19:53:37Z"
       }
     ],
     "rach-id": [
@@ -1320,16 +1320,6 @@
         "requestedAt": "2026-12-27T19:06:55Z"
       },
       {
-        "number": 3976,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3976",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:08:42Z"
-      },
-      {
         "number": 9099,
         "title": "fix(app): [high] read ICA packet deposits the way the host decodes them",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9099",
@@ -1550,6 +1540,16 @@
         "requestedAt": "2026-12-27T19:49:31Z"
       },
       {
+        "number": 4016,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-27T19:53:37Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -1620,16 +1620,6 @@
         "authorCategory": "coworker",
         "reviewer": "renaynay",
         "requestedAt": "2026-12-21T15:53:24Z"
-      },
-      {
-        "number": 5490,
-        "title": "fix(header): [high] limit the elements of repeated header fields",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5490",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "renaynay",
-        "requestedAt": "2026-12-27T19:07:57Z"
       },
       {
         "number": 5489,
@@ -1852,6 +1842,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T19:49:30Z"
+      },
+      {
+        "number": 4016,
+        "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
+        "repo": "celestia-core",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-27T19:53:36Z"
       }
     ],
     "vgonkivs": [
@@ -1944,16 +1944,6 @@
         "authorCategory": "coworker",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-21T15:53:25Z"
-      },
-      {
-        "number": 5490,
-        "title": "fix(header): [high] limit the elements of repeated header fields",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5490",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-27T19:07:55Z"
       },
       {
         "number": 5489,
@@ -2279,16 +2269,6 @@
         "requestedAt": "2026-12-27T03:12:18Z"
       },
       {
-        "number": 5490,
-        "title": "fix(header): [high] limit the elements of repeated header fields",
-        "url": "https://github.com/celestiaorg/celestia-node/pull/5490",
-        "repo": "celestia-node",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-27T19:07:56Z"
-      },
-      {
         "number": 5489,
         "title": "fix(header): [high] make message IDs consistent and limit repeated header fields",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5489",
@@ -2422,22 +2402,13 @@
   },
   "unassigned": [
     {
-      "number": 3975,
-      "title": "fix(consensus): [high] limit how far a nil vote follows the block time (v0.43.x)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/3975",
+      "number": 4017,
+      "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
       "repo": "celestia-core",
       "author": "rootulp",
       "authorCategory": "coworker",
-      "waitingSince": "2026-12-27T19:44:45Z"
-    },
-    {
-      "number": 4016,
-      "title": "fix(node): [medium] do not wait for an app whose Info ignores the context (backport #4013)",
-      "url": "https://github.com/celestiaorg/celestia-core/pull/4016",
-      "repo": "celestia-core",
-      "author": "mergify",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-27T19:42:35Z"
+      "waitingSince": "2026-12-27T19:52:28Z"
     }
   ],
   "teamMembers": [
@@ -2496,5 +2467,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-27T19:50:07.504Z"
+  "fetchedAt": "2026-12-27T19:55:07.239Z"
 }
