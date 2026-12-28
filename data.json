@@ -3400,7 +3400,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 1493,
+      "title": "chore: [medium] bump Ghost image 6.85.0-alpine -> 6.85.1-alpine (patch)",
+      "url": "https://github.com/celestiaorg/infrastructure/pull/1493",
+      "repo": "infrastructure",
+      "author": "github-actions",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-28T19:55:19Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -3457,5 +3467,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T19:53:07.808Z"
+  "fetchedAt": "2026-12-28T19:58:07.687Z"
 }
