@@ -1546,6 +1546,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-28T09:51:38Z"
+      },
+      {
+        "number": 489,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T15:52:27Z"
+      },
+      {
+        "number": 488,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T15:52:35Z"
       }
     ],
     "rach-id": [
@@ -2240,6 +2260,26 @@
         "requestedAt": "2026-12-28T09:51:37Z"
       },
       {
+        "number": 489,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T15:52:26Z"
+      },
+      {
+        "number": 488,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T15:52:34Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -2662,6 +2702,26 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-28T09:51:36Z"
+      },
+      {
+        "number": 489,
+        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T15:52:28Z"
+      },
+      {
+        "number": 488,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T15:52:36Z"
       }
     ],
     "vgonkivs": [
@@ -3377,5 +3437,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T15:48:04.252Z"
+  "fetchedAt": "2026-12-28T15:53:05.539Z"
 }
