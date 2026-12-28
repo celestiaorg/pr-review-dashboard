@@ -42,6 +42,26 @@
         "requestedAt": "2026-12-13T01:03:28Z"
       },
       {
+        "number": 621,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/621",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-28T04:03:08Z"
+      },
+      {
+        "number": 622,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/622",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "chatton",
+        "requestedAt": "2026-12-28T04:03:22Z"
+      },
+      {
         "number": 222,
         "title": "feat(cosmos): [medium] accept a full image reference in UpgradeVersion",
         "url": "https://github.com/celestiaorg/tastora/pull/222",
@@ -73,6 +93,26 @@
       }
     ],
     "pippokr": [
+      {
+        "number": 621,
+        "title": "chore(peers): [medium] refresh mocha-5 peers",
+        "url": "https://github.com/celestiaorg/networks/pull/621",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-28T04:03:08Z"
+      },
+      {
+        "number": 622,
+        "title": "chore(peers): [medium] refresh mainnet peers + addrbook",
+        "url": "https://github.com/celestiaorg/networks/pull/622",
+        "repo": "networks",
+        "author": "github-actions",
+        "authorCategory": "bot",
+        "reviewer": "pippokr",
+        "requestedAt": "2026-12-28T04:03:22Z"
+      },
       {
         "number": 590,
         "title": "chore(seeds): [high] add NODERS seeds for celestia and mocha-5",
@@ -3097,5 +3137,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T04:01:11.294Z"
+  "fetchedAt": "2026-12-28T04:06:10.995Z"
 }
