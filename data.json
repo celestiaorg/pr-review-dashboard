@@ -2916,16 +2916,6 @@
         "requestedAt": "2026-12-18T04:03:37Z"
       },
       {
-        "number": 59,
-        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 7 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/59",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-21T17:17:34Z"
-      },
-      {
         "number": 73,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.19.1 to 1.20.2",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/73",
@@ -3014,6 +3004,26 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-28T11:05:18Z"
+      },
+      {
+        "number": 61,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 8 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/61",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-28T17:15:22Z"
+      },
+      {
+        "number": 62,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/62",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-28T17:15:56Z"
       },
       {
         "number": 5190,
@@ -3219,16 +3229,6 @@
         "requestedAt": "2026-12-17T20:49:20Z"
       },
       {
-        "number": 59,
-        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 7 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/59",
-        "repo": "fibre-gateway-client",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-21T17:17:33Z"
-      },
-      {
         "number": 73,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.19.1 to 1.20.2",
         "url": "https://github.com/celestiaorg/fibre-gateway/pull/73",
@@ -3317,6 +3317,26 @@
         "authorCategory": "bot",
         "reviewer": "walldiss",
         "requestedAt": "2026-12-28T11:05:19Z"
+      },
+      {
+        "number": 61,
+        "title": "chore(deps): [medium] bump the cargo-deps group across 1 directory with 8 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/61",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-28T17:15:21Z"
+      },
+      {
+        "number": 62,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/fibre-gateway-client/pull/62",
+        "repo": "fibre-gateway-client",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-28T17:15:55Z"
       },
       {
         "number": 5437,
@@ -3437,5 +3457,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T17:13:06.057Z"
+  "fetchedAt": "2026-12-28T17:18:06.234Z"
 }
