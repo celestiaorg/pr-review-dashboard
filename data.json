@@ -1566,6 +1566,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-28T15:52:35Z"
+      },
+      {
+        "number": 388,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/388",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T21:03:13Z"
       }
     ],
     "rach-id": [
@@ -2280,6 +2290,16 @@
         "requestedAt": "2026-12-28T15:52:34Z"
       },
       {
+        "number": 388,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/388",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T21:03:11Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -2722,6 +2742,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-28T15:52:36Z"
+      },
+      {
+        "number": 388,
+        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/388",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T21:03:12Z"
       }
     ],
     "vgonkivs": [
@@ -3467,5 +3497,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T20:58:36.627Z"
+  "fetchedAt": "2026-12-28T21:03:36.577Z"
 }
