@@ -2566,16 +2566,6 @@
         "requestedAt": "2026-12-27T19:10:47Z"
       },
       {
-        "number": 68,
-        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 4 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway/pull/68",
-        "repo": "fibre-gateway",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-07T00:56:30Z"
-      },
-      {
         "number": 66,
         "title": "chore(deps): [medium] bump github.com/pion/dtls/v3 from 3.1.13 to 3.1.14",
         "url": "https://github.com/celestiaorg/go-libp2p-messenger/pull/66",
@@ -2714,6 +2704,16 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-25T04:07:36Z"
+      },
+      {
+        "number": 75,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/75",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-28T00:56:22Z"
       },
       {
         "number": 5190,
@@ -2969,6 +2969,16 @@
         "requestedAt": "2026-12-25T04:07:36Z"
       },
       {
+        "number": 75,
+        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
+        "url": "https://github.com/celestiaorg/fibre-gateway/pull/75",
+        "repo": "fibre-gateway",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-28T00:56:21Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -3087,5 +3097,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T00:55:42.076Z"
+  "fetchedAt": "2026-12-28T01:00:41.909Z"
 }
