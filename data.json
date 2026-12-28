@@ -764,6 +764,36 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:21:08Z"
+      },
+      {
+        "number": 9109,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-28T09:48:09Z"
+      },
+      {
+        "number": 9110,
+        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-28T09:48:20Z"
+      },
+      {
+        "number": 9111,
+        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-28T09:51:39Z"
       }
     ],
     "ninabarbakadze": [
@@ -1486,6 +1516,36 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:21:07Z"
+      },
+      {
+        "number": 9109,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T09:48:08Z"
+      },
+      {
+        "number": 9110,
+        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T09:48:19Z"
+      },
+      {
+        "number": 9111,
+        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-28T09:51:38Z"
       }
     ],
     "rach-id": [
@@ -2150,6 +2210,36 @@
         "requestedAt": "2026-12-27T20:21:06Z"
       },
       {
+        "number": 9109,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T09:48:07Z"
+      },
+      {
+        "number": 9110,
+        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T09:48:18Z"
+      },
+      {
+        "number": 9111,
+        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-28T09:51:37Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -2502,6 +2592,36 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T20:21:06Z"
+      },
+      {
+        "number": 9109,
+        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T09:48:06Z"
+      },
+      {
+        "number": 9110,
+        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T09:48:17Z"
+      },
+      {
+        "number": 9111,
+        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
+        "repo": "celestia-app",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-28T09:51:36Z"
       }
     ],
     "vgonkivs": [
@@ -3137,5 +3257,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-28T09:47:27.621Z"
+  "fetchedAt": "2026-12-28T09:52:28.282Z"
 }
