@@ -306,16 +306,6 @@
         "requestedAt": "2026-12-27T19:04:10Z"
       },
       {
-        "number": 9097,
-        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:06:42Z"
-      },
-      {
         "number": 9099,
         "title": "fix(app): [high] read ICA packet deposits the way the host decodes them",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9099",
@@ -656,6 +646,16 @@
         "requestedAt": "2026-12-27T20:16:28Z"
       },
       {
+        "number": 4029,
+        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-30T20:59:28Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -714,6 +714,26 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:21:08Z"
+      },
+      {
+        "number": 9114,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9114",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-30T21:00:54Z"
+      },
+      {
+        "number": 9115,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9115",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "damiannolan",
+        "requestedAt": "2026-12-30T21:02:37Z"
       }
     ],
     "ninabarbakadze": [
@@ -956,16 +976,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:04:09Z"
-      },
-      {
-        "number": 9097,
-        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:06:41Z"
       },
       {
         "number": 9099,
@@ -1328,6 +1338,16 @@
         "requestedAt": "2026-12-27T20:17:07Z"
       },
       {
+        "number": 4029,
+        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-30T20:59:28Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1386,6 +1406,26 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:21:07Z"
+      },
+      {
+        "number": 9114,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9114",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-30T21:00:53Z"
+      },
+      {
+        "number": 9115,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9115",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-30T21:02:36Z"
       }
     ],
     "rach-id": [
@@ -1588,16 +1628,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:04:08Z"
-      },
-      {
-        "number": 9097,
-        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:06:40Z"
       },
       {
         "number": 9099,
@@ -1940,6 +1970,16 @@
         "requestedAt": "2026-12-27T20:16:27Z"
       },
       {
+        "number": 4029,
+        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-30T20:59:27Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1998,6 +2038,26 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:21:06Z"
+      },
+      {
+        "number": 9114,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9114",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-30T21:00:52Z"
+      },
+      {
+        "number": 9115,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9115",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-30T21:02:35Z"
       },
       {
         "number": 8890,
@@ -2292,7 +2352,28 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 9114,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9114",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-30T21:00:51Z"
+      },
+      {
+        "number": 9115,
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check (backport #9097)",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9115",
+        "repo": "celestia-app",
+        "author": "mergify",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-30T21:02:34Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -2969,7 +3050,17 @@
       }
     ]
   },
-  "unassigned": [],
+  "unassigned": [
+    {
+      "number": 389,
+      "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+      "url": "https://github.com/celestiaorg/nmt/pull/389",
+      "repo": "nmt",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-30T21:03:02Z"
+    }
+  ],
   "teamMembers": [
     {
       "name": "Cian",
@@ -3026,5 +3117,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:58:30.177Z"
+  "fetchedAt": "2026-12-30T21:03:30.959Z"
 }
