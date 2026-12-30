@@ -2402,68 +2402,7 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [
-      {
-        "number": 9103,
-        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:14:56Z"
-      },
-      {
-        "number": 9104,
-        "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9104",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:15:54Z"
-      },
-      {
-        "number": 9106,
-        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9106",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:17:08Z"
-      },
-      {
-        "number": 9105,
-        "title": "fix(talis): [low] write the Grafana .env file with mode 0600 (backport #9096)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9105",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:17:09Z"
-      },
-      {
-        "number": 9107,
-        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9107",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:20:02Z"
-      },
-      {
-        "number": 9108,
-        "title": "fix(multiplexer): [medium] close idle connections on the app gRPC server (backport #9098)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9108",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:21:06Z"
-      }
-    ],
+    "rootulp": [],
     "vgonkivs": [
       {
         "number": 1198,
@@ -3247,5 +3186,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:38:29.865Z"
+  "fetchedAt": "2026-12-30T20:43:29.667Z"
 }
