@@ -1618,16 +1618,6 @@
         "requestedAt": "2026-12-28T09:51:38Z"
       },
       {
-        "number": 489,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T15:52:27Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -2380,16 +2370,6 @@
         "requestedAt": "2026-12-28T09:51:37Z"
       },
       {
-        "number": 489,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T15:52:26Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -2834,26 +2814,6 @@
         "requestedAt": "2026-12-27T20:21:06Z"
       },
       {
-        "number": 9109,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T09:48:06Z"
-      },
-      {
-        "number": 489,
-        "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T15:52:28Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -3134,16 +3094,6 @@
         "authorCategory": "bot",
         "reviewer": "vgonkivs",
         "requestedAt": "2026-12-25T04:07:36Z"
-      },
-      {
-        "number": 75,
-        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway/pull/75",
-        "repo": "fibre-gateway",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "vgonkivs",
-        "requestedAt": "2026-12-28T00:56:22Z"
       },
       {
         "number": 5491,
@@ -3479,16 +3429,6 @@
         "requestedAt": "2026-12-25T04:07:36Z"
       },
       {
-        "number": 75,
-        "title": "chore(deps): [medium] bump the github-actions group across 1 directory with 5 updates",
-        "url": "https://github.com/celestiaorg/fibre-gateway/pull/75",
-        "repo": "fibre-gateway",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "walldiss",
-        "requestedAt": "2026-12-28T00:56:21Z"
-      },
-      {
         "number": 5491,
         "title": "chore(deps): [medium] bump alpine from 3.25.0 to 3.25.1 in the patch-updates group",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5491",
@@ -3707,5 +3647,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:13:29.522Z"
+  "fetchedAt": "2026-12-30T20:18:31.113Z"
 }
