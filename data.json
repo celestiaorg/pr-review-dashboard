@@ -42,16 +42,6 @@
         "requestedAt": "2026-12-30T19:39:21Z"
       },
       {
-        "number": 1495,
-        "title": "feat(ci): [medium] alert when the forum misses a Discourse security fix",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1495",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-30T19:49:46Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -122,16 +112,6 @@
         "authorCategory": "coworker",
         "reviewer": "pippokr",
         "requestedAt": "2026-12-30T19:39:03Z"
-      },
-      {
-        "number": 1495,
-        "title": "feat(ci): [medium] alert when the forum misses a Discourse security fix",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1495",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-30T19:49:30Z"
       },
       {
         "number": 621,
@@ -726,16 +706,6 @@
         "requestedAt": "2026-12-27T20:16:36Z"
       },
       {
-        "number": 9113,
-        "title": "fix(app): [medium] limit ZK proof messages in the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9113",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T19:52:48Z"
-      },
-      {
         "number": 9112,
         "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
@@ -914,16 +884,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-30T09:29:33Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:29:50Z"
       }
     ],
     "ninabarbakadze": [
@@ -1568,16 +1528,6 @@
         "requestedAt": "2026-12-27T20:17:07Z"
       },
       {
-        "number": 9113,
-        "title": "fix(app): [medium] limit ZK proof messages in the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9113",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T19:52:47Z"
-      },
-      {
         "number": 9112,
         "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
@@ -1796,16 +1746,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-30T09:29:32Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:29:48Z"
       }
     ],
     "rach-id": [
@@ -2390,16 +2330,6 @@
         "requestedAt": "2026-12-27T20:16:35Z"
       },
       {
-        "number": 9113,
-        "title": "fix(app): [medium] limit ZK proof messages in the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9113",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T19:52:46Z"
-      },
-      {
         "number": 9112,
         "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
@@ -2618,16 +2548,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-30T09:29:32Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:29:48Z"
       },
       {
         "number": 8890,
@@ -3152,16 +3072,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-30T09:29:31Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:29:47Z"
       }
     ],
     "vgonkivs": [
@@ -3967,5 +3877,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T19:58:29.734Z"
+  "fetchedAt": "2026-12-30T20:03:30.187Z"
 }
