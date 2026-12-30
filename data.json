@@ -307,7 +307,7 @@
       },
       {
         "number": 9097,
-        "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -324,16 +324,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T19:11:56Z"
-      },
-      {
-        "number": 361,
-        "title": "fix(x/auth): [high] do not panic in simulation on a pubkey without amino registration",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/361",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:13:44Z"
       },
       {
         "number": 9032,
@@ -556,16 +546,6 @@
         "requestedAt": "2026-12-27T20:13:07Z"
       },
       {
-        "number": 364,
-        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:13:31Z"
-      },
-      {
         "number": 3991,
         "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
@@ -674,16 +654,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:16:28Z"
-      },
-      {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:36Z"
       },
       {
         "number": 9103,
@@ -989,7 +959,7 @@
       },
       {
         "number": 9097,
-        "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1006,16 +976,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T19:11:55Z"
-      },
-      {
-        "number": 361,
-        "title": "fix(x/auth): [high] do not panic in simulation on a pubkey without amino registration",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/361",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:13:43Z"
       },
       {
         "number": 9032,
@@ -1238,16 +1198,6 @@
         "requestedAt": "2026-12-27T20:13:06Z"
       },
       {
-        "number": 364,
-        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:13:30Z"
-      },
-      {
         "number": 3991,
         "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
@@ -1366,16 +1316,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:16:34Z"
-      },
-      {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:35Z"
       },
       {
         "number": 1230,
@@ -1651,7 +1591,7 @@
       },
       {
         "number": 9097,
-        "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
+        "title": "fix(app): [medium] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1668,16 +1608,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T19:11:54Z"
-      },
-      {
-        "number": 361,
-        "title": "fix(x/auth): [high] do not panic in simulation on a pubkey without amino registration",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/361",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:13:42Z"
       },
       {
         "number": 9032,
@@ -1900,16 +1830,6 @@
         "requestedAt": "2026-12-27T20:13:05Z"
       },
       {
-        "number": 364,
-        "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
-        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
-        "repo": "cosmos-sdk",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:13:29Z"
-      },
-      {
         "number": 3991,
         "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
         "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
@@ -2020,16 +1940,6 @@
         "requestedAt": "2026-12-27T20:16:27Z"
       },
       {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:35Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -2103,7 +2013,7 @@
     "renaynay": [
       {
         "number": 5480,
-        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "title": "fix(nodebuilder/share): [medium] check the proof layout in GetRangeResult.Verify",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2113,7 +2023,7 @@
       },
       {
         "number": 5483,
-        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "title": "fix(libs/authtoken): [medium] end registered requests when their token expires",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2436,7 +2346,7 @@
       },
       {
         "number": 5480,
-        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "title": "fix(nodebuilder/share): [medium] check the proof layout in GetRangeResult.Verify",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2446,7 +2356,7 @@
       },
       {
         "number": 5483,
-        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "title": "fix(libs/authtoken): [medium] end registered requests when their token expires",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2819,7 +2729,7 @@
     "walldiss": [
       {
         "number": 5480,
-        "title": "fix(nodebuilder/share): [high] check the proof layout in GetRangeResult.Verify",
+        "title": "fix(nodebuilder/share): [medium] check the proof layout in GetRangeResult.Verify",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5480",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -2829,7 +2739,7 @@
       },
       {
         "number": 5483,
-        "title": "fix(libs/authtoken): [high] end registered requests when their token expires",
+        "title": "fix(libs/authtoken): [medium] end registered requests when their token expires",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5483",
         "repo": "celestia-node",
         "author": "rootulp",
@@ -3186,5 +3096,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:43:29.667Z"
+  "fetchedAt": "2026-12-30T20:48:30.675Z"
 }
