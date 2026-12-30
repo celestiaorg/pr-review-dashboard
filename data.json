@@ -32,16 +32,6 @@
         "requestedAt": "2026-12-10T11:11:43Z"
       },
       {
-        "number": 1494,
-        "title": "fix(forum): [high] block bookmark search SQL injection at the edge",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1494",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "chatton",
-        "requestedAt": "2026-12-30T19:39:21Z"
-      },
-      {
         "number": 226,
         "title": "chore(deps): [medium] bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in the go_modules group across 1 directory",
         "url": "https://github.com/celestiaorg/tastora/pull/226",
@@ -103,16 +93,6 @@
       }
     ],
     "pippokr": [
-      {
-        "number": 1494,
-        "title": "fix(forum): [high] block bookmark search SQL injection at the edge",
-        "url": "https://github.com/celestiaorg/infrastructure/pull/1494",
-        "repo": "infrastructure",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "pippokr",
-        "requestedAt": "2026-12-30T19:39:03Z"
-      },
       {
         "number": 621,
         "title": "chore(peers): [medium] refresh mocha-5 peers",
@@ -3877,5 +3857,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:03:30.187Z"
+  "fetchedAt": "2026-12-30T20:08:30.450Z"
 }
