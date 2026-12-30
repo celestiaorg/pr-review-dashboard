@@ -3529,6 +3529,15 @@
       "author": "github-actions",
       "authorCategory": "bot",
       "waitingSince": "2026-12-28T19:55:19Z"
+    },
+    {
+      "number": 4020,
+      "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
+      "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
+      "repo": "celestia-core",
+      "author": "dependabot",
+      "authorCategory": "bot",
+      "waitingSince": "2026-12-30T09:22:23Z"
     }
   ],
   "teamMembers": [
@@ -3587,5 +3596,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T09:17:26.078Z"
+  "fetchedAt": "2026-12-30T09:22:26.423Z"
 }
