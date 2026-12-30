@@ -2532,6 +2532,26 @@
         "requestedAt": "2026-12-30T00:26:15Z"
       },
       {
+        "number": 5496,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5496",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-30T00:42:14Z"
+      },
+      {
+        "number": 5497,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5497",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-30T00:42:16Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -3076,6 +3096,26 @@
         "requestedAt": "2026-12-30T00:26:13Z"
       },
       {
+        "number": 5496,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5496",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-30T00:42:12Z"
+      },
+      {
+        "number": 5497,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5497",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-30T00:42:14Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -3399,6 +3439,26 @@
         "requestedAt": "2026-12-30T00:26:14Z"
       },
       {
+        "number": 5496,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5496",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-30T00:42:13Z"
+      },
+      {
+        "number": 5497,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5497",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-30T00:42:15Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -3527,5 +3587,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T00:41:44.304Z"
+  "fetchedAt": "2026-12-30T00:46:44.378Z"
 }
