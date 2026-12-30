@@ -744,16 +744,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:21:08Z"
-      },
-      {
-        "number": 9109,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-28T09:48:09Z"
       }
     ],
     "ninabarbakadze": [
@@ -1456,16 +1446,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:21:07Z"
-      },
-      {
-        "number": 9109,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T09:48:08Z"
       }
     ],
     "rach-id": [
@@ -2108,16 +2088,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:21:06Z"
-      },
-      {
-        "number": 9109,
-        "title": "chore(deps): [medium] bump the github-actions group with 3 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9109",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T09:48:07Z"
       },
       {
         "number": 8890,
@@ -3277,5 +3247,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:33:30.623Z"
+  "fetchedAt": "2026-12-30T20:38:29.865Z"
 }
