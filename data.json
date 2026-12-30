@@ -2522,6 +2522,16 @@
         "requestedAt": "2026-12-28T11:05:20Z"
       },
       {
+        "number": 5495,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5495",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2026-12-30T00:26:15Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -3056,6 +3066,16 @@
         "requestedAt": "2026-12-28T17:15:56Z"
       },
       {
+        "number": 5495,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5495",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2026-12-30T00:26:13Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -3369,6 +3389,16 @@
         "requestedAt": "2026-12-28T17:15:55Z"
       },
       {
+        "number": 5495,
+        "title": "chore(deps): [medium] bump go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp from 1.47.0 to 1.48.0",
+        "url": "https://github.com/celestiaorg/celestia-node/pull/5495",
+        "repo": "celestia-node",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2026-12-30T00:26:14Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -3497,5 +3527,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T00:21:44.161Z"
+  "fetchedAt": "2026-12-30T00:26:43.853Z"
 }
