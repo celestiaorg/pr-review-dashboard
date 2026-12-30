@@ -696,26 +696,6 @@
         "requestedAt": "2026-12-30T19:53:22Z"
       },
       {
-        "number": 9101,
-        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:07:35Z"
-      },
-      {
-        "number": 9102,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:14:50Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -804,56 +784,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-28T09:51:39Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:24:11Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:25:30Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:25:51Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:27:50Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:29:33Z"
       }
     ],
     "ninabarbakadze": [
@@ -1508,26 +1438,6 @@
         "requestedAt": "2026-12-30T19:53:22Z"
       },
       {
-        "number": 9101,
-        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:07:35Z"
-      },
-      {
-        "number": 9102,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:14:50Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1616,56 +1526,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-28T09:51:38Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:24:10Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:25:29Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:25:51Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:27:49Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:29:32Z"
       }
     ],
     "rach-id": [
@@ -2260,26 +2120,6 @@
         "requestedAt": "2026-12-30T19:53:21Z"
       },
       {
-        "number": 9101,
-        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:07:34Z"
-      },
-      {
-        "number": 9102,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:14:49Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -2368,56 +2208,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-28T09:51:37Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:24:09Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:25:28Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:25:50Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:27:49Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:29:32Z"
       },
       {
         "number": 8890,
@@ -2734,26 +2524,6 @@
     ],
     "rootulp": [
       {
-        "number": 9101,
-        "title": "fix(pkg/user): [medium] sign again at the sequence of the highest pruned tx (backport #9100)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9101",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:07:33Z"
-      },
-      {
-        "number": 9102,
-        "title": "fix(multiplexer): [medium] listen on loopback for embedded app binaries (main) (backport #9094)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9102",
-        "repo": "celestia-app",
-        "author": "mergify",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-27T20:14:48Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -2812,56 +2582,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-27T20:21:06Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:24:08Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:25:27Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:25:49Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:27:48Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:29:31Z"
       }
     ],
     "vgonkivs": [
@@ -3647,5 +3367,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:18:31.113Z"
+  "fetchedAt": "2026-12-30T20:23:30.841Z"
 }
