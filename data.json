@@ -686,16 +686,6 @@
         "requestedAt": "2026-12-27T20:16:36Z"
       },
       {
-        "number": 9112,
-        "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T19:53:22Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -764,16 +754,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-28T09:48:09Z"
-      },
-      {
-        "number": 9111,
-        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-28T09:51:39Z"
       }
     ],
     "ninabarbakadze": [
@@ -1418,16 +1398,6 @@
         "requestedAt": "2026-12-27T20:17:07Z"
       },
       {
-        "number": 9112,
-        "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T19:53:22Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1496,16 +1466,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-28T09:48:08Z"
-      },
-      {
-        "number": 9111,
-        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T09:51:38Z"
       }
     ],
     "rach-id": [
@@ -2090,16 +2050,6 @@
         "requestedAt": "2026-12-27T20:16:35Z"
       },
       {
-        "number": 9112,
-        "title": "fix(app): [high] keep proposals that wrap zkism messages out of the mempool and proposals (v11.x)",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9112",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T19:53:21Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -2168,16 +2118,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-28T09:48:07Z"
-      },
-      {
-        "number": 9111,
-        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T09:51:37Z"
       },
       {
         "number": 8890,
@@ -3337,5 +3277,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:28:30.162Z"
+  "fetchedAt": "2026-12-30T20:33:30.623Z"
 }
