@@ -766,16 +766,6 @@
         "requestedAt": "2026-12-28T09:48:09Z"
       },
       {
-        "number": 9110,
-        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-28T09:48:20Z"
-      },
-      {
         "number": 9111,
         "title": "chore(deps): [high] bump the go-deps group with 11 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
@@ -1508,16 +1498,6 @@
         "requestedAt": "2026-12-28T09:48:08Z"
       },
       {
-        "number": 9110,
-        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T09:48:19Z"
-      },
-      {
         "number": 9111,
         "title": "chore(deps): [high] bump the go-deps group with 11 updates",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
@@ -2188,16 +2168,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-28T09:48:07Z"
-      },
-      {
-        "number": 9110,
-        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T09:48:18Z"
       },
       {
         "number": 9111,
@@ -3367,5 +3337,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:23:30.841Z"
+  "fetchedAt": "2026-12-30T20:28:30.162Z"
 }
