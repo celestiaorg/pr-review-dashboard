@@ -146,26 +146,6 @@
         "requestedAt": "2026-12-26T02:24:57Z"
       },
       {
-        "number": 3997,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:25:07Z"
-      },
-      {
-        "number": 3996,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-26T02:25:25Z"
-      },
-      {
         "number": 9066,
         "title": "fix(fibre): [high] check the settlement gas of pay-for-fibre transactions in CheckTx",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9066",
@@ -296,16 +276,6 @@
         "requestedAt": "2026-12-27T19:03:34Z"
       },
       {
-        "number": 4011,
-        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:04:10Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -426,16 +396,6 @@
         "requestedAt": "2026-12-27T19:23:32Z"
       },
       {
-        "number": 4017,
-        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T19:56:37Z"
-      },
-      {
         "number": 363,
         "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
@@ -446,116 +406,6 @@
         "requestedAt": "2026-12-27T20:00:36Z"
       },
       {
-        "number": 3980,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3980",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:05:12Z"
-      },
-      {
-        "number": 3974,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3974",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:06:41Z"
-      },
-      {
-        "number": 3979,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3979",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:06:42Z"
-      },
-      {
-        "number": 3981,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3981",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:07:07Z"
-      },
-      {
-        "number": 3982,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3982",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:07:32Z"
-      },
-      {
-        "number": 3983,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3983",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:08:03Z"
-      },
-      {
-        "number": 3986,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:10:44Z"
-      },
-      {
-        "number": 3985,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:11:06Z"
-      },
-      {
-        "number": 3984,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:11:11Z"
-      },
-      {
-        "number": 3988,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:11:36Z"
-      },
-      {
-        "number": 3987,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:13:07Z"
-      },
-      {
         "number": 364,
         "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
@@ -564,126 +414,6 @@
         "authorCategory": "coworker",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:13:31Z"
-      },
-      {
-        "number": 3991,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:13:40Z"
-      },
-      {
-        "number": 3990,
-        "title": "fix(pex): [high] let a peer correct its own address book entry",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:13:42Z"
-      },
-      {
-        "number": 3989,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:13:55Z"
-      },
-      {
-        "number": 3998,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:14:12Z"
-      },
-      {
-        "number": 3992,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:15:04Z"
-      },
-      {
-        "number": 4003,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:15:17Z"
-      },
-      {
-        "number": 4002,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:15:20Z"
-      },
-      {
-        "number": 4004,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:15:46Z"
-      },
-      {
-        "number": 4006,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:01Z"
-      },
-      {
-        "number": 4005,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:25Z"
-      },
-      {
-        "number": 4007,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:28Z"
-      },
-      {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-27T20:16:36Z"
       },
       {
         "number": 9101,
@@ -794,76 +524,6 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-28T09:51:39Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:22:40Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:24:11Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:25:30Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:25:51Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:27:50Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:29:33Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:29:50Z"
       }
     ],
     "ninabarbakadze": [
@@ -946,26 +606,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-26T02:24:56Z"
-      },
-      {
-        "number": 3997,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:25:07Z"
-      },
-      {
-        "number": 3996,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-26T02:25:24Z"
       },
       {
         "number": 9066,
@@ -1098,16 +738,6 @@
         "requestedAt": "2026-12-27T19:03:33Z"
       },
       {
-        "number": 4011,
-        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:04:09Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -1228,16 +858,6 @@
         "requestedAt": "2026-12-27T19:23:32Z"
       },
       {
-        "number": 4017,
-        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T19:56:36Z"
-      },
-      {
         "number": 363,
         "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
@@ -1246,116 +866,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:00:35Z"
-      },
-      {
-        "number": 3980,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3980",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:05:11Z"
-      },
-      {
-        "number": 3974,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3974",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:06:40Z"
-      },
-      {
-        "number": 3979,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3979",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:06:41Z"
-      },
-      {
-        "number": 3981,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3981",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:07:06Z"
-      },
-      {
-        "number": 3982,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3982",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:07:31Z"
-      },
-      {
-        "number": 3983,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3983",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:08:03Z"
-      },
-      {
-        "number": 3986,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:10:43Z"
-      },
-      {
-        "number": 3985,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:11:05Z"
-      },
-      {
-        "number": 3984,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:11:10Z"
-      },
-      {
-        "number": 3988,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:11:36Z"
-      },
-      {
-        "number": 3987,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:13:06Z"
       },
       {
         "number": 364,
@@ -1368,116 +878,6 @@
         "requestedAt": "2026-12-27T20:13:30Z"
       },
       {
-        "number": 3991,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:13:39Z"
-      },
-      {
-        "number": 3990,
-        "title": "fix(pex): [high] let a peer correct its own address book entry",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:13:41Z"
-      },
-      {
-        "number": 3989,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:13:54Z"
-      },
-      {
-        "number": 3998,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:14:11Z"
-      },
-      {
-        "number": 3992,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:15:04Z"
-      },
-      {
-        "number": 4003,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:15:16Z"
-      },
-      {
-        "number": 4002,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:15:19Z"
-      },
-      {
-        "number": 4004,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:15:45Z"
-      },
-      {
-        "number": 4006,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:00Z"
-      },
-      {
-        "number": 4005,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:24Z"
-      },
-      {
-        "number": 4007,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:27Z"
-      },
-      {
         "number": 1229,
         "title": "fix(node,types): [high] bound the work of the header-ex server",
         "url": "https://github.com/celestiaorg/lumina/pull/1229",
@@ -1486,16 +886,6 @@
         "authorCategory": "coworker",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:16:34Z"
-      },
-      {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-27T20:16:35Z"
       },
       {
         "number": 1230,
@@ -1656,76 +1046,6 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-29T15:51:59Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:22:39Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:24:10Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:25:29Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:25:51Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:27:49Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:29:32Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:29:48Z"
       }
     ],
     "rach-id": [
@@ -1778,26 +1098,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-26T02:24:55Z"
-      },
-      {
-        "number": 3997,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3997",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:25:06Z"
-      },
-      {
-        "number": 3996,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3996",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-26T02:25:24Z"
       },
       {
         "number": 9066,
@@ -1920,16 +1220,6 @@
         "requestedAt": "2026-12-27T19:03:32Z"
       },
       {
-        "number": 4011,
-        "title": "fix(cat): [high] ask another peer after a delivery its sender put ahead",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4011",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:04:08Z"
-      },
-      {
         "number": 9097,
         "title": "fix(app): [high] count unprefixed values in the amino nesting depth check",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9097",
@@ -2050,16 +1340,6 @@
         "requestedAt": "2026-12-27T19:23:31Z"
       },
       {
-        "number": 4017,
-        "title": "test(consensus): [low] buffer the vote channel in TestStateLockNoPOL (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4017",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T19:56:35Z"
-      },
-      {
         "number": 363,
         "title": "fix(x/gov): [high] print the deposit period, not its address, in the params error",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/363",
@@ -2070,116 +1350,6 @@
         "requestedAt": "2026-12-27T20:00:34Z"
       },
       {
-        "number": 3980,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3980",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:05:10Z"
-      },
-      {
-        "number": 3974,
-        "title": "fix(consensus): [high] limit how far a nil vote follows the block time",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3974",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:06:39Z"
-      },
-      {
-        "number": 3979,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3979",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:06:40Z"
-      },
-      {
-        "number": 3981,
-        "title": "fix(cat): [high] request a tx from another peer after a rejected delivery (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3981",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:07:05Z"
-      },
-      {
-        "number": 3982,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3982",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:07:30Z"
-      },
-      {
-        "number": 3983,
-        "title": "fix(consensus): [high] limit the size of kept proposal blocks during replay (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3983",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:08:02Z"
-      },
-      {
-        "number": 3986,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3986",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:10:42Z"
-      },
-      {
-        "number": 3985,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3985",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:11:04Z"
-      },
-      {
-        "number": 3984,
-        "title": "fix(statesync): [high] confirm consensus params with the witnesses",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3984",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:11:09Z"
-      },
-      {
-        "number": 3988,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3988",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:11:35Z"
-      },
-      {
-        "number": 3987,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3987",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:13:05Z"
-      },
-      {
         "number": 364,
         "title": "fix(x/auth): [high] print bech32 addresses in fee deduction errors",
         "url": "https://github.com/celestiaorg/cosmos-sdk/pull/364",
@@ -2188,126 +1358,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:13:29Z"
-      },
-      {
-        "number": 3991,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3991",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:13:38Z"
-      },
-      {
-        "number": 3990,
-        "title": "fix(pex): [high] let a peer correct its own address book entry",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3990",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:13:40Z"
-      },
-      {
-        "number": 3989,
-        "title": "fix(evidence): [high] replace pending light client attack evidence with fuller evidence (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3989",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:13:53Z"
-      },
-      {
-        "number": 3998,
-        "title": "fix(mempool/cat): [high] use a random salt for sticky peers (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3998",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:14:10Z"
-      },
-      {
-        "number": 3992,
-        "title": "fix(pex): [high] let a peer correct its own address book entry (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/3992",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:15:03Z"
-      },
-      {
-        "number": 4003,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4003",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:15:15Z"
-      },
-      {
-        "number": 4002,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4002",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:15:18Z"
-      },
-      {
-        "number": 4004,
-        "title": "fix(consensus): [high] drop the majority claims of a peer that disconnects (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4004",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:15:44Z"
-      },
-      {
-        "number": 4006,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.43.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4006",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:00Z"
-      },
-      {
-        "number": 4005,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4005",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:24Z"
-      },
-      {
-        "number": 4007,
-        "title": "fix(p2p,types): [high] keep the state of a second connection and check row proof fields (v0.42.x)",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4007",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:27Z"
-      },
-      {
-        "number": 4018,
-        "title": "fix(consensus): [high] reject VoteSetBitsMessage with a negative round",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4018",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-27T20:16:35Z"
       },
       {
         "number": 9101,
@@ -2458,76 +1508,6 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-29T15:51:58Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:22:38Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:24:09Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:25:28Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:25:50Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:27:49Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:29:32Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:29:48Z"
       },
       {
         "number": 8890,
@@ -2992,76 +1972,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-29T15:52:00Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:22:37Z"
-      },
-      {
-        "number": 4021,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:24:08Z"
-      },
-      {
-        "number": 4022,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2 from 1.51.0 to 1.51.2",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4022",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:25:27Z"
-      },
-      {
-        "number": 4023,
-        "title": "build(deps): [high] bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4023",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:25:49Z"
-      },
-      {
-        "number": 4024,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/config from 1.34.1 to 1.34.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4024",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:27:48Z"
-      },
-      {
-        "number": 4025,
-        "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/credentials from 1.22.1 to 1.22.3",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4025",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:29:31Z"
-      },
-      {
-        "number": 4026,
-        "title": "build(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4026",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:29:47Z"
       }
     ],
     "vgonkivs": [
@@ -3867,5 +2777,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T17:03:27.519Z"
+  "fetchedAt": "2026-12-30T17:08:34.769Z"
 }
