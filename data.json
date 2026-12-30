@@ -646,16 +646,6 @@
         "requestedAt": "2026-12-27T20:16:28Z"
       },
       {
-        "number": 4029,
-        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T20:59:28Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1338,16 +1328,6 @@
         "requestedAt": "2026-12-27T20:17:07Z"
       },
       {
-        "number": 4029,
-        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T20:59:28Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1426,6 +1406,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-30T21:02:36Z"
+      },
+      {
+        "number": 389,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/389",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-30T21:04:09Z"
       }
     ],
     "rach-id": [
@@ -1970,16 +1960,6 @@
         "requestedAt": "2026-12-27T20:16:27Z"
       },
       {
-        "number": 4029,
-        "title": "test(rpc/grpc): [low] stop asserting CatchingUp in TestSubscribeNewHeights",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4029",
-        "repo": "celestia-core",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T20:59:27Z"
-      },
-      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -2058,6 +2038,16 @@
         "authorCategory": "bot",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-30T21:02:35Z"
+      },
+      {
+        "number": 389,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/389",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-30T21:04:07Z"
       },
       {
         "number": 8890,
@@ -2372,6 +2362,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-30T21:02:34Z"
+      },
+      {
+        "number": 389,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/nmt/pull/389",
+        "repo": "nmt",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-30T21:04:08Z"
       }
     ],
     "vgonkivs": [
@@ -3050,17 +3050,7 @@
       }
     ]
   },
-  "unassigned": [
-    {
-      "number": 389,
-      "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
-      "url": "https://github.com/celestiaorg/nmt/pull/389",
-      "repo": "nmt",
-      "author": "dependabot",
-      "authorCategory": "bot",
-      "waitingSince": "2026-12-30T21:03:02Z"
-    }
-  ],
+  "unassigned": [],
   "teamMembers": [
     {
       "name": "Cian",
@@ -3117,5 +3107,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T21:04:06.839Z"
+  "fetchedAt": "2026-12-30T21:09:06.803Z"
 }
