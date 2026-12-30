@@ -806,16 +806,6 @@
         "requestedAt": "2026-12-28T09:51:39Z"
       },
       {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "damiannolan",
-        "requestedAt": "2026-12-30T09:22:40Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -1638,46 +1628,6 @@
         "requestedAt": "2026-12-28T15:52:27Z"
       },
       {
-        "number": 488,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T15:52:35Z"
-      },
-      {
-        "number": 388,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/388",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-28T21:03:13Z"
-      },
-      {
-        "number": 490,
-        "title": "chore(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/490",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-29T15:51:59Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2026-12-30T09:22:39Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -2440,46 +2390,6 @@
         "requestedAt": "2026-12-28T15:52:26Z"
       },
       {
-        "number": 488,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T15:52:34Z"
-      },
-      {
-        "number": 388,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/388",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-28T21:03:11Z"
-      },
-      {
-        "number": 490,
-        "title": "chore(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/490",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-29T15:51:58Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rach-id",
-        "requestedAt": "2026-12-30T09:22:38Z"
-      },
-      {
         "number": 4021,
         "title": "build(deps): [high] bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.119.1 to 1.119.3",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4021",
@@ -2934,26 +2844,6 @@
         "requestedAt": "2026-12-28T09:48:06Z"
       },
       {
-        "number": 9110,
-        "title": "chore(deps): [medium] bump golang from 1.27.4-bookworm to 1.27.5-bookworm in /docker/devnet in the docker group across 1 directory",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9110",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T09:48:17Z"
-      },
-      {
-        "number": 9111,
-        "title": "chore(deps): [high] bump the go-deps group with 11 updates",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9111",
-        "repo": "celestia-app",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T09:51:36Z"
-      },
-      {
         "number": 489,
         "title": "chore(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
         "url": "https://github.com/celestiaorg/rsmt2d/pull/489",
@@ -2962,46 +2852,6 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-28T15:52:28Z"
-      },
-      {
-        "number": 488,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/488",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T15:52:36Z"
-      },
-      {
-        "number": 388,
-        "title": "chore(deps): [medium] bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",
-        "url": "https://github.com/celestiaorg/nmt/pull/388",
-        "repo": "nmt",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-28T21:03:12Z"
-      },
-      {
-        "number": 490,
-        "title": "chore(deps): [high] bump github.com/klauspost/reedsolomon from 1.14.2 to 1.15.0",
-        "url": "https://github.com/celestiaorg/rsmt2d/pull/490",
-        "repo": "rsmt2d",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-29T15:52:00Z"
-      },
-      {
-        "number": 4020,
-        "title": "build(deps): [medium] bump actions/create-github-app-token from 3.4.0 to 3.5.0",
-        "url": "https://github.com/celestiaorg/celestia-core/pull/4020",
-        "repo": "celestia-core",
-        "author": "dependabot",
-        "authorCategory": "bot",
-        "reviewer": "rootulp",
-        "requestedAt": "2026-12-30T09:22:37Z"
       },
       {
         "number": 4021,
@@ -3857,5 +3707,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-30T20:08:30.450Z"
+  "fetchedAt": "2026-12-30T20:13:29.522Z"
 }
