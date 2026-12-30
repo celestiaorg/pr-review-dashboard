@@ -87,19 +87,19 @@
     },
     "renaynay": {
       "week": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 3,
+        "medianHours": 21.2025,
+        "p90Hours": 21.225555555555555
       },
       "month": {
-        "n": 14,
-        "medianHours": 15.928055555555556,
+        "n": 17,
+        "medianHours": 21.201944444444443,
         "p90Hours": 136.10333333333332
       },
       "year": {
-        "n": 119,
-        "medianHours": 15.549166666666666,
-        "p90Hours": 126.0736111111111
+        "n": 122,
+        "medianHours": 15.71111111111111,
+        "p90Hours": 121.14527777777778
       }
     },
     "rootulp": {
@@ -223,7 +223,7 @@
       "defaultHidden": false
     }
   ],
-  "computedAt": "2026-12-29T05:13:12.123Z",
+  "computedAt": "2026-12-30T04:02:33.508Z",
   "windows": {
     "weekStart": "2026-12-28T00:00:00.000Z",
     "monthStart": "2026-12-01T00:00:00.000Z",
