@@ -19,12 +19,12 @@
     },
     "pippokr": {
       "week": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 1,
+        "medianHours": 0.4711111111111111,
+        "p90Hours": 0.4711111111111111
       },
       "month": {
-        "n": 39,
+        "n": 40,
         "medianHours": 4.163055555555555,
         "p90Hours": 88.42083333333333
       },
@@ -104,19 +104,19 @@
     },
     "rootulp": {
       "week": {
-        "n": 0,
-        "medianHours": null,
-        "p90Hours": null
+        "n": 23,
+        "medianHours": 58.32527777777778,
+        "p90Hours": 72.38888888888889
       },
       "month": {
-        "n": 133,
-        "medianHours": 4.296111111111111,
-        "p90Hours": 31.630277777777778
+        "n": 156,
+        "medianHours": 5.175,
+        "p90Hours": 68.09444444444445
       },
       "year": {
-        "n": 590,
-        "medianHours": 3.37,
-        "p90Hours": 18.3775
+        "n": 611,
+        "medianHours": 3.556111111111111,
+        "p90Hours": 26.585277777777776
       }
     },
     "vgonkivs": {
@@ -223,7 +223,7 @@
       "defaultHidden": false
     }
   ],
-  "computedAt": "2026-12-30T04:02:33.508Z",
+  "computedAt": "2026-12-31T00:05:53.622Z",
   "windows": {
     "weekStart": "2026-12-28T00:00:00.000Z",
     "monthStart": "2026-12-01T00:00:00.000Z",
