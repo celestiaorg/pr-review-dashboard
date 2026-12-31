@@ -1416,6 +1416,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-30T21:04:09Z"
+      },
+      {
+        "number": 491,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/491",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2026-12-31T15:51:56Z"
       }
     ],
     "rach-id": [
@@ -2050,6 +2060,16 @@
         "requestedAt": "2026-12-30T21:04:07Z"
       },
       {
+        "number": 491,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/491",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rach-id",
+        "requestedAt": "2026-12-31T15:51:55Z"
+      },
+      {
         "number": 8890,
         "title": "fix(pkg/user): [high] return an error instead of panicking for a key whose account is not loaded",
         "url": "https://github.com/celestiaorg/celestia-app/pull/8890",
@@ -2372,6 +2392,16 @@
         "authorCategory": "bot",
         "reviewer": "rootulp",
         "requestedAt": "2026-12-30T21:04:08Z"
+      },
+      {
+        "number": 491,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/rsmt2d/pull/491",
+        "repo": "rsmt2d",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "rootulp",
+        "requestedAt": "2026-12-31T15:51:57Z"
       }
     ],
     "vgonkivs": [
@@ -3107,5 +3137,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2026-12-31T15:50:46.596Z"
+  "fetchedAt": "2026-12-31T15:55:45.463Z"
 }
