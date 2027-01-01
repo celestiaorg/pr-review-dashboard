@@ -6,38 +6,38 @@
       "year": 376
     },
     "pippokr": {
-      "week": 2,
-      "month": 100,
+      "week": 0,
+      "month": 0,
       "year": 550
     },
     "damiannolan": {
       "week": 0,
-      "month": 123,
+      "month": 0,
       "year": 170
     },
     "ninabarbakadze": {
       "week": 0,
-      "month": 59,
+      "month": 0,
       "year": 804
     },
     "rach-id": {
       "week": 0,
-      "month": 24,
+      "month": 0,
       "year": 1433
     },
     "renaynay": {
-      "week": 3,
-      "month": 26,
+      "week": 0,
+      "month": 0,
       "year": 174
     },
     "rootulp": {
-      "week": 29,
-      "month": 284,
-      "year": 1579
+      "week": 0,
+      "month": 0,
+      "year": 1584
     },
     "vgonkivs": {
       "week": 0,
-      "month": 2,
+      "month": 0,
       "year": 447
     },
     "theodorebugnet": {
@@ -47,14 +47,14 @@
     },
     "walldiss": {
       "week": 0,
-      "month": 31,
+      "month": 0,
       "year": 285
     }
   },
-  "computedAt": "2026-12-31T00:03:15.664Z",
+  "computedAt": "2027-01-01T00:04:36.126Z",
   "windows": {
     "weekStart": "2026-12-28T00:00:00.000Z",
-    "monthStart": "2026-12-01T00:00:00.000Z",
+    "monthStart": "2027-01-01T00:00:00.000Z",
     "yearStart": "2026-01-01T00:00:00.000Z"
   }
 }
