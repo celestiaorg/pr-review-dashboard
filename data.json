@@ -646,6 +646,16 @@
         "requestedAt": "2026-12-27T20:16:28Z"
       },
       {
+        "number": 9116,
+        "title": "fix(fibre): [high] check original rows on arrival after a rejection",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9116",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2027-01-01T02:46:23Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1308,6 +1318,16 @@
         "requestedAt": "2026-12-27T20:17:07Z"
       },
       {
+        "number": 9116,
+        "title": "fix(fibre): [high] check original rows on arrival after a rejection",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9116",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2027-01-01T02:46:22Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1908,6 +1928,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-27T20:16:27Z"
+      },
+      {
+        "number": 9116,
+        "title": "fix(fibre): [high] check original rows on arrival after a rejection",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9116",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2027-01-01T02:46:21Z"
       },
       {
         "number": 9103,
@@ -2996,5 +3026,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T02:41:44.633Z"
+  "fetchedAt": "2027-01-01T02:46:44.421Z"
 }
