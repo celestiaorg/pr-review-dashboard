@@ -656,16 +656,6 @@
         "requestedAt": "2027-01-01T02:46:23Z"
       },
       {
-        "number": 9117,
-        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "damiannolan",
-        "requestedAt": "2027-01-01T02:47:11Z"
-      },
-      {
         "number": 4030,
         "title": "fix(blocksync): [high] report the peers that sent the verified blocks",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4030",
@@ -1358,16 +1348,6 @@
         "requestedAt": "2027-01-01T02:46:22Z"
       },
       {
-        "number": 9117,
-        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "ninabarbakadze",
-        "requestedAt": "2027-01-01T02:47:11Z"
-      },
-      {
         "number": 4030,
         "title": "fix(blocksync): [high] report the peers that sent the verified blocks",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4030",
@@ -1998,16 +1978,6 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2027-01-01T02:46:21Z"
-      },
-      {
-        "number": 9117,
-        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
-        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
-        "repo": "celestia-app",
-        "author": "rootulp",
-        "authorCategory": "coworker",
-        "reviewer": "rach-id",
-        "requestedAt": "2027-01-01T02:47:10Z"
       },
       {
         "number": 4030,
@@ -3176,5 +3146,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T19:28:25.984Z"
+  "fetchedAt": "2027-01-01T19:33:26.303Z"
 }
