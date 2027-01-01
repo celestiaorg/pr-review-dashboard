@@ -656,6 +656,16 @@
         "requestedAt": "2027-01-01T02:46:23Z"
       },
       {
+        "number": 9117,
+        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2027-01-01T02:47:11Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1328,6 +1338,16 @@
         "requestedAt": "2027-01-01T02:46:22Z"
       },
       {
+        "number": 9117,
+        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2027-01-01T02:47:11Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1938,6 +1958,16 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2027-01-01T02:46:21Z"
+      },
+      {
+        "number": 9117,
+        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
+        "repo": "celestia-app",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2027-01-01T02:47:10Z"
       },
       {
         "number": 9103,
@@ -3026,5 +3056,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T02:46:44.421Z"
+  "fetchedAt": "2027-01-01T02:51:44.846Z"
 }
