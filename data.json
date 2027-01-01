@@ -666,6 +666,26 @@
         "requestedAt": "2027-01-01T02:47:11Z"
       },
       {
+        "number": 4030,
+        "title": "fix(blocksync): [high] report the peers that sent the verified blocks",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4030",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2027-01-01T19:19:01Z"
+      },
+      {
+        "number": 365,
+        "title": "fix(x/gov): [high] check the length of a vote weight before parsing it",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/365",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "damiannolan",
+        "requestedAt": "2027-01-01T19:19:16Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1348,6 +1368,26 @@
         "requestedAt": "2027-01-01T02:47:11Z"
       },
       {
+        "number": 4030,
+        "title": "fix(blocksync): [high] report the peers that sent the verified blocks",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4030",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2027-01-01T19:19:00Z"
+      },
+      {
+        "number": 365,
+        "title": "fix(x/gov): [high] check the length of a vote weight before parsing it",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/365",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2027-01-01T19:19:16Z"
+      },
+      {
         "number": 9103,
         "title": "fix(scripts): [medium] check the height and block hash that an RPC returns (backport #9095)",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9103",
@@ -1968,6 +2008,26 @@
         "authorCategory": "coworker",
         "reviewer": "rach-id",
         "requestedAt": "2027-01-01T02:47:10Z"
+      },
+      {
+        "number": 4030,
+        "title": "fix(blocksync): [high] report the peers that sent the verified blocks",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4030",
+        "repo": "celestia-core",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2027-01-01T19:18:59Z"
+      },
+      {
+        "number": 365,
+        "title": "fix(x/gov): [high] check the length of a vote weight before parsing it",
+        "url": "https://github.com/celestiaorg/cosmos-sdk/pull/365",
+        "repo": "cosmos-sdk",
+        "author": "rootulp",
+        "authorCategory": "coworker",
+        "reviewer": "rach-id",
+        "requestedAt": "2027-01-01T19:19:15Z"
       },
       {
         "number": 9103,
@@ -3116,5 +3176,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T19:18:26.549Z"
+  "fetchedAt": "2027-01-01T19:23:26.062Z"
 }
