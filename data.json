@@ -657,7 +657,7 @@
       },
       {
         "number": 9117,
-        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1339,7 +1339,7 @@
       },
       {
         "number": 9117,
-        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -1961,7 +1961,7 @@
       },
       {
         "number": 9117,
-        "title": "fix(multiplexer): [high] stop embedded app at halt-height and test restart",
+        "title": "fix(multiplexer): [medium] stop embedded app at halt-height and test restart",
         "url": "https://github.com/celestiaorg/celestia-app/pull/9117",
         "repo": "celestia-app",
         "author": "rootulp",
@@ -3116,5 +3116,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T19:13:25.871Z"
+  "fetchedAt": "2027-01-01T19:18:26.549Z"
 }
