@@ -2242,6 +2242,26 @@
         "requestedAt": "2026-12-30T00:42:16Z"
       },
       {
+        "number": 480,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/480",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2027-01-01T04:14:53Z"
+      },
+      {
+        "number": 481,
+        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.4 to 6.1.5",
+        "url": "https://github.com/celestiaorg/go-header/pull/481",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "renaynay",
+        "requestedAt": "2027-01-01T04:14:55Z"
+      },
+      {
         "number": 454,
         "title": "fix(store): [high] stop flush retries when Stop times out",
         "url": "https://github.com/celestiaorg/go-header/pull/454",
@@ -2625,6 +2645,26 @@
         "requestedAt": "2026-12-30T00:42:14Z"
       },
       {
+        "number": 480,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/480",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2027-01-01T04:14:52Z"
+      },
+      {
+        "number": 481,
+        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.4 to 6.1.5",
+        "url": "https://github.com/celestiaorg/go-header/pull/481",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "vgonkivs",
+        "requestedAt": "2027-01-01T04:14:54Z"
+      },
+      {
         "number": 5190,
         "title": "fix(rpc/client): [medium] close namespace connections",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5190",
@@ -2938,6 +2978,26 @@
         "requestedAt": "2026-12-30T00:42:15Z"
       },
       {
+        "number": 480,
+        "title": "chore(deps): [medium] bump codecov/codecov-action from 7.1.1 to 7.2.0",
+        "url": "https://github.com/celestiaorg/go-header/pull/480",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2027-01-01T04:14:51Z"
+      },
+      {
+        "number": 481,
+        "title": "chore(deps): [medium] bump amannn/action-semantic-pull-request from 6.1.4 to 6.1.5",
+        "url": "https://github.com/celestiaorg/go-header/pull/481",
+        "repo": "go-header",
+        "author": "dependabot",
+        "authorCategory": "bot",
+        "reviewer": "walldiss",
+        "requestedAt": "2027-01-01T04:14:54Z"
+      },
+      {
         "number": 5437,
         "title": "fix(nodebuilder): [medium] write configuration files atomically",
         "url": "https://github.com/celestiaorg/celestia-node/pull/5437",
@@ -3056,5 +3116,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-01T04:11:46.142Z"
+  "fetchedAt": "2027-01-01T04:16:46.247Z"
 }
