@@ -734,6 +734,16 @@
         "authorCategory": "bot",
         "reviewer": "damiannolan",
         "requestedAt": "2026-12-27T20:21:08Z"
+      },
+      {
+        "number": 4031,
+        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
+        "repo": "celestia-core",
+        "author": "thecoolbobthebest",
+        "authorCategory": "external",
+        "reviewer": "damiannolan",
+        "requestedAt": "2027-01-02T04:26:53Z"
       }
     ],
     "ninabarbakadze": [
@@ -1426,6 +1436,16 @@
         "authorCategory": "bot",
         "reviewer": "ninabarbakadze",
         "requestedAt": "2026-12-27T20:21:07Z"
+      },
+      {
+        "number": 4031,
+        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
+        "repo": "celestia-core",
+        "author": "thecoolbobthebest",
+        "authorCategory": "external",
+        "reviewer": "ninabarbakadze",
+        "requestedAt": "2027-01-02T04:26:52Z"
       }
     ],
     "rach-id": [
@@ -2068,6 +2088,16 @@
         "authorCategory": "external",
         "reviewer": "rach-id",
         "requestedAt": "2026-12-08T08:14:16Z"
+      },
+      {
+        "number": 4031,
+        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
+        "repo": "celestia-core",
+        "author": "thecoolbobthebest",
+        "authorCategory": "external",
+        "reviewer": "rach-id",
+        "requestedAt": "2027-01-02T04:26:52Z"
       }
     ],
     "renaynay": [
@@ -2372,7 +2402,18 @@
         "requestedAt": "2026-12-25T13:59:39Z"
       }
     ],
-    "rootulp": [],
+    "rootulp": [
+      {
+        "number": 4031,
+        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
+        "repo": "celestia-core",
+        "author": "thecoolbobthebest",
+        "authorCategory": "external",
+        "reviewer": "rootulp",
+        "requestedAt": "2027-01-02T04:26:51Z"
+      }
+    ],
     "vgonkivs": [
       {
         "number": 1198,
@@ -3146,5 +3187,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-02T04:24:33.075Z"
+  "fetchedAt": "2027-01-02T04:29:33.457Z"
 }
