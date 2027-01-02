@@ -737,7 +737,7 @@
       },
       {
         "number": 4031,
-        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "title": "fix(mempool/cat): [high] retry queued SeenTx requests when a request slot is freed",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
         "repo": "celestia-core",
         "author": "thecoolbobthebest",
@@ -1439,7 +1439,7 @@
       },
       {
         "number": 4031,
-        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "title": "fix(mempool/cat): [high] retry queued SeenTx requests when a request slot is freed",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
         "repo": "celestia-core",
         "author": "thecoolbobthebest",
@@ -2091,7 +2091,7 @@
       },
       {
         "number": 4031,
-        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "title": "fix(mempool/cat): [high] retry queued SeenTx requests when a request slot is freed",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
         "repo": "celestia-core",
         "author": "thecoolbobthebest",
@@ -2405,7 +2405,7 @@
     "rootulp": [
       {
         "number": 4031,
-        "title": "fix(mempool/cat): [low] retry queued SeenTx requests when a request slot is freed",
+        "title": "fix(mempool/cat): [high] retry queued SeenTx requests when a request slot is freed",
         "url": "https://github.com/celestiaorg/celestia-core/pull/4031",
         "repo": "celestia-core",
         "author": "thecoolbobthebest",
@@ -3187,5 +3187,5 @@
     "greenMaxHours": 12,
     "yellowMaxHours": 24
   },
-  "fetchedAt": "2027-01-02T05:34:33.772Z"
+  "fetchedAt": "2027-01-02T05:39:34.199Z"
 }
